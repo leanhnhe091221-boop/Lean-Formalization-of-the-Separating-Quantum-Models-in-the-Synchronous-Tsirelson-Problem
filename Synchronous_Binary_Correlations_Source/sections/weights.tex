@@ -1,0 +1,312 @@
+\section{Encoding a symmetric matrix in a binary word}\label{sec:weights}
+
+Lemma~\ref{lem:eight-block-coefficients} expresses the coefficient of
+$\|g_{jl}\|_2^2$ as the sum in~\eqref{eq:eight-weights}.
+Divide its numerator and denominator by $|I_j||I_l|$. In the numerator
+we now choose a position uniformly and independently in each of $I_j$
+and $I_l$, read the normalized binary fractions $x,y$ at these
+positions, and take the average of
+\begin{equation}\label{eq:weight-kernel}
+ K(x,y)=\frac12\left(\frac{\rho(y)}{256x+y}+
+                      \frac{\rho(x)}{256y+x}\right),\qquad
+ \rho(x)=\frac{1-x}{1+x},\qquad 0<x,y\le1 .
+\end{equation}
+For finitely supported probability measures $\mu,\nu$, write
+$K(\mu,\nu)=\iint K(x,y)\,d\mu(x)\,d\nu(y)$. We use the same bilinear
+formula for finitely supported signed measures. The denominator after
+division is the product of the two interval averages of $1+\rho$.
+Thus the coefficient depends only on the distributions of $x$ and $y$.
+
+We are given the entries of a real symmetric matrix $Q$ and want the
+coefficients just described to agree with them up to a constant and a
+positive scale. There is a second requirement on the same word. In the
+sum of adjacent differences~\eqref{eq:eight-difference}, the factor multiplying
+each difference is $1-x_i$. It must be small where an interval begins and
+bounded away from zero in the interior. The following proposition specifies
+both conditions.
+
+\begin{proposition}\label{prop:word}
+Let $Q$ be a real symmetric $m\times m$ matrix. For all sufficiently
+large integers $R$, there is a primitive cyclic binary word of length
+$k=mR^2+O(R)$, partitioned into successive intervals $I_1,\ldots,I_m$.
+Let $u_i$ be the binary fraction obtained by repeating the word from
+position $i$, and let $M_R=\max_i u_i$ and $x_i=u_i/M_R$. Then
+$M_R\to 23/28$ and $x_i\ge c'>0$ for all $i$. Writing $S$ for the set of
+initial positions of the intervals, we have
+\begin{equation}\label{eq:word-ends}
+ 1-x_i\le C2^{-3R}\quad(i\in S),\qquad
+ 1-x_i\ge c\quad(i\notin S).
+\end{equation}
+For the empirical distribution and normalization of each interval, put
+\[
+ \mu_{j,R}=|I_j|^{-1}\sum_{i\in I_j}\delta_{x_i},\qquad
+ z_{j,R}=\int(1+\rho)\,d\mu_{j,R} .
+\]
+There exist $c_0\in\mathbb R$ and $\alpha>0$ such that
+\begin{equation}\label{eq:word-weights}
+ \max_{1\le j,l\le m}
+ \left|\frac{K(\mu_{j,R},\mu_{l,R})}{z_{j,R}z_{l,R}}-
+             (c_0+\alpha Q_{jl})\right|\ \longrightarrow\ 0 .
+\end{equation}
+All the constants are independent of $R$.
+\end{proposition}
+
+
+\subsection*{Pairings of periodic binary fractions}
+
+A long block of repetitions of a short word has a predictable distribution
+of binary fractions. We use words $10^{\ell-1}$, with $\ell\ge3$. No cyclic
+shift of such a word starts with $11$, so we can reserve $11$ for interval
+beginnings. There we will use a long initial segment of
+$0.110\overline{100}$, whose value is
+\[
+ M=\frac34+\frac18\cdot\frac47=\frac{23}{28}.
+\]
+We normalize the fractions from the periodic blocks by this value.
+
+Let $\sigma_\ell$ be the uniform measure on the $\ell$ normalized fractions
+obtained by reading $10^{\ell-1}$ cyclically. The first $1$ occurs at the
+$j$-th digit in exactly one phase, for each $1\le j\le\ell$. Summing the
+geometric series starting at that digit gives
+\[
+ \sigma_\ell=\frac1\ell\sum_{j=1}^{\ell}\delta_{s_\ell2^{-j}},
+ \qquad s_\ell=\frac{u}{1-2^{-\ell}},\qquad u=M^{-1}.
+\]
+These atoms lie in $(0,1)$. We want to study the form $K$ on the
+measures $\sigma_\ell$. It is easier to start with individual
+atoms. The identity $K(y,y)=\rho(y)/(257y)$ suggests weighting the
+atom at $y$ by $\sqrt y$. We compare two such atoms whose locations
+differ by $d$ binary places.
+
+\begin{lemma}[The kernel on two dyadic levels]\label{lem:dyadic-kernel}
+For each integer $d\ge0$,
+\begin{equation}\label{eq:atom-pairing}
+ \lim_{y\downarrow0}\sqrt{y\,(2^{-d}y)}\,K(y,2^{-d}y)=T(d),
+ \qquad T(d)=\frac{2^{-d/2}}2\left(\frac1{256+2^{-d}}+
+                                  \frac1{1+256\,2^{-d}}\right).
+\end{equation}
+The limits satisfy $T(8)>T(0)>0$ and $T(d)\to0$ as $d\to\infty$.
+\end{lemma}
+\begin{proof}
+Set $t=2^{-d}$. Cancelling $y$ from both denominators in
+\eqref{eq:weight-kernel} gives
+\[
+ y\sqrt t\,K(y,ty)=\frac{\sqrt t}{2}
+        \left(\frac{\rho(ty)}{256+t}+\frac{\rho(y)}{256t+1}\right).
+\]
+Both numerators tend to one as $y\downarrow0$, which gives
+\eqref{eq:atom-pairing}. At $d=0$ the limit is $1/257$. At $d=8$ it is
+\[
+ T(8)=\frac1{32}\left(\frac1{256+1/256}+\frac12\right)
+       >\frac1{64}>\frac1{257}.
+\]
+The two reciprocals in \eqref{eq:atom-pairing} remain bounded as
+$d\to\infty$, while the factor $2^{-d/2}$ tends to zero.
+\end{proof}
+
+To obtain the same limiting pairings from periodic words, compare the
+orbits for two successive periods. On passing from $\ell-1$ to $\ell$,
+one atom is added at the smallest location. Every other location is
+multiplied by $s_\ell/s_{\ell-1}$, a number tending to one.
+
+\begin{lemma}[Pairings for successive periods]\label{lem:period-pairings}
+For $\ell\ge4$, set
+\[
+ \lambda_\ell=\ell\sigma_\ell-(\ell-1)\sigma_{\ell-1},
+ \qquad y_\ell=u2^{-\ell}.
+\]
+For any fixed nonnegative integers $a,b$,
+\[
+ \lim_{N\to\infty}\sqrt{y_{N+a}y_{N+b}}\,
+                 K(\lambda_{N+a},\lambda_{N+b})=T(|a-b|).
+\]
+\end{lemma}
+
+\begin{proof}
+Separating the extra atom from the changes in the old locations gives
+\[
+ \lambda_\ell=\delta_{s_\ell2^{-\ell}}+
+   \sum_{j=1}^{\ell-1}
+    (\delta_{s_\ell2^{-j}}-\delta_{s_{\ell-1}2^{-j}}).
+\]
+To estimate the change in $K(x,y)$ when $x$ is changed by a small
+relative factor, differentiate with respect to $\log x$. Formula
+\eqref{eq:weight-kernel} gives
+\[
+ |x\partial_x K(x,y)|\le\frac{C}{x+y}\le\frac Cx,\qquad 0<x,y\le1 .
+\]
+Indeed $\rho$ and $x\rho'(x)$ are bounded, and applying $x\partial_x$ to
+either reciprocal denominator multiplies it by a bounded factor. Both
+$\log(s_\ell/s_{\ell-1})$ and $\log(s_\ell/u)$ are $O(2^{-\ell})$.
+Near the $j$-th location, $x$ is comparable to $2^{-j}$. Integrating
+the derivative bounds the change of its pairing with $\delta_y$ by
+$C2^{j-\ell}$, uniformly in $y$. The same estimate with $j=\ell$ allows
+us to replace the extra location $s_\ell2^{-\ell}$ by $y_\ell$.
+Consequently
+\[
+ \sup_{0<y\le1}|K(\lambda_\ell,\delta_y)-K(y_\ell,y)|
+ \le C\sum_{j=1}^\ell 2^{j-\ell}\le2C .
+\]
+Integrate against $\lambda_h$, whose total variation is at most $2h-1$.
+By symmetry the same estimate applies when $\delta_{y_h}$ replaces
+$\lambda_h$ in its pairing with $\delta_{y_\ell}$. Thus
+\[
+ \big|K(\lambda_\ell,\lambda_h)-K(y_\ell,y_h)\big|\le C(h+1).
+\]
+For $\ell=N+a$ and $h=N+b$, multiplying by $\sqrt{y_\ell y_h}$
+makes the bound tend to zero. The ratio of the smaller location to
+the larger is $2^{-|a-b|}$, so Lemma~\ref{lem:dyadic-kernel} gives the limit.
+\end{proof}
+
+We now use the gap between $T(8)$ and $T(0)$ to obtain directions of
+both signs for $K$.
+
+\begin{lemma}[Positive and negative subspaces]\label{lem:kernel-inertia}
+For each $p\ge1$, the real span of finitely many $\sigma_\ell$ contains a
+$p$-dimensional subspace on which $K$ is positive definite and a
+$p$-dimensional subspace on which $K$ is negative definite.
+\end{lemma}
+
+\begin{proof}
+For the exponents $0,8$, the limiting pairing matrix is
+\[
+  \begin{pmatrix}T(0)&T(8)\\ T(8)&T(0)\end{pmatrix}.
+\]
+By Lemma~\ref{lem:dyadic-kernel}, $(1,1)$ has positive eigenvalue
+$T(0)+T(8)$ and $(1,-1)$ has negative eigenvalue $T(0)-T(8)$.
+For $p$ directions of each sign, take the $p$ pairs $(Lr,Lr+8)$ for
+$0\le r<p$, where $L>8$ is an integer.
+Write the resulting exponents as $b_1,\ldots,b_{2p}$ in this order.
+As $L\to\infty$, the diagonal $2\times2$ blocks of
+$(T(|b_i-b_j|))_{ij}$ stay equal to the matrix above, while all the
+off-diagonal blocks tend to zero. Fix an $L$ large enough that the matrix
+has $p$ eigenvalues of each sign. By Lemma~\ref{lem:period-pairings}, it
+is the limit of the matrices of $K$ on the $2p$ measures
+$\sqrt{y_{N+b_i}}\lambda_{N+b_i}$ as $N\to\infty$. For sufficiently
+large finite $N$, the matrix still has $p$ eigenvalues of each sign.
+In particular the measures are independent. Their linear combinations
+with coefficients in the respective spectral subspaces give the two
+asserted subspaces, using only the finitely many periods at this $N$.
+\end{proof}
+
+\subsection*{Prescribing the coefficients}
+
+Each interval in the finite word will consist mostly of blocks with
+the periods chosen above. The relative lengths of its blocks determine
+a convex combination $\mu_j$ of the $\sigma_\ell$. We first choose
+these combinations to reproduce the entries of $Q$.
+
+\begin{lemma}[Measures with prescribed pairings]\label{lem:weight-mixtures}
+For every real symmetric $m\times m$ matrix $Q$, there are probability
+measures $\mu_1,\ldots,\mu_m$, each a convex combination of the same
+finite family of $\sigma_\ell$, and constants $z>0$, $c_0\in\mathbb R$,
+$\alpha>0$ satisfying
+\begin{equation}\label{eq:target-weights}
+ \int(1+\rho)\,d\mu_j=z,\qquad
+ K(\mu_j,\mu_l)/z^2=c_0+\alpha Q_{jl}\qquad(1\le j,l\le m).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Suppose the measures have the form $\mu_j=\mu_*+\theta\nu_j$, where
+$\mu_*$ is a mixture giving positive weight to every period in the
+family. The condition $\int d\nu_j=0$ keeps the total mass one. The
+condition $\int\rho\,d\nu_j=0$ keeps the normalizing integral equal
+to $z=\int(1+\rho)\,d\mu_*$. To find the remaining condition, expand
+\[
+ K(\mu_j,\mu_l)=K(\mu_*,\mu_*)+
+     \theta K(\mu_*,\nu_j+\nu_l)+\theta^2 K(\nu_j,\nu_l).
+\]
+If each $\nu_j$ satisfies $K(\mu_*,\nu_j)=0$, it suffices to arrange
+that $K(\nu_j,\nu_l)=Q_{jl}$.
+
+Let $\Lambda$ be a finite set of periods given by
+Lemma~\ref{lem:kernel-inertia} for $p=m+3$, and take $\mu_*$ to be the
+arithmetic mean of their orbit measures. In the real span of these
+measures the three homogeneous conditions define a subspace $V$ of
+codimension at most three. Intersecting $V$ with each of the two
+definite subspaces from the lemma leaves at least $m$ positive and
+$m$ negative directions for $K|_V$. Choose a basis diagonalizing
+$K|_V$. Write $Q=O\,\operatorname{diag}(\eta_1,\ldots,\eta_m)O^{\mathsf T}$
+with $O$ orthogonal. For each nonzero $\eta_i$, take a different basis
+vector of the same sign and rescale it to obtain $v_i$ with
+$K(v_i,v_i)=\eta_i$. For $\eta_i=0$, take $v_i=0$. Putting
+$\nu_j=\sum_i O_{ji}v_i$ gives $K(\nu_j,\nu_l)=Q_{jl}$.
+
+Express each $\nu_j$ as a linear combination of the $\sigma_\ell$ with
+$\ell\in\Lambda$. The coefficients of $\mu_*$ are all $1/|\Lambda|$.
+For sufficiently small $\theta>0$, all coefficients of every
+$\mu_j=\mu_*+\theta\nu_j$ remain positive. The expansion and the three
+conditions prove~\eqref{eq:target-weights} with
+$c_0=K(\mu_*,\mu_*)/z^2$ and $\alpha=\theta^2/z^2$.
+\end{proof}
+
+\subsection*{Realizing the distributions in a single word}
+
+The remaining task is to obtain the mixtures $\mu_j$ in disjoint
+intervals of a single cycle. Lengths of order $R^2$ will give the desired
+proportions of the periodic blocks. A common prefix of length of order
+$R$ will control the fractions at the interval beginnings, while its
+proportion of each interval tends to zero.
+
+\begin{lemma}[Cyclic words with prescribed interval distributions]
+\label{lem:interval-distributions}
+Let $\Lambda\subset\{3,4,\ldots\}$ be finite and nonempty, and let
+$\mu_1,\ldots,\mu_m$ be convex combinations of
+$(\sigma_\ell)_{\ell\in\Lambda}$. For each sufficiently large integer $R$ there
+is a primitive cyclic binary word of length $k=mR^2+O(R)$ partitioned
+into $m$ successive intervals. With the notation of
+Proposition~\ref{prop:word}, the interval distributions satisfy
+$\mu_{j,R}\to\mu_j$ weakly. Furthermore, $M_R\to M$, all $x_i$ have a
+common positive lower bound independent of $R$, and the bounds
+\eqref{eq:word-ends} hold uniformly in $R$.
+\end{lemma}
+
+\begin{proof}
+Write $\mu_j=\sum_{\ell\in\Lambda}p_{j\ell}\sigma_\ell$. In interval $j$,
+concatenate in order of increasing $\ell$ the strings
+\[
+  (10^{\ell-1})^{\lfloor R^2p_{j\ell}/\ell\rfloor}.
+\]
+Before adding the prefix this gives $R^2+O(1)$ digits, since the error
+in the length of the period-$\ell$ block is less than $\ell$. Prepend
+$110(100)^R$, followed by $010$ in the first interval and by $0010$ in
+the others. Concatenate the $m$ resulting intervals and read the
+result cyclically. Its length is $k=mR^2+O(R)$.
+
+The only occurrences of $11$ are at interval beginnings. The expansion there agrees with $0.110\overline{100}$ in its first
+$3+3R$ binary places. At every other position the expansion begins
+with $0$ or $10$, so the fraction is at most $3/4<M$. It follows that
+$M_R=M+O(2^{-3R})$, and division by $M_R$ gives both
+inequalities in~\eqref{eq:word-ends}. Among the interval beginnings,
+only one has $010$ immediately after the common prefix. A rotation
+preserving the word must fix this position, which proves primitivity.
+Since $\Lambda$ is finite, the zero runs in the entire cycle have a
+bound independent of $R$. Thus every position sees a $1$ within a
+fixed number of binary places, giving the required lower bound on $x_i$.
+
+It remains to check the limiting distribution on interval $j$. Fix $d$.
+Within a period-$\ell$ block, every position with at least $d$ digits
+remaining in the block agrees for $d$ digits with its periodic expansion
+in the corresponding phase. The two unnormalized fractions differ by at
+most $2^{-d}$. Excluding the last $d$ positions per block and the entire
+prefix removes a proportion tending to zero as $R\to\infty$. The length
+of each period-$\ell$ block divided by the interval length tends to
+$p_{j\ell}$, and all $\ell$ phases occur equally often in the full block.
+Since $M_R\to M$, uniform continuity of each continuous test function on
+$[0,1]$ now gives $\mu_{j,R}\to\mu_j$ weakly by first letting $R\to\infty$
+and then $d\to\infty$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:word}]
+Choose the measures and constants in Lemma~\ref{lem:weight-mixtures} for
+the given $Q$. Apply Lemma~\ref{lem:interval-distributions} to those
+measures. It gives all the asserted length and interval bounds. The
+distributions $\mu_{j,R}$ and their limits have support in a common
+compact subinterval of $(0,1]$. There $1+\rho$ is continuous and $K$ is
+continuous on the product interval. Weak convergence therefore gives
+$z_{j,R}\to z$ and
+$K(\mu_{j,R},\mu_{l,R})\to K(\mu_j,\mu_l)$.
+Equation~\eqref{eq:target-weights} gives each limit in
+\eqref{eq:word-weights}, and there are only finitely many pairs $j,l$.
+\end{proof}

@@ -1,0 +1,55 @@
+\section{Matrix approximation on the range of a projection}\label{sec:corners}
+
+In Lemma~\ref{lem:eight-blocks} we compress coordinate projections to the
+range of a projection. Their compressions are positive and sum to the identity
+on that range. A matrix approximation preserves the sum only up to a
+small error. The following correction will give an exact sum at each
+matrix size. We use the $2$-norm for the normalized matrix trace.
+
+\begin{lemma}[Correction of the sum of positive matrices]\label{lem:normalize-effects}
+Let $A_1,\ldots,A_m$ be positive contractions in a matrix algebra and put
+$S=\sum_j A_j$. There are positive matrices $C_1,\ldots,C_m$ summing to the
+identity such that $\|C_j-A_j\|_2\le 2\|S-1\|_2$ for every $j$.
+\end{lemma}
+
+\begin{proof}
+Put $B=f(S)$, where $f(s)=\max(1,s)^{-1/2}$. The matrices $BA_jB$ sum to
+$BSB=\min(S,1)$ by functional calculus. Add $1-BSB=(1-S)_+$ to the first
+matrix to obtain the required sum. To bound the change, observe that
+$0\le1-f(s)\le(s-1)_+/2$ for $s\ge0$. Since $A_j$ and $B$ are
+contractions,
+\[
+ \|BA_jB-A_j\|_2
+ \le \|(B-1)A_jB\|_2+\|A_j(B-1)\|_2
+ \le 2\|B-1\|_2\le\|S-1\|_2 .
+\]
+The extra term in the first matrix has $2$-norm at most $\|S-1\|_2$.
+\end{proof}
+
+\begin{lemma}[POVM moments in a corner]\label{lem:corner-povm}
+Let $e$ be a nonzero projection in $\mathcal R^\omega$. Let
+$T_1,\ldots,T_m$ be positive elements of $e\mathcal R^\omega e$ with
+$\sum_j T_j=e$. There is a sequence of tuples of positive matrices summing
+to the identity whose normalized pairwise traces converge to
+$\tau_\omega(T_iT_j)/\tau_\omega(e)$ for every $i,j$.
+\end{lemma}
+
+\begin{proof}
+Apply Lemma~\ref{lem:matrix-representatives} to $e,T_1,\ldots,T_m$.
+At each coordinate $r$ it gives a projection $e_r$ and positive
+contractions in the same matrix algebra representing the $T_j$.
+Compress those contractions by $e_r$ to obtain $A_{j,r}$. These
+still represent $T_j$, since $eT_je=T_j$.
+
+Write $s_r$ for the normalized matrix trace of $e_r$.
+Since $\lim_{r\to\omega}s_r=\tau_\omega(e)>0$, we may restrict to the
+set of indices with $s_r>\tau_\omega(e)/2$, which belongs to $\omega$.
+On this set the corner trace is the ambient trace divided by $s_r$.
+Thus $\|\sum_j A_{j,r}-e_r\|_2$ tends to zero along $\omega$ also in the
+normalized corner $2$-norm. Apply Lemma~\ref{lem:normalize-effects}
+with identity $e_r$. The corrected matrices still represent the $T_j$,
+and their pairwise traces in the corners have ultralimits
+$\tau_\omega(T_iT_j)/\tau_\omega(e)$. For each $l\ge1$ choose a coordinate
+at which all finitely many traces are within $1/l$ of those values.
+These choices give the asserted sequence.
+\end{proof}

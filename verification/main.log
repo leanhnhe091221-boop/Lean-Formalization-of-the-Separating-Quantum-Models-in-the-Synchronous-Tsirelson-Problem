@@ -1,0 +1,58 @@
+@[reducible] def SynchronousBinary.Table.{u_1} : Type u_1 → Type u_1 :=
+fun ι => ι → ι → Bool → Bool → ℝ
+structure SynchronousBinary.SynchronousTable.{u_1} {ι : Type u_1} (p : SynchronousBinary.Table ι) : Prop
+number of parameters: 2
+fields:
+  SynchronousBinary.SynchronousTable.nonneg : ∀ (i j : ι) (a b : Bool), 0 ≤ p i j a b
+  SynchronousBinary.SynchronousTable.normalized : ∀ (i j : ι),
+      p i j false false + p i j false true + p i j true false + p i j true true = 1
+  SynchronousBinary.SynchronousTable.synchronous : ∀ (i : ι) (a b : Bool), a ≠ b → p i i a b = 0
+  SynchronousBinary.SynchronousTable.alice : ∀ (i j : ι) (a : Bool),
+      p i j a false + p i j a true = p i i a false + p i i a true
+  SynchronousBinary.SynchronousTable.bob : ∀ (i j : ι) (b : Bool),
+      p i j false b + p i j true b = p j j false b + p j j true b
+  SynchronousBinary.SynchronousTable.exchange : ∀ (i j : ι) (a b : Bool), p i j a b = p j i b a
+constructor:
+  SynchronousBinary.SynchronousTable.mk.{u_1} {ι : Type u_1} {p : SynchronousBinary.Table ι}
+    (nonneg : ∀ (i j : ι) (a b : Bool), 0 ≤ p i j a b)
+    (normalized : ∀ (i j : ι), p i j false false + p i j false true + p i j true false + p i j true true = 1)
+    (synchronous : ∀ (i : ι) (a b : Bool), a ≠ b → p i i a b = 0)
+    (alice : ∀ (i j : ι) (a : Bool), p i j a false + p i j a true = p i i a false + p i i a true)
+    (bob : ∀ (i j : ι) (b : Bool), p i j false b + p i j true b = p j j false b + p j j true b)
+    (exchange : ∀ (i j : ι) (a b : Bool), p i j a b = p j i b a) : SynchronousBinary.SynchronousTable p
+def SynchronousBinary.MatrixApproximable.{u_1} : {ι : Type u_1} → SynchronousBinary.Moments ι → Prop :=
+fun {ι} m => ∀ (ε : ℝ), 0 < ε → ∃ m', SynchronousBinary.MatrixRealizable m' ∧ ∀ (i j : ι), |m i j - m' i j| < ε
+def SynchronousBinary.QuantumCorrelations.FiniteTensorRealizable.{u_1} : {ι : Type u_1} →
+  SynchronousBinary.Table ι → Prop :=
+fun {ι} p =>
+  ∃ d e,
+    0 < d ∧
+      0 < e ∧
+        ∃ E F ψ,
+          (∀ (i : ι), IsStarProjection (E i)) ∧
+            (∀ (i : ι), IsStarProjection (F i)) ∧ ‖ψ‖ = 1 ∧ SynchronousBinary.QuantumCorrelations.tensorTable E F ψ = p
+def SynchronousBinary.QuantumCorrelations.CommutingRealizable : {ι : Type} → SynchronousBinary.Table ι → Prop :=
+fun {ι} p =>
+  ∃ H x x_1,
+    ∃ (x_2 : CompleteSpace H),
+      ∃ E F Ω,
+        ‖Ω‖ = 1 ∧
+          (∀ (i : ι), IsStarProjection (E i)) ∧
+            (∀ (i : ι), IsStarProjection (F i)) ∧
+              (∀ (i j : ι), Commute (E i) (F j)) ∧ SynchronousBinary.CommutingStrategy.table E F Ω = p
+SynchronousBinary.four_projection_complex_approximation.{u_1} {A : Type u_1} [CStarAlgebra A] [PartialOrder A]
+  [StarOrderedRing A] (τ : A →ₚ[ℂ] ℂ) (hτ : τ 1 = 1) (htr : ∀ (a b : A), τ (a * b) = τ (b * a)) (P : Fin 4 → A)
+  (hP : ∀ (i : Fin 4), IsStarProjection (P i)) (ε : ℝ) (hε : 0 < ε) :
+  ∃ d,
+    0 < d ∧ ∃ E, (∀ (i : Fin 4), IsStarProjection (E i)) ∧ ∀ (i j : Fin 4), ‖τ (P i * P j) - (E i * E j).trace / ↑d‖ < ε
+SynchronousBinary.QuantumCorrelations.four_eight_main :
+  {p |
+        p ∈ closure {q | SynchronousBinary.QuantumCorrelations.FiniteTensorRealizable q} ∧
+          SynchronousBinary.SynchronousTable p} =
+      {p | SynchronousBinary.QuantumCorrelations.CommutingRealizable p ∧ SynchronousBinary.SynchronousTable p} ∧
+    {p |
+        p ∈ closure {q | SynchronousBinary.QuantumCorrelations.FiniteTensorRealizable q} ∧
+          SynchronousBinary.SynchronousTable p} ⊂
+      {p | SynchronousBinary.QuantumCorrelations.CommutingRealizable p ∧ SynchronousBinary.SynchronousTable p}
+PASS: SynchronousBinary.four_projection_complex_approximation; only propext, Classical.choice, Quot.sound.
+PASS: SynchronousBinary.QuantumCorrelations.four_eight_main; only propext, Classical.choice, Quot.sound.

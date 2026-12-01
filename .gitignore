@@ -1,0 +1,20 @@
+# Build products and dependency checkouts
+.lake/
+**/.lake/
+.DS_Store
+__pycache__/
+*.pyc
+# Generated Comparator controls and exports
+verification/controls/
+/verification/*.ndjson
+# Local rerun logs (the release receipts are tracked)
+*.local.log
+# Paper build products
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,640 @@
+\section{Separation with eight projections}\label{sec:eight}
+
+Suppose we already have a family of projections whose moment matrix
+cannot be approximated by matrix projections. The number of projections
+in this family might be large. We can increase the size of the ambient
+algebra by passing from \(N\) to \(M_d(N)\). How can we use the extra
+matrix entries to reduce the number of projections?
+
+\begin{theorem}\label{thm:compression}
+Let \(P_1,\ldots,P_h\) be projections in a finite von Neumann algebra
+\((N,\tau)\) with faithful normal tracial state. If
+\((\tau(P_iP_j))_{i,j}\notin\overline{\mathcal D_{\mathrm{fin}}(h)}\),
+then for some \(k\) there are eight projections in \(M_{2k}(N)\)
+whose moment matrix lies outside
+\(\overline{\mathcal D_{\mathrm{fin}}(8)}\). The trace on this
+amplification is \(\operatorname{tr}_{2k}\otimes\tau\).
+\end{theorem}
+
+\subsection{Pairwise traces as squared norms of projection blocks}
+
+We fix the tuple \(P_1,\ldots,P_h\) from Theorem~\ref{thm:compression}.
+Start with the \(h\) binary measurements \((P_i,1-P_i)\). Choosing
+one of them uniformly at random and recording both the choice and the
+outcome gives a single measurement with \(m=2h\) effects,
+\[
+ T_{i,+}=P_i/h,\qquad T_{i,-}=(1-P_i)/h .
+\]
+These effects are positive and sum to one. Such a family is a
+positive operator-valued measure (POVM). We would like to retain all
+its pairwise traces in a single projection. For matrices of size \(d\)
+over a tracial algebra \((\mathcal F,\tau_{\mathcal F})\), write
+\(\mathcal T=\operatorname{Tr}_d\otimes\tau_{\mathcal F}\), so a
+coordinate projection \(e_{jj}\) has trace one and the normalized trace
+on the whole algebra is \(\mathcal T/d\).
+
+\begin{lemma}[POVM moments and projection blocks]\label{lem:eight-blocks}
+Let \(T_1,\ldots,T_m\) be a POVM in a finite von Neumann algebra
+\((\mathcal F,\tau_{\mathcal F})\) with tracial state. There is a projection
+\(g_*\in M_m(\mathcal F)\) with \(\mathcal T(g_*)=1\) such that
+\begin{equation}\label{eq:eight-blocks}
+ \|(g_*)_{jl}\|_{2,\tau_{\mathcal F}}^2=\tau_{\mathcal F}(T_jT_l)
+ \qquad (1\le j,l\le m).
+\end{equation}
+Conversely, for any projection \(g\in M_m(\mathcal F)\) of
+\(\mathcal T\)-trace one, the compressions \(g e_{jj}g\) form a POVM on
+its range. Their moments for the normalized corner trace are
+\begin{equation}\label{eq:eight-corner}
+ \mathcal T\big((g e_{jj}g)(g e_{ll}g)\big)
+     =\|g_{jl}\|_{2,\tau_{\mathcal F}}^2 .
+\end{equation}
+In particular, \(\sum_{j,l}\|g_{jl}\|_{2,\tau_{\mathcal F}}^2=1\).
+\end{lemma}
+
+\begin{proof}
+Form the column \(L=(T_j^{1/2})_{j=1}^m\). Since \(L^*L=\sum_jT_j=1\),
+it is an isometry and \(L^*e_{jj}L=T_j\), the finite-outcome
+Naimark dilation~\cite{Neumark1940}. Its range projection \(g_*=LL^*\)
+has trace \(\mathcal T(g_*)=\tau_{\mathcal F}(L^*L)=1\).
+The \((j,l)\) block is \(T_j^{1/2}T_l^{1/2}\), whose squared
+\(2\)-norm is \(\tau_{\mathcal F}(T_l^{1/2}T_jT_l^{1/2})
+=\tau_{\mathcal F}(T_jT_l)\).
+
+For the converse, summing \(g e_{jj}g\) over \(j\) gives the unit \(g\)
+of the corner. Its trace is one, so the restriction of \(\mathcal T\) is
+already normalized. By cyclicity and \(g^2=g\), the left side
+of~\eqref{eq:eight-corner} is \(\mathcal T(e_{jj}g e_{ll}g)
+=\tau_{\mathcal F}(g_{jl}g_{jl}^*)\). Summing the pairings gives
+\(\mathcal T(g^2)=1\).
+\end{proof}
+
+Apply Lemma~\ref{lem:eight-blocks} to our \(2h\) effects, relabeled
+\(T_1,\ldots,T_m\). Write \(W_{jl}=\tau(T_jT_l)=\|(g_*)_{jl}\|_{2,\tau}^2\).
+The submatrix on the labels \((i,+)\) has entries
+\(h^{-2}\tau(P_iP_j)\). To compare \(W\) with matrix data, let
+\(\mathcal W_m\) be the closure of the set of matrices
+\((\operatorname{tr}_d(A_jA_l))_{jl}\), where \(d\) is arbitrary
+and the \(A_j\) are positive matrices summing to the identity.
+
+\begin{lemma}[Separation for the associated POVM]\label{lem:eight-separation}
+Suppose the pairwise moments of \(P_1,\ldots,P_h\) do not admit matrix
+approximation. Then the moment matrix \(W\) of the associated \(2h\) effects
+satisfies \(W\notin\mathcal W_m\).
+In particular there are a real symmetric matrix \(Q\) and numbers
+\(\beta\in\mathbb R\), \(\Delta>0\) such that
+\begin{equation}\label{eq:eight-separation}
+ \sum_{j,l}Q_{jl} W_{jl}=\beta+\Delta,\qquad
+ \sup_{W'\in\mathcal W_m}\sum_{j,l}Q_{jl}W'_{jl}=\beta .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Suppose that matrix POVMs have moment matrices converging to \(W\).
+For a fixed \(i\), let \(A,B\) denote their effects with labels
+\((i,+),(i,-)\), suppressing the sequence index. Their traces also
+converge, since the first moments are the row sums of the moment
+matrix. We can therefore expand a square and evaluate its limit in
+the original family to obtain
+\[
+ \|A+B-1/h\|_2\longrightarrow0,\qquad
+ \operatorname{tr}(AB)\longrightarrow0 .
+\]
+Here and below a scalar in an operator expression multiplies the identity.
+Since \(A,B\) are positive contractions,
+\(\|AB\|_2^2=\operatorname{tr}(BA^2B)\le\operatorname{tr}(AB^2)
+\le\operatorname{tr}(AB)\). It follows that
+\[
+ A^2-A/h=A(A+B-1/h)-AB\longrightarrow0
+ \quad\text{in }2\text{-norm}.
+\]
+Thus \(hA\) is close to a projection. Indeed, for \(s\ge0\) the
+distance from \(s\) to the nearer of \(0,1\) is at most \(2|s^2-s|\).
+Applying this scalar inequality to \(hA\) shows that rounding its
+spectrum at \(1/2\) changes it by a quantity tending to zero in
+\(2\)-norm. Rounding in this way for all \(i\) would give matrix
+projections whose pairwise traces tend to \(\tau(P_iP_j)\), by
+Cauchy--Schwarz and the uniform bound \(\|hA\|\le h\).
+This contradicts the hypothesis on \(P_1,\ldots,P_h\). Thus
+\(W\notin\mathcal W_m\). The entries of \(\mathcal W_m\) are bounded,
+and repetitions in block direct sums approximate arbitrary convex
+combinations. Hence \(\mathcal W_m\) is compact and convex. Strict
+separation gives \eqref{eq:eight-separation}. All the moment matrices
+are symmetric, so we may replace the coefficient matrix by its
+symmetric part.
+\end{proof}
+
+Fix \(Q,\beta,\Delta\) from Lemma~\ref{lem:eight-separation}. The
+squared block norms of any projection of \(\mathcal T\)-trace one
+sum to one. The inequality we want to recover from binary measurements
+assigns the coefficient \(Q_{jl}\) to each such block. We next identify
+a trace calculation in which these squared norms can occur with
+different coefficients.
+
+\subsection{The second-order variation of the positive part}
+
+Take two real numbers \(\lambda>0>\mu\) and perturb the diagonal
+matrix with these entries by a self-adjoint matrix. The result is
+\[
+ \begin{pmatrix}\lambda&0\\0&\mu\end{pmatrix}
+      +t\begin{pmatrix}a&z\\\overline z&b\end{pmatrix}.
+\]
+For small \(t\) there is just one positive eigenvalue \(\lambda(t)\).
+Its characteristic equation gives
+\[
+ \lambda(t)=\lambda+ta+
+     \frac{t^2|z|^2}{\lambda(t)-\mu-tb}
+   =\lambda+ta+t^2\frac{|z|^2}{\lambda-\mu}+O(t^3).
+\]
+The positive part $A_+$ of a self-adjoint operator is obtained by
+applying the function $s\mapsto\max(s,0)$ to its spectrum. In this
+example its trace is $\lambda(t)$. Its quadratic
+term measures the squared off-diagonal entry with a weight determined
+by the two unperturbed eigenvalues.
+
+In larger matrices the same calculation involves each block between a
+positive and a negative eigenspace. The following expansion applies
+also when the entries of the perturbation are operators.
+
+\begin{lemma}[Second-order trace expansion]\label{lem:eight-variation}
+Let \(H\in M_d(\mathbb C)\) be invertible and self-adjoint, with spectral
+projections \(e_\lambda\), and let \(E=1_{(0,\infty)}(H)\). Regard \(H\)
+as a matrix over any finite von Neumann algebra with tracial state by
+tensoring it with the identity. For a self-adjoint contraction \(U\)
+in that matrix algebra and real \(t\) sufficiently close to zero,
+\begin{align}
+ \mathcal T((H+tU)_+)
+  &=\mathcal T(H_+)+t\mathcal T(EU)+t^2\mathcal V_H(U)+O_H(t^3),
+           \label{eq:eight-expansion}\\
+ \mathcal V_H(U)
+  &=\sum_{\lambda>0>\mu}
+       \frac{\|e_\lambda U e_\mu\|_{2,\mathcal T}^2}{\lambda-\mu}.
+           \notag
+\end{align}
+Here the sum runs over eigenvalues of \(H\). There are constants
+\(t_H>0\), \(C_H<\infty\), depending only on \(H\), for which the
+remainder has absolute value at most \(C_H|t|^3\) whenever
+\(|t|<t_H\).
+\end{lemma}
+
+\begin{proof}
+We use the usual contour
+formula for a separated part of the spectrum~\cite[Chapters~II and VII]{Kato1966}.
+To verify the coefficient, enclose the positive eigenvalues in a contour disjoint from the
+negative ones. For small \(|t|\), the same contour gives \((H+tU)_+\)
+by integrating \(w(w-H-tU)^{-1}\) with the factor
+\((2\pi\mathrm i)^{-1}\). Expand the resolvent in powers of \(t\).
+Taking the trace of the linear term retains its diagonal blocks and
+gives \(\mathcal T(EU)\). For an ordered pair of levels
+\(\lambda,\mu\), the quadratic term has a scalar factor
+\(w(w-\lambda)^{-2}(w-\mu)^{-1}\). Two levels of the same sign
+give zero integral. Indeed, their poles are both outside the contour or
+both inside it, and the integrand is \(O(|w|^{-2})\) at infinity.
+For \(\lambda>0>\mu\), the two orderings multiply the same squared
+block norm. Adding their residues at \(\lambda\) gives
+\((\lambda-\mu)^{-1}\). This proves \eqref{eq:eight-expansion}.
+The resolvent on the contour, the matrix size and \(\|U\|\le1\)
+bound the remainder by \(C_H|t|^3\) uniformly in \(U\) and in the
+tracial algebra.
+\end{proof}
+
+Why does the trace of a positive part help with a table of pairwise
+traces? If \(G\) is a projection, introduce one further projection,
+\(P_t=1_{(0,\infty)}(H+tG)\). Then
+\[
+ \mathcal T((H+tG)_+)=\mathcal T(P_tH)+t\mathcal T(P_tG).
+\]
+With the fixed factor between the normalized and unnormalized traces,
+the second pairing is determined by one table entry. The first pairing
+is determined as soon as \(H\) is a linear combination of available
+projections. In another realization the projection corresponding to
+\(P_t\) need not be the positive spectral projection. Its pairing
+with the perturbed operator still gives a lower bound for the trace
+of the positive part.
+It remains to choose \(H\) and a copy of \(g_*\) so that the
+quadratic coefficient in \eqref{eq:eight-expansion} gives the
+inequality \eqref{eq:eight-separation}.
+
+\subsection{Choosing the coordinates and the weights}
+
+We need control over many differences \(\lambda-\mu\), using a fixed
+number of binary measurements. Appendix~\ref{sec:clock} constructs
+six projections with the following property. Choose a cyclic binary
+word of length \(k\) with both digits and with distinct cyclic shifts.
+At position \(i\), read the word periodically as a binary fraction
+\(u_i\) starting with the digit \(\epsilon_i\). Doubling \(u_i\)
+gives integer part \(\epsilon_i\) and fractional part \(u_{i+1}\).
+Set \(r=1/\max_j u_j\) and \(x_i=ru_i\).
+Thus \(x_{i+1}=2x_i-r\epsilon_i\), with indices taken modulo \(k\).
+The construction uses six scalar matrix
+projections
+\[
+                            p_0,\ q_0,\ p_1,\ q_1,\ B,\ Z
+\]
+on \(\mathbb C^{2k}\). Use horizontal and vertical basis vectors
+\(h_i,v_i\) at each position, and write \(e_i,f_i\) for their
+projections. Lemma~\ref{lem:clock-data} gives the following coordinates.
+On the plane \((h_i,v_i)\) the first difference
+\(H_0=p_0-q_0\) is diagonal with entries \(x_i,-x_i\). The second
+difference \(H_1=p_1-q_1\) has the same entries on the shifted plane
+\((h_{i-1},v_i)\). Their difference cancels the vertical terms. With
+the fifth projection \(B=\sum_i\epsilon_i e_i\) and the recurrence for
+the \(x_i\), this gives the horizontal and vertical levels separately,
+\[
+ A_0=H_1-H_0+rB=\sum_i x_i e_i,\qquad
+ Y=A_0-H_0=\sum_i x_i f_i .
+\]
+Taking \(H=\gamma A_0-Y\), where \(\gamma>0\), assigns a positive
+level \(\gamma x_i\) to \(h_i\) and a negative level \(-x_i\) to
+\(v_i\). This gives the denominator \(\gamma x_i+x_{i'}\) in
+\eqref{eq:eight-expansion}.
+
+The sixth projection \(Z\) contains the vertical line at the unique
+position where \(x_i=1\). Appendix~\ref{sec:clock} uses this line to
+recover the whole cycle. By Lemma~\ref{lem:clock},
+any finite factor realizing the same pairwise traces has coordinates
+\(M_{2k}(\mathcal F)\) in which all six projections are these scalar
+matrices tensored with \(1_{\mathcal F}\). In particular \(H\) has
+the same levels in the second realization. The normalized trace in
+these coordinates is \(\mathcal T/(2k)\).
+
+We can use several positions to represent a single block index of
+\(g_*\). To see how, consider two of the six projections. In the plane
+\((h_i,v_i)\), the range of \(q_0\) is spanned by the unit vector with coordinates \((\sqrt{(1-x_i)/2},\sqrt{(1+x_i)/2})\).
+For \(q_1\) the corresponding vector has the same coordinates
+in the shifted plane \((h_{i-1},v_i)\), with indices read cyclically.
+Consider a vector in the kernel of \(q_0\). Its horizontal coordinates determine both the
+action of \(q_1\) and the compression of the horizontal projection.
+
+\begin{lemma}[Compression to $\ker q_0$]\label{lem:eight-kernel}
+Let \(E=\sum_i e_i\) be the horizontal projection and
+\(\rho(x)=(1-x)/(1+x)\). For \(u=(\xi_i,\zeta_i)_i\in\ker q_0\), one has
+\(\zeta_i=-\sqrt{\rho(x_i)}\,\xi_i\) and
+\begin{equation}\label{eq:eight-difference}
+ \|q_1u\|^2=\tfrac12\sum_i(1-x_i)\|\xi_{i-1}-\xi_i\|^2 .
+\end{equation}
+The compression of \(E\) to the same kernel satisfies
+\begin{equation}\label{eq:eight-horizontal}
+ (1-q_0)E(1-q_0)
+   =\tfrac12(1-q_0)(1+A_0+Y)(1-q_0).
+\end{equation}
+Both identities remain valid after tensoring with an identity operator.
+\end{lemma}
+
+\begin{proof}
+Orthogonality of \(u\) to the range of \(q_0\) in the \(i\)-th plane
+gives \(\sqrt{1-x_i}\,\xi_i+\sqrt{1+x_i}\,\zeta_i=0\). Substitute
+the resulting value of \(\zeta_i\) into the component of \(u\) along
+the range of \(q_1\) in \((h_{i-1},v_i)\). This component is
+\(\sqrt{(1-x_i)/2}\,(\xi_{i-1}-\xi_i)\). The shifted planes are
+orthogonal, which proves \eqref{eq:eight-difference}.
+
+In the plane \((h_i,v_i)\), the squared horizontal coordinate of a
+unit vector in \(\ker q_0\) is \(1/(1+\rho(x_i))=(1+x_i)/2\).
+Since \(A_0+Y\) acts by \(x_i\) on the entire plane, both sides of
+\eqref{eq:eight-horizontal} have this compression on the kernel and
+vanish on its orthogonal complement. The calculations also hold for
+vectors with coordinates in a multiplicity Hilbert space.
+\end{proof}
+
+For a projection supported on \(\ker q_0\), its pairing with \(E\)
+is therefore determined by its trace and its pairings with the available
+projections. This will identify the linear term in the expansion of
+Lemma~\ref{lem:eight-variation}. The difference formula gives another
+way to constrain the seventh projection.
+
+Partition the cycle into \(m\) successive intervals \(I_j\).
+A vector whose horizontal coordinates are constant on each
+interval contributes to \eqref{eq:eight-difference} only at the
+first positions of the intervals. Thus if \(x_i\) is close to one
+at those positions, these vectors have small \(q_1\)-components.
+If \(1-x_i\) is bounded below inside the intervals, the same
+identity controls how much a vector with small \(q_1\)-component
+can vary within each interval. This gives a way to impose the
+desired block structure on a competing realization.
+
+More explicitly, take one vector in \(\ker q_0\) for each \(I_j\),
+with horizontal coordinates equal to its indicator. Its squared norm is
+\[
+                         d_j=\sum_{i\in I_j}(1+\rho(x_i)).
+\]
+The supports for different intervals are disjoint. After normalization
+these vectors are the columns of an isometry
+\(V\colon\mathbb C^m\to\mathbb C^{2k}\). For a projection \(g\in M_m(\mathcal F)\),
+the projection \(VgV^*\) acts on this subspace, with \(V\) tensored by
+the identity on the multiplicity space. We can now compute the coefficient
+of each block of \(g\) before choosing a particular word.
+
+\begin{lemma}[Quadratic coefficient for a fixed partition]\label{lem:eight-block-coefficients}
+Fix a cyclic word and a partition as above. Let \(\gamma>0\),
+put \(H=\gamma A_0-Y\), and set
+\begin{equation}\label{eq:eight-kernel}
+ K_\gamma(x,y)=\tfrac12\left(\frac{\rho(y)}{\gamma x+y}
+                         +\frac{\rho(x)}{\gamma y+x}\right).
+\end{equation}
+For every projection \(g\in M_m(\mathcal F)\) over a finite von Neumann
+algebra with tracial state, the coefficient of \(t^2\) in
+Lemma~\ref{lem:eight-variation} is
+\begin{equation}\label{eq:eight-weights}
+ \mathcal V_H(VgV^*)=\sum_{j,l} w_{jl}\|g_{jl}\|_2^2,\qquad
+ w_{jl}=\frac{1}{d_jd_l}\sum_{i\in I_j}\sum_{i'\in I_l}
+                                      K_\gamma(x_i,x_{i'}).
+\end{equation}
+The block norms on the right are taken with respect to the trace of \(\mathcal F\).
+\end{lemma}
+
+\begin{proof}
+For \(i\in I_j\), \(i'\in I_l\), the horizontal coordinate of column
+\(j\) of \(V\) at \(i\) is \(d_j^{-1/2}\), and the vertical coordinate
+of column \(l\) at \(i'\) is \(-\sqrt{\rho(x_{i'})/d_l}\). Therefore
+\[
+ \|e_i VgV^*f_{i'}\|_{2,\mathcal T}^2
+             =\frac{\rho(x_{i'})}{d_j d_l}\,\|g_{jl}\|_2^2 .
+\]
+Lemma~\ref{lem:eight-variation} divides this quantity by the eigenvalue
+difference \(\gamma x_i+x_{i'}\) and sums over all \(i,i'\). Since
+\(g_{lj}=g_{jl}^*\), the squared block norms are symmetric in \(j,l\).
+Averaging the sum with the one obtained by interchanging \(i,i'\)
+gives~\eqref{eq:eight-weights}.
+\end{proof}
+
+The separating inequality assigns \(Q_{jl}\) to block \(j,l\). For
+projections of \(\mathcal T\)-trace one, the squared block norms sum to
+one by Lemma~\ref{lem:eight-blocks}. Replacing each weight \(Q_{jl}\)
+by \(c_0+\alpha Q_{jl}\) therefore multiplies the difference between any
+two weighted sums by \(\alpha\). To preserve the separation, we may
+choose any \(c_0\in\mathbb R\) and \(\alpha>0\), provided the coefficients
+of the word approximate these weights closely enough.
+
+\begin{lemma}[Approximation of the prescribed coefficients]\label{lem:eight-weights}
+For every real symmetric \(m\times m\) matrix \(Q\) there exist
+\(c_0\in\mathbb R\), \(\alpha>0\) and a sequence \(\eta_R\to0\) with
+the following property. For each sufficiently large integer \(R\) one
+can choose a word of length \(k=mR^2+O(R)\) and a partition into \(m\)
+intervals. Put \(H=256A_0-Y\) and form \(V\) from the intervals as above.
+For every finite von Neumann algebra \(\mathcal F\) with tracial state
+and every projection \(g\in M_m(\mathcal F)\) with \(\mathcal T(g)=1\),
+we have
+\[
+ \left|\mathcal V_H(VgV^*)-
+      \left(c_0+\alpha\sum_{j,l}Q_{jl}\|g_{jl}\|_2^2\right)\right|
+ \le\eta_R .
+\]
+If \(S\) is the set of initial positions of the intervals, the levels satisfy
+\[
+ x_i\ge c'>0,\qquad 1-x_i\le C2^{-3R}\ (i\in S),\qquad
+ 1-x_i\ge c>0\ (i\notin S)
+\]
+with \(c',c,C\) independent of \(R\).
+\end{lemma}
+
+\begin{proof}
+Apply Lemma~\ref{lem:eight-block-coefficients} with \(\gamma=256\).
+Dividing both numerator and denominator of \(w_{jl}\) by \(|I_j||I_l|\)
+expresses it in terms of the interval averages in Proposition~\ref{prop:word}.
+For \(\gamma=256=2^8\), two sufficiently
+small dyadic levels eight binary places apart give a two-dimensional
+form of mixed sign for \(K_{256}\). Appendix~\ref{sec:weights} uses
+several widely separated pairs to obtain enough positive and negative
+directions for the given \(Q\). Proposition~\ref{prop:word} gives
+the claimed bounds on the levels and constants \(c_0,\alpha\) such that
+\begin{equation}\label{eq:eight-eta}
+     \eta_R=\max_{j,l}|w_{jl}-(c_0+\alpha Q_{jl})|\longrightarrow0 .
+\end{equation}
+Multiplying the coefficient errors by \(\|g_{jl}\|_2^2\) and summing
+proves the assertion, since these numbers are nonnegative and sum to
+\(\mathcal T(g)=1\).
+\end{proof}
+
+\input{sections/matrix-limits}
+
+\subsection{The first seven projections in a matching realization}
+
+Let \(D=VV^*\), the projection onto the vectors in \(\ker q_0\) whose
+horizontal coordinates are constant on each interval \(I_j\). The word
+chosen in Lemma~\ref{lem:eight-weights} makes \(1-x_i\) small at each
+interval start and keeps it bounded below at all other positions. The
+two conditions give estimates in opposite directions.
+
+\begin{lemma}[Estimates on the interval subspace]\label{lem:eight-interval}
+Write \(S\) for the set of initial positions. If \(1-x_i\le a\)
+for \(i\in S\) and \(1-x_i\ge b>0\) for \(i\notin S\), then
+\[
+  \|q_1u\|^2\le 2a\|u\|^2 \quad (u\in\operatorname{ran}D),
+  \qquad
+  \|(1-D)u\|^2\le \frac{4k^2}{b}\|q_1u\|^2
+       \quad (u\in\ker q_0).
+\]
+Both estimates hold with Hilbert-space-valued coordinates.
+\end{lemma}
+
+\begin{proof}
+For \(u\in\operatorname{ran}D\), let \(a_j\) be the horizontal value
+on \(I_j\). In~\eqref{eq:eight-difference} of Lemma~\ref{lem:eight-kernel},
+the jumps occur only at the starts of the intervals. Their squared norms
+sum to at most \(4\sum_j\|a_j\|^2\le 4\|u\|^2\).
+Multiplying by \(a/2\) gives the first estimate.
+
+For \(u\in\ker q_0\), with horizontal coordinates \(\xi_i\), choose
+a vector in \(\operatorname{ran}D\) whose horizontal value on \(I_j\) is
+\(\xi_{s_j}\), where \(s_j\) is the first position of \(I_j\). The
+difference \(\xi_i-\xi_{s_j}\) is a sum of at most \(k\) successive
+differences inside \(I_j\). By Cauchy--Schwarz, summing the squared
+errors on each interval and then over the intervals gives
+\[
+ \sum_j\sum_{i\in I_j}\|\xi_i-\xi_{s_j}\|^2
+       \le k^2\sum_{i\notin S}\|\xi_i-\xi_{i-1}\|^2 .
+\]
+The vertical coordinates are determined by the horizontal ones. Including
+them multiplies each summand on the left by \(1+\rho(x_i)\le2\).
+Equation~\eqref{eq:eight-difference} bounds the sum on the right by
+\(2\|q_1u\|^2/b\) before multiplication by \(k^2\). Taking the
+distance to \(\operatorname{ran}D\) proves the second estimate.
+\end{proof}
+
+Choose \(G_*=Vg_*V^*\) as the seventh projection. Its range lies in
+\(\operatorname{ran}D\), so the first estimate bounds its pairing with
+\(q_1\). A second realization has the same pairing. The second estimate
+then bounds how far its seventh projection can lie from this subspace.
+
+\begin{lemma}[Approximation of the seventh projection]\label{lem:eight-seven}
+Fix a word and partition from Lemma~\ref{lem:eight-weights}. Suppose that
+the pairwise traces of
+\((p_0,q_0,p_1,q_1,B,Z,G_*)\) are realized in \(\mathcal R^\omega\).
+In the coordinates \(M_{2k}(\mathcal F)\) determined by the first six,
+let \(G\) denote the seventh projection. Then \(q_0G=0\) and
+\(\mathcal T(G)=1\). There is a projection \(g'\in M_m(\mathcal F)\)
+of \(\mathcal T\)-trace one such that \(G'=Vg'V^*\) satisfies
+\begin{equation}\label{eq:eight-round}
+ \|G-G'\|_{2,\mathcal T}^2\le Ck^2 2^{-3R},
+\end{equation}
+and its block norms satisfy
+\begin{equation}\label{eq:eight-competitor}
+ (\|g'_{jl}\|_2^2)_{jl}\in\mathcal W_m .
+\end{equation}
+Here \(C\) is independent of \(R\) and of the realization.
+\end{lemma}
+
+\begin{proof}
+We first identify two pairings that the table prescribes.
+Since \(V\) is an isometry with range in \(\ker q_0\), we have
+\(\mathcal T(G_*)=\mathcal T(g_*)=1\) and \(q_0G_*=0\).
+By Lemma~\ref{lem:eight-weights}, the first estimate of
+Lemma~\ref{lem:eight-interval} applies with \(a=C2^{-3R}\).
+Restricting it to the range of \(G_*\) and taking the trace gives
+\begin{equation}\label{eq:eight-small}
+                         \mathcal T(q_1G_*)\le C2^{-3R}.
+\end{equation}
+
+In the realization in \(\mathcal R^\omega\), use the coordinates
+given by Lemma~\ref{lem:clock}. The diagonal entry for
+\(G\) gives \(\mathcal T(G)=1\). Its pairing with \(q_0\) gives
+\(\|q_0G\|_{2,\mathcal T}^2=\mathcal T(q_0G)=0\), so \(q_0G=0\).
+Its pairing with \(q_1\) gives the same upper bound
+\(\mathcal T(q_1G)\le C2^{-3R}\) as in \eqref{eq:eight-small}.
+
+The second estimate of Lemma~\ref{lem:eight-interval} applies on
+\(\operatorname{ran}G\subseteq\ker q_0\), with \(b=c\) independent
+of \(R\) by Lemma~\ref{lem:eight-weights}. Taking the trace on this range gives
+\[
+ \delta=\mathcal T((1-D)G)\le (4k^2/c)\,\mathcal T(q_1G)
+                         \le Ck^2 2^{-3R}.
+\]
+
+Compressing \(G\) to \(D\) need not give a projection of trace one.
+Instead take the range projection of \(DG\). It is dominated by
+\(D\) and its trace is at most \(\mathcal T(G)=1\), by polar
+decomposition. As \(\mathcal R^\omega\) is a diffuse finite factor
+and \(\mathcal T(D)=m\), we may enlarge this range projection within
+\(D\) to a projection \(G'\) of \(\mathcal T\)-trace one.
+Since \(G'\le D\) and \(G'\) contains the range of \(DG\), we have
+\(G'G=DG\). Consequently
+\[
+ \|G-G'\|_{2,\mathcal T}^2
+       =2-2\mathcal T(G'G)=2\mathcal T((1-D)G)=2\delta ,
+\]
+which proves \eqref{eq:eight-round}.
+Write \(g'=V^*G'V\), so \(G'=Vg'V^*\). Lemma~\ref{lem:eight-blocks}
+identifies \((\|g'_{jl}\|_2^2)_{jl}\) as the moment matrix of a POVM
+on the range of \(g'\). Via \(V\), this is a POVM in
+\(G'\mathcal R^\omega G'\). Here again \(\mathcal T(G')=1\), so
+the normalized corner trace is the restriction of \(\mathcal T\).
+By Lemma~\ref{lem:corner-povm} its moments are limits of matrix
+POVM moments. This proves \eqref{eq:eight-competitor}.
+\end{proof}
+
+\subsection{Comparing the two spectral measurements}
+
+With \(H=256A_0-Y\), choose the eighth projection to be
+\(P_t=1_{(0,\infty)}(H+tG_*)\) for \(t>0\).
+The table in question is now the moment matrix of
+\[
+                  (p_0,q_0,p_1,q_1,B,Z,G_*,P_t).
+\]
+The extra table entries give an upper bound for the difference
+between two quadratic coefficients.
+
+\begin{lemma}[Comparison using the eighth projection]\label{lem:eight-comparison}
+Fix \(R\) and its word as in Lemma~\ref{lem:eight-weights}. For every
+sufficiently small \(t>0\) for which the pairwise moments of the eight projections
+are realized in \(\mathcal R^\omega\), the projection \(G'\) obtained
+from the first seven by Lemma~\ref{lem:eight-seven} satisfies
+\begin{equation}\label{eq:eight-comparison}
+ \mathcal V_H(G_*)-\mathcal V_H(G')\le Ck2^{-3R/2}+C_Rt .
+\end{equation}
+The constant \(C\) is independent of \(R\). Both \(C_R\) and the upper
+bound on \(t\) can be chosen independently of the realization.
+\end{lemma}
+
+\begin{proof}
+Let \(G,P\) be the last two projections in the given realization in
+\(\mathcal R^\omega\). The first six give the same scalar \(H\) as in
+the original algebra by Lemma~\ref{lem:clock}. The formulas for \(A_0,Y\)
+in Lemma~\ref{lem:clock-data} express \(H=256A_0-Y\) as a linear combination
+of the available projections. Thus the pairings of \(P\) with \(H,G\)
+agree with those of \(P_t\) with \(H,G_*\). For a self-adjoint \(A\),
+write \(A=A_+-A_-\). Since \(0\le P\le1\), we have
+\(\mathcal T(PA)\le\mathcal T(PA_+)\le\mathcal T(A_+)\), with equality
+at \(P=1_{(0,\infty)}(A)\). Applying this to the perturbed operators gives
+\begin{equation}\label{eq:eight-variational}
+ \mathcal T((H+tG)_+)\ge \mathcal T(P(H+tG))
+      =\mathcal T(P_t(H+tG_*))=\mathcal T((H+tG_*)_+).
+\end{equation}
+
+The constant term in Lemma~\ref{lem:eight-variation} depends only on
+the scalar matrix \(H\). For the linear term, both \(G\) and \(G_*\)
+have range in \(\ker q_0\). Applying Lemma~\ref{lem:eight-kernel} in the
+form~\eqref{eq:eight-horizontal} and
+using their equal pairings with \(1,A_0,Y\) gives
+\begin{equation}\label{eq:eight-first}
+  \mathcal T(EG)=\tfrac12\mathcal T((1+A_0+Y)G)=\mathcal T(EG_*).
+\end{equation}
+After cancelling these two orders and dividing by \(t^2\),
+\eqref{eq:eight-variational} yields
+\(\mathcal V_H(G_*)\le\mathcal V_H(G)+C_R t\) for all sufficiently
+small positive \(t\) for which a matching realization exists. Here
+\(C_R\) is independent of that realization, since the remainder in
+\eqref{eq:eight-expansion} is uniform for our fixed word.
+
+We can replace \(G\) by \(G'\) in this last estimate. All denominators
+in \(\mathcal V_H\) are at least \(257c'\), and the blocks
+\(e_i U f_{i'}\) are mutually orthogonal in the trace inner product.
+Cauchy--Schwarz applied to the difference of squared block norms gives
+\[
+ |\mathcal V_H(G)-\mathcal V_H(G')|
+  \le \frac{\|G\|_{2,\mathcal T}+\|G'\|_{2,\mathcal T}}{257c'}
+                  \|G-G'\|_{2,\mathcal T}.
+\]
+The two norms in the numerator are one. The estimate
+\eqref{eq:eight-round} of Lemma~\ref{lem:eight-seven} therefore gives
+\eqref{eq:eight-comparison}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:compression}]
+Apply Lemma~\ref{lem:eight-blocks} to the \(2h\) effects of the given
+family to obtain \(g_*\). Take \(Q,\beta,\Delta\) from
+Lemma~\ref{lem:eight-separation} and choose the words of
+Lemma~\ref{lem:eight-weights} for this \(Q\).
+For a given word and a sufficiently small \(t>0\), suppose that
+the moment matrix of the eight projections above belongs to the matrix
+closure. By Lemma~\ref{lem:eight-ultrapower} it is realized in
+\(\mathcal R^\omega\). Lemma~\ref{lem:eight-seven} then gives
+\(G'=Vg'V^*\) with \((\|g'_{jl}\|_2^2)_{jl}\in\mathcal W_m\).
+
+The weighted block sum for \(g_*\) equals \(\beta+\Delta\),
+whereas the corresponding sum for \(g'\) is at most \(\beta\), by
+\eqref{eq:eight-separation}. Applying Lemma~\ref{lem:eight-weights}
+to both projections gives
+\[
+ \mathcal V_H(G_*)-\mathcal V_H(G')\ge\alpha\Delta-2\eta_R .
+\]
+Lemma~\ref{lem:eight-comparison} bounds the same difference from above.
+A matching realization would therefore require
+\[
+                      \alpha\Delta
+           \le 2\eta_R+C k2^{-3R/2}+C_Rt .
+\]
+By \eqref{eq:eight-eta} and \(k=mR^2+O(R)\), we can first choose
+a finite \(R\) for which the first two errors together are less than
+\(\alpha\Delta/2\). Keeping this word fixed, choose \(t>0\) small
+enough for the expansion and for \(C_Rt<\alpha\Delta/2\).
+The inequality is now impossible. With these choices the six scalar
+projections, \(G_*\) and \(P_t\) belong to \(M_{2k}(N)\) and have
+a moment matrix outside \(\overline{\mathcal D_{\mathrm{fin}}(8)}\).
+\end{proof}
+
+\begin{corollary}\label{thm:eight}
+\(C_{\mathrm{qa}}^s(8,2)\subsetneq C_{\mathrm{qc}}^s(8,2)\).
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:nonapproximable-family} supplies a finite family of
+projections whose pairwise moments do not admit matrix approximation.
+Theorem~\ref{thm:compression} gives eight projections with this
+property. Proposition~\ref{prop:moments} turns their moments into a
+synchronous commuting-operator correlation outside the closure of
+the finite-dimensional correlations.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Corollary~\ref{cor:four} gives the four-question equality, and
+Corollary~\ref{thm:eight} gives the eight-question strict inclusion.
+\end{proof}

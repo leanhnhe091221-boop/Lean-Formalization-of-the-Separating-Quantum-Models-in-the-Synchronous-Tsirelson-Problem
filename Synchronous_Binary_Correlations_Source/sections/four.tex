@@ -1,0 +1,283 @@
+\section{Approximation for four projections}\label{sec:four}
+
+By Proposition~\ref{prop:moments}, a synchronous commuting-operator table on four questions
+is determined by ten numbers, the four traces $\tau(P_i)$ and the six
+traces $\tau(P_iP_j)$ with $i<j$. To approximate the table, we need one
+tuple of matrix projections that approximates all ten numbers at once.
+
+\begin{theorem}\label{thm:four}
+Let $P_1,\ldots,P_4$ be projections in a finite von Neumann algebra with a faithful
+normal tracial state $\tau$. For every $\varepsilon>0$ there are $d\ge1$ and
+projections $E_1,\ldots,E_4\in M_d(\mathbb C)$ such that
+\[
+  \max_{1\le i,j\le4}
+  \big|\tau(P_iP_j)-\operatorname{tr}_d(E_iE_j)\big|<\varepsilon.
+\]
+\end{theorem}
+
+\subsection{What a failure of approximation would imply}
+
+If matrix approximation fails, we can choose a tuple at which to study the
+failure. A linear functional separates a moment matrix from the closed
+convex set of matrix approximations. At a tuple maximizing this functional,
+varying any one projection gives a commutation relation. The strict
+separation also leaves some freedom in the coefficients of these relations.
+
+\begin{lemma}[Commutation relations at a maximum]\label{lem:four-stationary}
+If $\mathcal D(4)$ contains a matrix outside
+$\overline{\mathcal D_{\mathrm{fin}}(4)}$, there are four projections
+$P_1,\ldots,P_4$ in a finite von Neumann algebra with faithful normal tracial
+state $\tau$ such that their moment matrix lies outside the same closure
+and they satisfy
+\begin{equation}\label{eq:four-stationary}
+       \left[P_i,\sum_{j=1}^4c_{ij}P_j\right]=0\qquad(1\le i\le4).
+\end{equation}
+Here $c_{ji}=c_{ij}$, $c_{ii}=0$, and the six real numbers $c_{ij}$
+with $i<j$ are algebraically independent over $\mathbb Q$.
+\end{lemma}
+\begin{proof}
+Fix a moment matrix $M_0$ outside the closure. By Proposition~\ref{prop:moments}
+the closure is convex, so strict separation gives a
+real linear functional whose value at $M_0$ exceeds its supremum on the
+closure. A symmetric $4\times4$ matrix $M=(m_{ij})$ has four diagonal and
+six off-diagonal coordinates, so we may write the functional as
+\begin{equation}\label{eq:four-functional}
+ L_{b,c}(M)=\sum_{i=1}^4 b_i m_{ii}+\sum_{i<j}c_{ij}m_{ij}.
+\end{equation}
+Changing the off-diagonal weights from $c$ to $c'$ changes the value by at
+most $\sum_{i<j}|c_{ij}-c'_{ij}|$, uniformly on $\mathcal D(4)$, because
+$0\le m_{ij}\le1$. Hence strict separation persists throughout an open
+neighborhood of $c$, with $b$ fixed.
+
+Within that neighborhood we can choose the six weights to satisfy no
+nonzero polynomial relation with rational coefficients. Indeed, each such
+polynomial has a closed zero set with empty interior. There are countably
+many of them, so their union cannot cover the neighborhood by the Baire
+category theorem. Use these weights for $c$. By compactness of
+$\mathcal D(4)$, the functional attains a maximum there. This maximum is
+at least $L_{b,c}(M_0)$, so its moment matrix lies outside the matrix
+closure. Take projections $P_1,\ldots,P_4$ realizing the maximum.
+
+If only $P_i$ varies by unitary conjugation, its trace stays fixed. The
+terms of~\eqref{eq:four-functional} that can change add up to
+$\tau(P_iK_i)$, where $K_i=\sum_j c_{ij}P_j$. Vary $P_i$ through
+$e^{\mathrm i tT}P_i e^{-\mathrm i tT}$ for a self-adjoint element $T$
+of the ambient algebra. At the maximum the derivative at $t=0$ vanishes,
+so
+\[
+       0=\mathrm i\tau([T,P_i]K_i)=\tau\bigl(T\,\mathrm i[P_i,K_i]\bigr).
+\]
+Taking $T=\mathrm i[P_i,K_i]$, which is self-adjoint, gives
+$\tau(T^2)=0$. Faithfulness yields $T=0$ as claimed.
+\end{proof}
+
+Dykema, Paulsen and Prakash used this variation for three equally
+weighted projections~\cite[Proposition~14 and Corollary~15]{Delta}.
+Russell obtained~\eqref{eq:four-stationary} for arbitrary weights and any
+number of projections~\cite[Proposition~14]{Russell}.
+
+\subsection{How word growth gives a matrix approximation}
+
+For the tuple in Lemma~\ref{lem:four-stationary}, each commutation
+relation involves only products of length two. Multiplying on the left
+and right gives relations among longer products. To measure their effect,
+let $F_k$ be the complex span of all words of length at most $k$ in the
+projections, including the empty word $1$. In four letters there are $4^k$
+formal words of length $k$. The following criterion explains why reducing
+the number of independent words to a polynomial in $k$ would settle the
+approximation problem at the maximum.
+
+\begin{lemma}[Matrix approximation from subexponential growth]\label{lem:four-nuclear}
+Let $P_1,\ldots,P_n$ be projections in a unital $C^*$-algebra with tracial
+state $\tau$, and form $F_k$ from these projections. If
+$\lim_{k\to\infty}(\dim F_k)^{1/k}=1$, then
+$(\tau(P_iP_j))_{ij}\in\overline{\mathcal D_{\mathrm{fin}}(n)}$.
+\end{lemma}
+\begin{proof}
+Put $A=C^*(1,P_1,\ldots,P_n)$. By the growth criterion of Kirchberg and
+Vaillant~\cite[Corollary~2.2]{KV}, the stated bound makes $A$ nuclear.
+We explain how nuclearity applies to these particular moments. On
+$L^2(A,\tau)$, Alice can act by left multiplication and Bob by right
+multiplication. The two actions commute, and the vector $1$ gives the
+expectation $\tau(ab)$ for left multiplication by $a$ and right
+multiplication by $b$. Because composition reverses order on the right,
+Bob's algebra is the opposite algebra $A^{\mathrm{op}}$. Thus we have a
+state on the maximal tensor product $A\otimes_{\max}A^{\mathrm{op}}$, the
+completion associated with commuting representations. Its values are
+\[
+ \omega(a\otimes b^{\mathrm{op}})=\tau(ab),
+ \qquad a,b\in A.
+\]
+Nuclearity says that the maximal and minimal tensor norms agree when one
+factor is $A$. We may therefore regard $\omega$ as a state on
+$A\otimes_{\min}A^{\mathrm{op}}$, represented faithfully on a tensor product
+$H\otimes K$ with one algebra acting on each factor.
+
+In this representation, finite convex combinations of vector states approximate
+$\omega$ on any finite list of operators. Indeed, for each self-adjoint
+operator in the represented algebra the supremum over unit vectors is the
+top of its spectrum. The same supremum is obtained over all states, so a
+separating functional cannot separate a state from the weak-$*$ closure of
+these convex combinations. We apply this to our finite list of measurement
+products. Each vector can in turn be approximated by a unit vector in
+$U\otimes V$ for some finite-dimensional subspaces $U\subset H$, $V\subset K$.
+
+It remains to put the projections themselves on finite-dimensional spaces.
+For Alice, let $E_i$ be the image of $P_i$ in the representation on $H$ and
+work in $U'=U+\sum_i E_iU$. On $U'$ use the orthogonal projection onto
+$E_iU$. For $u\in U$ it sends $u$ to $E_i u$, because the other component
+$u-E_i u$ is orthogonal to $E_iU$. Thus this finite-dimensional measurement
+and its complement act correctly on the first factor of the chosen vector.
+Doing the same on Bob's side preserves every joint probability for the
+chosen vector. Finite mixtures of the resulting tables belong to
+$C_{\mathrm q}(n,2)$. They converge to the table of $\omega$, whose
+probability of disagreement on each common input is zero since
+$\tau(P_i(1-P_i))=0$. Hence this limit belongs to $C_{\mathrm{qa}}^s(n,2)$.
+The closure theorem of Kim, Paulsen and Schafhauser~\cite[Theorem~3.6]{KPS}
+now gives approximants that are themselves synchronous. By
+Proposition~\ref{prop:moments}, their moment matrices belong to
+$\mathcal D_{\mathrm{fin}}(n)$ and converge to $(\tau(P_iP_j))_{ij}$.
+\end{proof}
+
+\subsection{Counting words in four projections}
+
+To apply Lemma~\ref{lem:four-nuclear}, we need to bound the number of
+independent words of length at most $k$. Consider first the new directions
+at length $k$, namely the quotient $F_k/F_{k-1}$, with $F_{-1}=0$. In
+degree two the projection relation $P_i^2=P_i$ says that the square
+already belongs to $F_1$. Thus the equation for the corresponding degree-one
+generator is $x_i^2=0$. Together with the commutation relations this leads
+to the homogeneous algebra
+\begin{equation}\label{eq:four-graded}
+ B(c)=\mathbb C\langle x_1,x_2,x_3,x_4\rangle\Big/
+ \left(x_i^2,\ \left[x_i,\sum_j c_{ij}x_j\right]\ :\ 1\le i\le4\right).
+\end{equation}
+Write $B(c)_k$ for its degree-$k$ part.
+
+\begin{lemma}[Word spaces and homogeneous relations]\label{lem:four-graded}
+For any four projections satisfying~\eqref{eq:four-stationary},
+\[
+    \dim(F_k/F_{k-1})\le\dim B(c)_k\qquad(k\ge0).
+\]
+\end{lemma}
+\begin{proof}
+The spaces $F_k/F_{k-1}$ form the associated graded algebra, with
+multiplication induced by concatenation. Indeed, changing a representative
+of degree $r$ by a term in $F_{r-1}$ changes its product with a word of
+length $s$ by a term in $F_{r+s-1}$. Thus the class of the product in
+degree $r+s$ is well defined.
+
+Send $x_i$ to the class of $P_i$ in $F_1/F_0$. Its square vanishes in
+$F_2/F_1$, and the commutators in~\eqref{eq:four-stationary} vanish there
+as well. Hence the assignment defines a graded homomorphism from $B(c)$
+to the associated graded algebra. It is onto because the classes of words
+of length $k$ span $F_k/F_{k-1}$. Taking dimensions in degree $k$ proves
+the assertion.
+\end{proof}
+
+At equal weights, the four commutators say that $x_1+x_2+x_3+x_4$
+commutes with each $x_i$. This central element makes the words easier to
+count. To use this count for the algebraically independent weights in
+Lemma~\ref{lem:four-stationary}, we compare the ranks of the relations at
+the two choices.
+
+\begin{lemma}[Comparison with equal weights]\label{lem:four-specialization}
+Let $c^0_{ij}=1$ for all $i<j$. If the six entries of $c$ are algebraically
+independent over $\mathbb Q$, then $\dim B(c)_k\le\dim B(c^0)_k$ for every $k$.
+\end{lemma}
+\begin{proof}
+Fix $k\ge2$. List the $4^k$ free words of length $k$. In this basis, the
+relations in degree $k$ are spanned by the coefficient vectors of $urv$,
+where $r$ is one of the eight quadratic relations in~\eqref{eq:four-graded}
+and $u,v$ are words with $|u|+|v|=k-2$. Write these vectors as columns of
+a matrix. Subtracting its rank from $4^k$ gives $\dim B(c)_k$.
+
+Every entry in this matrix is an integer polynomial in $c$. Choose a
+nonzero minor that witnesses its rank at $c^0$. The determinant of that
+minor is a nonzero polynomial, so it remains nonzero at every algebraically
+independent $c$. The rank at $c$ is therefore at least the rank at $c^0$.
+This argument holds in each degree for the same $c$. Degrees zero and one
+are independent of the weights.
+\end{proof}
+
+It remains to count the words at equal weights. The central element
+$s=x_1+x_2+x_3+x_4$ lets us first count modulo $s$ and then restore its
+powers.
+
+\begin{lemma}[Word count at equal weights]\label{lem:four-special}
+At equal weights, $\dim B(c^0)_k\le(k+1)^2$ for every $k\ge0$.
+\end{lemma}
+\begin{proof}
+Let $B=B(c^0)$. In $B/(s)$ we have $x_4=-(x_1+x_2+x_3)$. Expanding the relation $x_4^2=0$
+gives the following relation among the three remaining anticommutators.
+\[
+ q_{12}+q_{13}+q_{23}=0,\qquad q_{ij}=x_ix_j+x_jx_i.
+\]
+Each $q_{ij}$ commutes with its two letters. For example,
+$x_iq_{ij}=x_ix_jx_i=q_{ij}x_i$, using $x_i^2=0$. Now $q_{13}$ and $q_{23}$
+both commute with $x_3$, so their negative sum $q_{12}$ does as well.
+Permuting the indices shows that all three anticommutators are central.
+
+This makes it possible to order any word. For instance, interchanging the
+out-of-order letters of $x_3x_2x_1$ gives
+\[
+ x_3x_2x_1=-x_1x_2x_3+q_{12}x_3-q_{13}x_2+q_{23}x_1.
+\]
+In general the replacement $x_jx_i=-x_ix_j+q_{ij}$, for $j>i$, removes
+one inversion in the first term. In the second term we move the central
+factor to the front and are left with two fewer letters. The process thus
+terminates. In an ordered word every repeated letter gives a square and
+hence zero. As $q_{23}=-q_{12}-q_{13}$, we obtain the spanning monomials
+\[
+  q_{12}^{a}q_{13}^{b}x_1^{e_1}x_2^{e_2}x_3^{e_3},
+  \qquad a,b\ge0,\quad e_1,e_2,e_3\in\{0,1\}.
+\]
+Each of the three letters contributes a factor $1+t$ to the generating
+series for this list. Each central generator has degree two and arbitrary
+exponent, contributing a factor $(1-t^2)^{-1}$. Finally the kernel of
+$B_k\to(B/(s))_k$ is $s B_{k-1}$ by centrality. The dimension in degree
+$k$ is therefore at most the dimension in the quotient plus $\dim B_{k-1}$.
+Summing this recurrence amounts to allowing arbitrary powers of the
+degree-one element $s$. We find
+\[
+ \dim B_k\ \le\ [t^k]\,\frac{(1+t)^3}{(1-t^2)^2(1-t)}
+ = [t^k]\,\frac{1+t}{(1-t)^3}=(k+1)^2,
+\]
+where $[t^k]$ denotes the coefficient of $t^k$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:four}]
+Suppose $\mathcal D(4)$ contains a matrix outside
+$\overline{\mathcal D_{\mathrm{fin}}(4)}$. By Lemma~\ref{lem:four-stationary}
+we may choose a tuple with moments outside this closure whose projections
+satisfy~\eqref{eq:four-stationary} for algebraically independent weights $c$. For this
+tuple, Lemmas~\ref{lem:four-graded}, \ref{lem:four-specialization}
+and~\ref{lem:four-special} give, respectively,
+\[
+ \dim(F_k/F_{k-1})\le\dim B(c)_k\le\dim B(c^0)_k\le(k+1)^2.
+\]
+Summing over the lengths gives
+\[
+ \dim F_k\le \sum_{j=0}^k(j+1)^2=\frac{(k+1)(k+2)(2k+3)}6 .
+\]
+Since $1\le\dim F_k$ and the upper bound is polynomial,
+$(\dim F_k)^{1/k}\to1$. Lemma~\ref{lem:four-nuclear} therefore puts the
+same moment matrix in $\overline{\mathcal D_{\mathrm{fin}}(4)}$, a
+contradiction. Thus every matrix in $\mathcal D(4)$ is approximable, and
+Proposition~\ref{prop:moments} allows us to use a single full matrix
+algebra with its normalized trace for each prescribed accuracy.
+\end{proof}
+
+\begin{corollary}\label{cor:four}
+\(C_{\mathrm{qa}}^s(4,2)=C_{\mathrm{qc}}^s(4,2)\).
+\end{corollary}
+\begin{proof}
+Let $p\in C_{\mathrm{qc}}^s(4,2)$. By Proposition~\ref{prop:moments}, its
+entries $p(1,1\mid i,j)$ are the pairwise traces of four projections.
+Theorem~\ref{thm:four} gives matrix projections whose pairwise traces
+approximate these entries simultaneously. Formula~\eqref{eq:binary-table}
+then gives convergence of the corresponding finite-dimensional tables to $p$,
+so $p\in C_{\mathrm{qa}}^s(4,2)$. The reverse inclusion follows from
+Proposition~\ref{prop:moments}, since $\mathcal D(4)$ is closed and contains
+$\mathcal D_{\mathrm{fin}}(4)$.
+\end{proof}

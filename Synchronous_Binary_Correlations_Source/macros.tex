@@ -1,0 +1,21 @@
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,left=1.12in,right=1.12in,top=0.98in,bottom=1.03in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks,bookmarksnumbered,pdfencoding=auto]{hyperref}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:~\nolinkurl{#1}}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{1.5em}
+
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{center}\LARGE\@title\par
+  \ifx\@author\@empty\else\medskip{\large\@author\par}\fi
+  \end{center}\vspace{.4em}}
+\makeatother

@@ -1,0 +1,80 @@
+{
+  "status": "full_paper_verified",
+  "release_version": "0.1.0",
+  "verification_started_at": "2026-11-29T07:53:02.340102+00:00",
+  "verification_completed_at": "2026-11-29T08:11:59.093726+00:00",
+  "lean_version": "4.33.1",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "numbered_statements": 37,
+  "numbered_statements_complete": true,
+  "remaining_paper_work": [],
+  "production_modules": 1878,
+  "source_theorems": 10723,
+  "copied_inputs_byte_identical": 1991,
+  "input_hash_manifest": "verification/verified-inputs-sha256.json",
+  "paper_hash_manifest": "verification/source-sha256.json",
+  "four_main_challenge_sha256": "0e54f930e39594338d12ed4926d16a799a331da315e6b8fac00528c4f2e2a6de",
+  "cache_policy": "Relocated cached build: copied matching project/tool artifacts and reused dependency caches at all nine locked revisions; not a full empty-cache recompilation. No caches are distributed.",
+  "audit": {
+    "passed": true,
+    "theorems_including_generated": 20672,
+    "declarations": 39065,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "main_check": {
+    "command": "lake env lean verification/CheckMain.lean",
+    "exit_code": 0,
+    "log": "verification/main.log"
+  },
+  "full_check": {
+    "command": "sh tools/check.sh",
+    "exit_code": 0,
+    "log": "verification/check.log"
+  },
+  "comparator": {
+    "passed": true,
+    "targets": 300,
+    "revision": "3927ad383f208ae977c340a91c48ac9b497d2097",
+    "lean4export_revision": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "configurations": [
+      {
+        "configuration": "verification/comparator.json",
+        "targets": 263,
+        "passed": true,
+        "lean_kernel_replay": "accepted"
+      },
+      {
+        "configuration": "verification/four-chain-comparator.json",
+        "targets": 36,
+        "passed": true,
+        "lean_kernel_replay": "accepted"
+      },
+      {
+        "configuration": "verification/four-comparator.json",
+        "targets": 1,
+        "passed": true,
+        "lean_kernel_replay": "accepted"
+      }
+    ],
+    "nanoda": false,
+    "landrun_isolation": false,
+    "kernel_replay": "Lean default kernel accepted all three configurations"
+  },
+  "controls": {
+    "command": "python3 tools/comparator_controls.py",
+    "exit_code": 0,
+    "correct_proof": "accepted",
+    "changed_statement": "rejected",
+    "sorry_proof": "rejected",
+    "log": "verification/controls.log"
+  },
+  "log_redaction": "Only absolute local release-root paths are replaced with $RELEASE_ROOT; proof output and acceptance messages are preserved.",
+  "tool_executable_sha256_during_verification": {
+    "tools/comparator/.lake/build/bin/comparator": "ba4b7f1ca0a6cb10bd0f73e1110f954209cd4377ef477ed6715f6072cfc80daf",
+    "tools/lean4export/.lake/build/bin/lean4export": "e775ccfbe86c08fa9fea1ec1fe45c46ed168cf48236ff8ba429aa28b05c0623e"
+  }
+}

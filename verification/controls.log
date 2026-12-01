@@ -1,0 +1,3 @@
+PASS Good: accepted
+PASS WrongStatement: rejected as expected
+PASS Unproved: rejected as expected

@@ -1,0 +1,7 @@
+{
+  "challenge_module": "FourChallenge",
+  "solution_module": "FourSolution",
+  "theorem_names": ["FourMain.four_projection_approximation"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}

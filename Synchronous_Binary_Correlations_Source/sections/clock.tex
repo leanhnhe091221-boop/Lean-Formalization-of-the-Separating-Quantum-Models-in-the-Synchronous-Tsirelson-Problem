@@ -1,0 +1,331 @@
+\section{Recovering a cyclic word from six projections}\label{sec:clock}
+
+The construction in Section~\ref{sec:eight} places two additional projections
+in prescribed matrix coordinates. To use these coordinates in a second model, we
+must be able to recover them from the data the two models share, namely the
+pairwise traces of six projections. We start with a two-dimensional calculation
+that puts one real number into these data.
+
+\subsection*{From a pair of projections to a cyclic word}
+
+For $0<x\le1$, set $c=\sqrt{(1+x)/2}$ and $s=\sqrt{(1-x)/2}$.
+The projections onto the unit columns $(c,s)^{\mathsf T}$ and
+$(s,c)^{\mathsf T}$ have difference
+\[
+ \begin{pmatrix}c^2&cs\\cs&s^2\end{pmatrix}
+ -\begin{pmatrix}s^2&cs\\cs&c^2\end{pmatrix}
+ =\begin{pmatrix}x&0\\0&-x\end{pmatrix}.
+\]
+The two coordinate vectors have eigenvalues $x$ and $-x$, respectively. In this
+plane the normalized trace of the product of the projections is
+$(2cs)^2/2=(1-x^2)/2$, which determines $x$. At $x=1$ the two columns
+are the coordinate vectors themselves.
+
+Now let $w=\epsilon_0\cdots\epsilon_{k-1}$ be a binary word containing both
+digits, and read its indices modulo $k$. Assume that $w$ is primitive, so
+its cyclic shifts are distinct. Starting at position $i$, read the word
+periodically to form the binary fraction
+\[
+ u_i=0.\overline{\epsilon_i\epsilon_{i+1}\cdots\epsilon_{i+k-1}}{}_2 .
+\]
+Multiplication by two removes the first digit and gives
+$2u_i=\epsilon_i+u_{i+1}$. Normalize by setting $r=1/\max_i u_i$ and
+$x_i=r u_i$. Since $1/2<\max_i u_i<1$, we have $1<r<2$. The $x_i$ are
+distinct and satisfy
+\begin{equation}\label{eq:clock-recurrence}
+ 0<x_i\le1,\qquad \max_i x_i=1,\qquad x_{i+1}=2x_i-r\epsilon_i .
+\end{equation}
+For example, the three cyclic shifts of $110$ are $110,101,011$. The
+corresponding fractions are $6/7,5/7,3/7$, so normalization gives
+$1,5/6,1/2$ in this order. In general a position with digit zero has $x_i=x_{i+1}/2\le1/2$,
+whereas a position with digit one has $x_i=(x_{i+1}+r)/2>1/2$. In particular,
+knowing $x_i$ determines both the digit and the next value.
+
+Use two copies of $\mathbb C^k$, with horizontal basis vectors $h_i$ and
+vertical basis vectors $v_i$. Denote the corresponding rank-one projections by
+$e_i$ and $f_i$, and the projections onto the two copies by $E$ and $F$.
+First place the two columns for $x_i$ in the plane $(h_i,v_i)$. Then place
+those same columns in the plane $(h_{i-1},v_i)$. To be precise, for $j=0,1$
+let $p_j$ and $q_j$ be the projections onto the respective spans of
+\[
+ c_i h_{i-j}+s_i v_i,\qquad s_i h_{i-j}+c_i v_i,
+ \qquad c_i=\sqrt{(1+x_i)/2},\quad s_i=\sqrt{(1-x_i)/2}.
+\]
+Within each span the displayed columns are orthonormal as $i$ varies.
+Write $H_j=p_j-q_j$ and denote the diagonal matrices of levels on the
+two copies by
+\[
+ A_0=\sum_i x_i e_i,\qquad A_1=\sum_i x_{i+1}e_i,\qquad
+ Y=\sum_i x_i f_i .
+\]
+The fifth projection $B=\sum_i\epsilon_i e_i$ records the digits.
+
+The last projection records one eigenspace from which the entire cycle can
+be recovered. Write $J$ for the isometry from the horizontal space onto the
+range of $q_1$ given by $Jh_{i-1}=s_i h_{i-1}+c_i v_i$. We select the
+columns indexed by the range of $B$ and add the vertical coordinate at
+the unique position where $x_i=1$. This gives the sixth projection
+\begin{equation}\label{eq:clock-Z}
+ Z=JBJ^*+1_{\{1\}}(Y).
+\end{equation}
+The extra coordinate has normalized trace $1/(2k)$. We shall use this
+trace to locate the eigenspace at one in a second realization.
+
+\begin{lemma}\label{lem:clock}
+Suppose six projections in a finite factor with faithful normal tracial state
+have the same pairwise traces as $p_0,q_0,p_1,q_1,B,Z$ in $M_{2k}(\mathbb C)$
+with normalized trace. There is a trace-preserving identification of the
+factor with $M_{2k}(\mathcal F)$, for a finite factor $\mathcal F$, in which
+all six projections equal the scalar matrices above tensored with
+$1_{\mathcal F}$. In particular, in these coordinates
+\[
+ A_0=H_1-H_0+rB,\qquad A_1=2A_0-rB,\qquad Y=A_0-H_0 .
+\]
+\end{lemma}
+
+We first compute the identities in the scalar model that can be detected
+by pairwise traces. Write $\tau=\operatorname{tr}_{2k}$ and $d=1/(2k)$.
+
+\begin{lemma}[Identities for the six scalar projections]\label{lem:clock-data}
+The differences satisfy $H_j=A_j-Y$ for $j=0,1$, and $A_1=2A_0-rB$.
+The sixth projection satisfies
+\begin{equation}\label{eq:clock-endpoint}
+\begin{aligned}
+ Z&\le q_1, & \tau(BZ)&=\tau(Bq_1),\\
+ \tau(Z)&=\tau(B)+d, & \tau\bigl(Z(A_1+Y)\bigr)&=\tau(BA_1)+d .
+\end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+On the plane $(h_{i-j},v_i)$, the difference $p_j-q_j$ is diagonal
+with entries $x_i,-x_i$. Summing over the planes gives $H_j=A_j-Y$.
+On $h_i$, the identity $A_1=2A_0-rB$ is exactly
+\eqref{eq:clock-recurrence}, and both sides vanish on the vertical space.
+
+We have $q_1=JJ^*$. If $\epsilon_{i-1}=1$, then
+$x_i=2x_{i-1}-r\le 2-r<1$, so $s_i>0$.
+As $q_1 h_{i-1}=s_i Jh_{i-1}$, the range projection of $q_1B$ is
+$JBJ^*$. At the position where $x_i=1$, the column $Jh_{i-1}$ is
+$v_i$, and the preceding digit is zero. Thus $1_{\{1\}}(Y)$ is a
+rank-one subprojection of $q_1$ orthogonal to $JBJ^*$.
+Formula~\eqref{eq:clock-Z} gives $Z\le q_1$, $(q_1-Z)B=0$, and
+$\tau(Z)=\tau(B)+d$. Finally, $A_1+Y$ acts by $x_i$ on the whole
+plane $(h_{i-1},v_i)$, so $J^*(A_1+Y)J=A_1$. Pairing the two
+summands of $Z$ with $A_1+Y$ gives $\tau(BA_1)$ and $d$.
+\end{proof}
+
+\subsection*{Differences of projections}
+
+In the scalar construction the two differences $H_0,H_1$ have the same
+negative part. We first determine what the trace of a single pair of
+projections tells us about the positive and negative parts of their
+difference. For a positive operator $a$, write $s(a)$ for its support
+projection, the spectral projection for $(0,\infty)$.
+
+\begin{lemma}[Difference of two projections of equal trace]\label{lem:clock-pair}
+Let $p,q$ be projections of equal trace in a finite factor with faithful
+normal tracial state $\tau$. Write $p-q=A-N$ for its positive and negative
+parts, and put $E=s(A)$, $F=s(N)$. Then
+\[
+ \|N\|_2^2=\tfrac12\|p-q\|_2^2 .
+\]
+There is a partial isometry $V$ with $V^*V=E$, $VV^*=F$ and $VAV^*=N$.
+The subspace corresponding to $E+F$ reduces $p$ and $q$. Relative to its
+decomposition into $E$ and $F$, the restrictions satisfy
+\begin{equation}\label{eq:clock-pair}
+ p-q=\begin{pmatrix}A&0\\0&-N\end{pmatrix},\qquad
+ p+q-1=\begin{pmatrix}0&\sqrt{E-A^2}\,V^*\\
+                         V\sqrt{E-A^2}&0\end{pmatrix}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+We use the two-subspace representation for a pair of
+projections~\cite{Halmos1969}. To obtain the relevant partial isometry
+inside the factor, set $H=p-q$ and $S=p+q-1$. Multiplying out gives
+\[
+                  SH=-HS,\qquad S^2=1-H^2 .
+\]
+In particular $S$ commutes with $|H|$. On the spectral subspace
+$0<|H|<1$, the polar part of $S$ interchanges the positive and negative
+spectral subspaces of $H$ and preserves $|H|$. Hence the two subspaces
+contribute equally to the trace of $|H|$ and to that of $H^2$. The
+remaining nonzero spectral values are $1$ and $-1$. Since
+$\tau(H)=\tau(p)-\tau(q)=0$, the projections at these two values have
+equal trace. They are therefore equivalent in the finite factor.
+Extend the partial isometry from the positive to the negative
+spectral subspace by any such equivalence at the endpoints. The result
+is $V$ as in the statement, and $\tau(A^2)=\tau(N^2)$ gives the norm
+identity. Finally $E+F=s(|H|)$ commutes with both $S$ and $H$, hence
+with $p$ and $q$. On $E+F$, the identity $|S|=(1-H^2)^{1/2}$ gives
+the off-diagonal entries in~\eqref{eq:clock-pair}. Their square-root
+factor vanishes at the endpoints, independently of the extension chosen.
+\end{proof}
+
+The pairwise traces determine the squared $2$-norm of every real linear
+combination of the measured projections. In the scalar model one such
+combination is $2H_0-H_1-rB=-Y$. Matching its norm will determine the
+common negative part in a second realization. From here on we use the
+same symbols for the measured projections in the two realizations. We
+denote the trace in the second factor by $\tau$.
+
+\begin{lemma}[The common negative part]\label{lem:clock-common}
+Let $p_0,q_0,p_1,q_1,B$ be projections in a finite factor with faithful
+normal tracial state $\tau$, with the same pairwise traces as the first
+five scalar projections. Put $H_j=p_j-q_j$ and $A_j=(H_j)_+$ for $j=0,1$.
+The negative parts of $H_0$ and $H_1$ coincide. Writing $Y$ for their
+common value, we have
+\[
+    A_1=2A_0-rB,\qquad A_0=H_1-H_0+rB,\qquad Y=A_0-H_0 .
+\]
+Moreover, $s(A_0)=s(A_1)=:E$, $F:=s(Y)$ is orthogonal to $E$,
+$\tau(E)=\tau(F)$, and $B\le E$.
+\end{lemma}
+\begin{proof}
+Write $H_j=A_j-N_j$ and $U=2H_0-H_1-rB$. The measured traces
+give $\tau(p_j)=\tau(q_j)$ for $j=0,1$. In the scalar model
+Lemma~\ref{lem:clock-data} gives $U=-Y$, and the two parts of each
+$H_j$ have the same list of nonzero eigenvalues $x_i$. Thus
+$\|H_j\|_2^2=2\|U\|_2^2$. These squared norms are determined by
+the pairwise traces, so the same equality holds in the given factor.
+Lemma~\ref{lem:clock-pair} now gives $\|N_0\|_2=\|N_1\|_2=\|U\|_2$.
+Pairing $U$ with $N_0$ yields
+\begin{equation}\label{eq:clock-squares}
+ -\tau(UN_0)
+ =2\|N_0\|_2^2-\tau(N_1N_0)+\tau((A_1+rB)N_0)
+ \ \ge\ \|N_0\|_2^2 .
+\end{equation}
+Here $A_0N_0=0$, the last trace is nonnegative, and
+$\tau(N_1N_0)\le\|N_1\|_2\|N_0\|_2$. Cauchy--Schwarz for $U,N_0$
+gives the reverse inequality. Hence $\|U+N_0\|_2^2=0$ and
+$\tau(N_1N_0)=\|N_0\|_2^2$, giving $\|N_1-N_0\|_2^2=0$ as well.
+Faithfulness now gives $N_0=N_1=Y=-U$. Substitution gives the three
+linear identities in the statement.
+
+Since $0\le A_1\le2A_0$, we have $s(A_1)\le s(A_0)$. By
+Lemma~\ref{lem:clock-pair} both supports have trace $\tau(s(Y))$ and
+therefore coincide. The positive and negative parts of $H_0$ have
+orthogonal supports, and $rB\le 2A_0$ gives $B\le E$.
+\end{proof}
+
+\subsection*{The eigenspace at one}
+
+To use the moments of $Z$, we need to compare the trace on the range of
+$q_1B$ with the trace on $B$. We first give the calculation in a
+single corner.
+
+\begin{lemma}[Trace comparison for a range projection]\label{lem:clock-range}
+Let $0\le X\le E$ in a finite von Neumann algebra with unit $E$ and
+faithful finite trace $\tau$. Let $B$ be a nonzero projection such that
+$b=B(E-X)B$ is invertible in the corner with unit $B$. If $a$ is the range
+projection of $(E-X)^{1/2}B$, then $\tau(a)=\tau(B)$ and
+$\tau(aX)\le\tau(BX)$. Equality holds precisely when $B$ commutes with
+$X$, in which case $a=B$.
+\end{lemma}
+\begin{proof}
+Set $D=E-X$. The polar part of $D^{1/2}B$ is $W=D^{1/2}Bb^{-1/2}$.
+Thus $W^*W=B$, $WW^*=a$, which proves the trace identity. From $X=E-D$
+we obtain
+\begin{align*}
+ \tau(BX)-\tau(aX)
+ &=\tau(W^*DW)-\tau(b)\\
+ &=\tau\bigl(b^{-1/2}(BD^2B-b^2)b^{-1/2}\bigr)
+   =\|(E-B)DBb^{-1/2}\|_2^2 .
+\end{align*}
+The last equality inserts $E=B+(E-B)$ between the two factors $D$.
+The square vanishes exactly when $(E-B)DB=0$. Since $D=D^*$, this says
+that $B$ commutes with $D$, equivalently with $X$. In that case $D^{1/2}B$
+has range projection $B$ by invertibility of $b$ in the corner.
+\end{proof}
+
+\begin{lemma}[The spectral projection at one]\label{lem:clock-endpoint}
+Suppose the pairwise traces of $p_0,q_0,p_1,q_1,B,Z$ in the given
+factor agree with those of the six scalar projections. Take $E,F,Y$ from
+Lemma~\ref{lem:clock-common}, put $X=A_1$, and let $V_1$ be the
+partial isometry for $p_1,q_1$ from Lemma~\ref{lem:clock-pair}. Define
+\[
+ J=\binom{\sqrt{(E-X)/2}}{V_1\sqrt{(E+X)/2}} .
+\]
+Then $[B,X]=0$ and
+\[
+         Z=JBJ^*+R,\qquad R\le 1_{\{1\}}(Y),\qquad \tau(R)=d ,
+\]
+where $d=1/(2k)$ and $R$ is a projection orthogonal to $JBJ^*$.
+\end{lemma}
+\begin{proof}
+Lemma~\ref{lem:clock-common} expresses $X$ and $Y$ as linear combinations
+of measured projections. The trace identities in
+Lemma~\ref{lem:clock-data} therefore also hold in the given factor.
+The inclusion $Z\le q_1$ transfers as well, since it is equivalent to
+$\tau(Z(1-q_1))=0$. Together with $\tau(BZ)=\tau(Bq_1)$ this gives
+$(q_1-Z)B=0$.
+
+To identify the range of $q_1B$, use~\eqref{eq:clock-pair} and the
+identity $2q_1=1+(p_1+q_1-1)-(p_1-q_1)$. Comparing the four blocks on
+$E+F$ and using $V_1XV_1^*=Y$ gives
+\begin{equation}\label{eq:clock-column}
+ q_1|_{E+F}=JJ^*,\qquad J^*J=E,\qquad J^*(X+Y)J=X .
+\end{equation}
+Since $B\le E$, we have $q_1B=J(E-X)^{1/2}B/\sqrt 2$. Thus $Z$ contains the
+range projection of $q_1B$, namely $JaJ^*$ with $a$ as in
+Lemma~\ref{lem:clock-range}. To apply that lemma observe that
+$X+rB=2A_0\le2E$, so $B(E-X)B\ge(r-1)B$. Also $B\ne0$, since the
+word contains a digit one. The lemma now gives $\tau(a)=\tau(B)$ and
+$\tau(aX)\le\tau(BX)$. Thus $R=Z-JaJ^*$ is a projection of trace $d$.
+Because $X,Y$ are positive contractions with orthogonal supports,
+$X+Y\le1$, and consequently
+\[
+ \tau\bigl(Z(X+Y)\bigr)=\tau(aX)+\tau\bigl(R(X+Y)\bigr)
+       \le\tau(BX)+d .
+\]
+The last identity in~\eqref{eq:clock-endpoint} gives equality. It
+forces $\tau(aX)=\tau(BX)$, so $[B,X]=0$ and $a=B$ by
+Lemma~\ref{lem:clock-range}. It also gives $\tau(R(1-X-Y)R)=0$,
+hence $(1-X-Y)^{1/2}R=0$. On the eigenspace of $X+Y$ at one, the
+column in~\eqref{eq:clock-column} shows that $q_1$ vanishes on the
+eigenspace of $X$ at one and equals the identity on that of $Y$.
+Since $R\le q_1$, its range lies in the latter eigenspace.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:clock}]
+It remains to recover the coordinates from the eigenspace at one.
+By Lemmas~\ref{lem:clock-common} and~\ref{lem:clock-endpoint},
+$2A_0=X+rB$ and $B$ commutes with $X$. Thus $A_0\ge r/2>1/2$ on $B$,
+whereas $A_0\le1/2$ on $E-B$. In particular,
+$B=1_{(1/2,\infty)}(A_0)$. Choose $V_0$ for $p_0,q_0$ by
+Lemma~\ref{lem:clock-pair}. Both $V_0$ and $V_1$ have initial
+projection $E$ and final projection $F$. The unitary $T=V_0^*V_1$ in the corner
+with unit $E$ satisfies $T^*A_0T=X$, since $V_0A_0V_0^*=Y=V_1XV_1^*$.
+We have therefore obtained
+\[
+ T^*A_0T=f(A_0),\qquad f(x)=2x-r1_{\{x>1/2\}} .
+\]
+Equation~\eqref{eq:clock-recurrence} gives $f(x_i)=x_{i+1}$. If
+$A_0\xi=x_i\xi$ with $\xi$ in the range of $E$, then
+$A_0T\xi=T f(A_0)\xi=x_{i+1}T\xi$.
+
+The spectral projection of $Y$ at one has trace at least $d$ by
+Lemma~\ref{lem:clock-endpoint}. The spectral projection of $A_0$ at one
+has the same trace, since $V_0A_0V_0^*=Y$. Applying the first $k$
+powers of $T$ moves its range into $k$ distinct eigenspaces, by
+primitivity of the word. All $k$ projections have equal trace, and
+$\tau(E)=\tau(F)\le1/2=kd$. Thus each has trace $d$ and together they
+exhaust $E$. It follows that $E+F=1$ and $R=1_{\{1\}}(Y)$.
+
+Let $\mathcal F$ be the corner at the horizontal eigenspace for one,
+with its normalized trace. Use $1,T,\ldots,T^{k-1}$ on this eigenspace
+to identify it with each horizontal eigenspace, and apply $V_0$ to get
+the corresponding identifications on the vertical space. These partial
+isometries give matrix units for the whole factor. Each diagonal matrix
+unit has trace $d$, so the trace on $M_{2k}(\mathcal F)$ is the
+normalized matrix trace tensored with the normalized corner trace.
+
+In these coordinates $V_0$ identifies $h_i$ with $v_i$ and $V_1=V_0T$
+identifies $h_{i-1}$ with $v_i$, except that the return to the position
+with $x_i=1$ can introduce a unitary of $\mathcal F$. At that position
+the off-diagonal coefficient $\sqrt{1-x_i^2}$ in~\eqref{eq:clock-pair}
+vanishes. Hence the restrictions of $p_j,q_j$ on every coordinate plane
+are the two projections in the scalar construction. We have already
+identified $B$ from $A_0$. At the return position the preceding digit is
+zero, so the corresponding column of $J$ does not occur in $JBJ^*$.
+It follows that $Z=JBJ^*+1_{\{1\}}(Y)$ also has the stated scalar matrix.
+\end{proof}

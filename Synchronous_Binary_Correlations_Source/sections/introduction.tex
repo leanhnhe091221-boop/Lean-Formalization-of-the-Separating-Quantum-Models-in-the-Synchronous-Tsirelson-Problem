@@ -1,0 +1,311 @@
+\section{Introduction}\label{sec:intro}
+
+In a nonlocal game, a referee sends a question to each of two players, Alice
+and Bob. Each player sees only their own question. They may agree on a strategy
+before the game, but once they receive their questions they must answer without
+communicating. The referee collects the two answers and decides whether the
+players win. A strategy is perfect if it wins with probability one. What can the players achieve under these rules if they share a
+quantum state? This question grew out of the debate over whether the statistics
+of measurements on two distant systems could be explained by shared classical
+information~\cite{EPR1935,Bell1964}. Bell's insight was that such an explanation
+places numerical restrictions on the observed statistics. In the language of
+games, some of these restrictions are upper bounds on the probability of
+winning~\cite{CHTW2004,BrunnerEtAl2014}.
+
+The game associated with the Clauser--Horne--Shimony--Holt inequality gives a
+small example~\cite{CHSH1969,CHTW2004}. The referee independently sends a fair
+bit to each player. The answers must agree on question pairs $(0,0),(0,1)$ and
+$(1,0)$, and differ on $(1,1)$. Consider any pair of answer lists fixed before
+the game. The first three agreements, taken together, force all four answers
+on the two lists to be equal. Hence at least one of the four tests fails.
+Always answering zero wins three of them. Randomizing the lists cannot improve
+this bound of $3/4$. With two suitably measured entangled qubits the players
+can instead win with probability $\cos^2(\pi/8)$. Experiments have observed
+violations of Bell inequalities with separated measurement devices%
+~\cite{AspectEtAl1982,HensenEtAl2015}.
+
+Bell inequalities also give information about the devices used in an experiment.
+Pironio and coauthors used Bell-test data to bound how predictable the
+measured outcomes were and thereby certify randomness~\cite{PironioEtAl2010}.
+In quantum key distribution, a Bell test can bound an eavesdropper's
+information about the bits from which the players extract a secret
+key~\cite{Ekert1991,VaziraniVidick2014,NadlingerEtAl2022}.
+In computer science, a verifier can question separated provers and use the
+consistency of their answers to check a claim~\cite{BGKW1988}. When the provers
+share entanglement, suitable tests can also certify the state used in an
+experiment and allow a classical verifier to check a quantum
+computation~\cite{MayersYao2004,ReichardtEtAl2013}. In each case the data consist
+of the conditional probabilities of answer pairs. A game score is one weighted
+sum of these probabilities. The whole table, which we call a \emph{correlation},
+gives the scores for every choice of weights on the same questions and answers.
+
+\subsection*{Synchrony and the two measurement models}
+
+Consider a referee who wants to test a proposed colouring of a graph. The
+referee gives one vertex to Alice and one to Bob, and asks each for its
+colour. On adjacent vertices the colours must differ. On two copies of the
+same vertex they must agree. The second rule ensures that classical players
+who win every test are describing a single colouring. Indeed, for fixed
+answer lists it identifies the two colours assigned to each vertex, after
+which the edge tests say precisely that this colouring is proper. If a
+randomized classical strategy wins with probability one, the same argument
+applies to almost every pair of lists it uses. There are graphs for which shared entanglement reduces the number of
+colours the players need~\cite{SyncGalliard,BBT2005}. For example, Cameron
+and coauthors gave a graph on eighteen vertices that requires five colours,
+yet two entangled players can win every test using just four~\cite{SyncCameron}.
+Further examples come from graphs on sign vectors, with orthogonal vectors
+joined by an edge~\cite{SyncGalliard,SyncAvis}. The distinction also has a
+communication-theoretic consequence. A graph that admits such a reduction
+in the number of colours yields a classical channel on which entanglement
+increases the number of messages distinguishable without error in one
+use~\cite{SyncCLMW,SyncMSS}.
+
+A game with the same question and answer sets for the two players is called
+\emph{synchronous} if different answers to the same question always lose.
+The corresponding condition on a correlation is particularly simple. Whenever
+the players receive the same question, their answers agree with probability
+one. Even in a colouring game, allowing disagreements on equal questions can
+increase the optimal winning probability~\cite{SyncValues}. Here we restrict
+attention to correlations that satisfy the agreement condition exactly.
+
+In the usual
+tensor-product model, Alice and Bob have separate Hilbert spaces, and each
+measures their own factor of a shared state. In a finite-dimensional model
+the measurement operators are matrices. Operators acting on different factors
+commute, so it is natural to ask what happens if we impose commutation
+directly. The commuting-operator model allows both families to act on one
+Hilbert space, of arbitrary dimension, and asks that each of Alice's
+measurements commute with each of Bob's. Every tensor-product strategy gives
+a commuting strategy. Tsirelson asked how much the converse holds at the level
+of observed probabilities~\cite{Tsirelson2006,ScholzWerner}.
+
+We allow the matrix dimensions to grow with the required accuracy. Fix
+$n$ questions for each player and two possible answers to each question.
+Write $C_{\mathrm{qc}}^s(n,2)$ for the synchronous commuting-operator tables.
+Write $C_{\mathrm{qa}}^s(n,2)$ for the synchronous tables that can be approximated
+entry by entry, to arbitrary accuracy, by finite-dimensional tensor-product
+strategies. Thus $n$ counts the available questions on each side, regardless of the
+dimension used to realize a table. For which $n$ do these two sets differ?
+
+\begin{theorem}\label{thm:main}
+With two answers per question, every synchronous commuting-operator table
+on four questions admits finite-dimensional approximation. There are
+synchronous commuting-operator tables on eight questions for which this
+approximation fails. Thus
+\[
+ C_{\mathrm{qa}}^s(4,2)=C_{\mathrm{qc}}^s(4,2),
+ \qquad
+ C_{\mathrm{qa}}^s(8,2)\subsetneq C_{\mathrm{qc}}^s(8,2).
+\]
+\end{theorem}
+
+A player can treat an extra question as a copy of an old one. This extends
+any synchronous table to a larger question set in the same model. Conversely,
+restricting a matrix approximation to the old questions gives an approximation
+of the original table. It follows that the first number of questions at which
+the two sets differ is between five and eight, inclusive.
+
+\subsection*{Tsirelson's problem and matrix approximation}
+
+For a pair of binary measurements there is a simpler statistic than the full
+probability table. Label the answers $+1$ and $-1$. Their product records agreement or
+disagreement, but it cannot distinguish two players who always answer $+1$
+from two who always answer $-1$. Tsirelson's earlier theorem gives a
+finite-dimensional realization of the array of product expectations for binary
+observables~\cite{Tsirelson1980}. A realization of the whole table must
+also reproduce the individual answer probabilities.
+
+The question about approximation has a counterpart in operator algebras.
+Take finitely many self-adjoint operators of norm at most one in an algebra
+with a normalized trace. Select finitely many products of the operators,
+for instance $AB$, $A^2B$ and $ABAB$. Can we replace $A,B,\ldots$ by
+self-adjoint matrices of norm at most one so that the normalized traces
+of all the chosen products approximate the given numbers at once?
+For finite factors, this is the matrix approximation formulation of
+Connes' embedding question. Connes originally asked whether every
+$\mathrm{II}_1$ factor with separable predual embeds trace-preservingly
+into an ultrapower of the hyperfinite factor~\cite{Connes1976}.
+
+The link with two-player measurements emerged through the study of
+tensor products of operator algebras. Kirchberg related Connes' question to
+tensor products of free group $C^*$-algebras~\cite{Kirchberg1993}. Junge and
+coauthors and, independently, Fritz showed how a positive answer would give
+finite-dimensional approximations for bipartite measurement
+statistics~\cite{JungeEtAl2011,Fritz2012}. Ozawa proved the equivalence for
+ordinary scalar probability tables when all finite question and answer sets
+are allowed~\cite[Theorem~36]{Ozawa2013}.
+
+Ji, Natarajan, Vidick, Wright and Yuen resolved the approximation question
+in the negative. Their theorem $\mathsf{MIP}^*=\mathsf{RE}$ characterizes
+the decision problems a classical verifier can recognize with the help of
+entangled provers. One consequence is a finite game in which a commuting
+strategy wins with a probability strictly greater than the supremum over
+all finite-dimensional strategies~\cite{JiEtAl2020}. The gap forces at least one
+commuting table to lie outside the finite-dimensional closure. Other
+constructions have since located obstructions to matrix approximation in
+von Neumann algebras of equivalence relations and in groups%
+~\cite{Manzoor,ALT}. Explicit examples include a polynomial inequality valid for matrix
+traces that fails in a finite von Neumann algebra, and a linear system game
+with a gap between its commuting value and the supremum of finite-dimensional winning probabilities~\cite{WangZhi,GaoYuZhi2026}. In a linear system game, a player may have to give the values of several
+binary variables as one answer. To obtain a table with just two answers
+per player one needs a further reduction.
+
+For synchronous tables there is a more direct connection with Connes'
+question. Paulsen and coauthors, studying graph colourings, showed that
+the two players' measurements can be described by one family of projections
+in an algebra with a trace~\cite[Theorem~5.5 and Corollary~5.6]{PaulsenEtAl2016}.
+With two answers, let $P_i$ be the projection for answer $1$ to question $i$.
+The chance that both players answer $1$ to questions $i,j$ is the trace
+$\tau(P_iP_j)$. Taking $i=j$ gives the single-player probability
+$\tau(P_i)$. Subtraction now recovers the other three entries of the
+table. Proposition~\ref{prop:moments} gives this correspondence and shows how to
+construct a strategy from any such family of projections. In the colouring
+problem, the choice of measurement model gives different quantum chromatic
+parameters~\cite{SyncPT,PaulsenEtAl2016}.
+
+Dykema and Paulsen proved that finite-dimensional approximation of every
+synchronous commuting-operator table by synchronous tables is equivalent to Connes' embedding
+conjecture~\cite[Theorem~3.7]{DykemaPaulsen2016}. Kim, Paulsen and
+Schafhauser showed that, for a synchronous limiting table, one can take
+every finite-dimensional approximant to be exactly
+synchronous~\cite[Theorem~3.6]{KPS}. This closure result has a quantitative
+counterpart. Vidick bounded, independently of dimension, the average
+distance of a finite-dimensional correlation from a mixture of synchronous
+ones in terms of its average disagreement on equal questions~\cite{SyncVidick}.
+Other rounding results treat almost orthogonal measurements and near-perfect
+strategies for Boolean constraint games~\cite{SyncDeLaSalle,Paddock2025}.
+
+The number of answers can also be reduced. Each possible answer $a$ to a question $i$ has a projection
+$P_i^a$. One can give the players a new question $(i,a)$ that asks for
+the yes-or-no measurement associated with this projection. Then the
+probability of two yes answers on $(i,a),(j,b)$ is exactly the old
+probability of answers $a,b$ on $i,j$. Harris~\cite[Theorem~1.9.5]{Harris2019} and
+Russell~\cite[Theorem~10]{Russell} proved that this reduction preserves the
+approximation problem when the number of binary measurements is allowed to grow.
+Musat and R\o rdam described this equivalence in terms of pairwise traces
+of projections~\cite{MusatRordam2020}. Thus some finite family of projections
+has pairwise traces that matrix projections cannot approximate simultaneously
+(Lemma~\ref{lem:nonapproximable-family}).
+Russell asked how small such a family could be~\cite{Russell}, and Mori stated the
+corresponding minimum-size problem for projection
+moments~\cite[Problem~1.2]{Mori}.
+
+Chen and Zhao obtained a related reduction from a unital tracial
+$C^*$-algebra with a finite presentation by unitaries and real-coefficient
+$*$-polynomial relations. They construct a synchronous two-answer table
+whose question set depends on that presentation. The table admits matrix
+approximation exactly when the algebra admits a Connes-embeddable
+trace~\cite[Theorem~1.4 and Proposition~6.1]{ChenZhaoBinary}.
+
+There is also a membership criterion for an individual table. The
+commuting model admits a hierarchy of positive semidefinite moment tests
+whose intersection consists exactly of its tables~\cite{NPA2007,NPA2008}. For sufficiently large fixed question
+and answer sets, deciding membership of a table with real algebraic
+entries in either the commuting or the approximate set is undecidable,
+even under a synchrony assumption~\cite{FuMillerSlofstra2025}.
+
+\subsection*{Synchronous games and their correlations}
+
+The trace formula explains how the rules of a synchronous game impose
+relations on its measurements. If two answers have projections $E,F$, their
+joint probability is $\tau(EF)=\tau((EF)^*(EF))$. For a faithful trace
+this probability vanishes exactly when $EF=0$. Thus one can associate an
+algebra to the game by specifying the projections for each question and
+imposing a zero product for every forbidden pair~\cite{SyncHMPS}. Such
+algebras can also be presented by hypergraphs whose edges specify partitions
+of the identity~\cite{Fritz2020Hypergraphs}. Related descriptions of perfect
+strategies hold for imitation games and for regular mirror
+games~\cite{SyncPerfect,YanYangYuZhi2023}.
+
+Graph colourings are homomorphisms to a complete graph. Allowing any target
+graph gives the graph homomorphism game~\cite{SyncHomo}. In the graph
+isomorphism game, even nonisomorphic graphs can admit a perfect entangled
+strategy~\cite{SyncAtserias}. A perfect commuting strategy exists precisely
+when the game algebra is nonzero~\cite{SyncBigalois}, or equivalently when
+every finite planar graph has equally many homomorphisms to the two
+graphs~\cite{SyncPlanar}. For connected graphs this can also be characterized
+by the orbits of the quantum automorphism group of their disjoint
+union~\cite{SyncLMR}.
+
+Linear system games give another example. In the synchronous formulation
+each player receives a parity equation and supplies values for its
+variables. The two assignments must agree on the variables they
+share~\cite{KPS}. The resulting game algebra is a quotient of the group
+algebra of the solution group~\cite{SyncGoldberg}. For the original equation-versus-variable game, an operator solution
+assigns a sign observable to each variable. The observables within each
+equation commute and have the prescribed product. Perfect finite-dimensional
+play is possible exactly when there is such a solution by matrices.
+Allowing operators on an arbitrary Hilbert space gives the corresponding
+criterion for perfect commuting play~\cite{CleveMittal2014,CleveLiuSlofstra2017}. Slofstra used these groups
+to separate perfect commuting play from perfect tensor-product
+play~\cite{Slofstra2020Embedding}. General Boolean constraints admit a
+similar algebraic treatment~\cite{PaddockSlofstra2025}, including
+reductions that preserve operator solutions and a classification of when
+such solutions imply classical satisfiability%
+~\cite{SyncJi,AtseriasKolaitisSeverini2019}.
+
+Some reductions control the number of answers while allowing the number
+of questions to grow. Independent-set games can test for perfect strategies
+with a maximally entangled state and projective measurements~\cite{SyncMRV}.
+A synchronous game can also be reduced to a three-colouring game, with
+bounds relating the probabilities of losing~\cite{SyncHarris3,SyncHarrisApprox}.
+Three answers suffice for a game with a perfect commuting strategy and
+finite-dimensional winning probabilities bounded away from one%
+~\cite[Remark~4.9]{Harris2022Algebras}. With two answers, a perfect commuting
+strategy always implies a perfect classical strategy~\cite{CHTW2004,YuZhi2025}.
+The separation in Theorem~\ref{thm:main} at this smaller answer count relies
+on the probabilities of individual events.
+
+\subsection*{Correlations with few questions}
+
+Even within a fixed model, access to matrices of increasing size changes
+which limits are possible. Slofstra showed this for linear system games,
+and Kim, Paulsen and Schafhauser obtained nonclosure for synchronous
+correlations~\cite{Slofstra2019,KPS}. For a fixed game, reaching a winning
+probability of at least $1-\varepsilon$ can require local dimension at least
+$c\varepsilon^{-1/6}$ for some $c>0$~\cite{SlofstraVidick2018}.
+
+Every synchronous commuting table on two questions has a classical realization.
+The players can sample before the game a pair of answers according to the
+joint law on questions $(1,2)$ and use the appropriate answer for each
+question. Synchrony and the symmetry of the joint laws, proved in
+Section~\ref{sec:preliminaries}, give all the other entries. With three
+questions and two answers a synchronous quantum table can already violate
+a classical Bell inequality~\cite{RodriguesLackey}. Yet matrices still
+suffice at this size. Russell described the geometry of
+the finite-dimensional set and proved that every synchronous commuting table
+has an exact finite-dimensional realization~\cite{Russell2020Geometry,Russell}.
+
+With four questions some individual tables already certify a maximally
+entangled state of a prescribed local dimension. Man\v{c}inska, Prakash and
+Schafhauser constructed such tables in arbitrarily large odd dimensions,
+and Vol\v{c}i\v{c} obtained them in every finite
+dimension~\cite{MancinskaEtAl2024,Volcic2024}. A robust self-test also
+controls the change in the certified state and measurements when the
+probabilities are perturbed. Such robustness can be characterized by
+uniqueness of the state implementing the table on the minimal tensor
+product of the two universal measurement algebras, both for the unique perfect
+quantum correlation of a synchronous game~\cite{ZhaoRobust} and for
+synchronous quantum correlations extreme in the full quantum set~\cite{KarRobust}.
+
+In the same four-question, two-answer scenario, Gao, Ji and Liu used a
+curve of synchronous tables to prove that the unrestricted finite-dimensional quantum set,
+its closure and the commuting set are all nonsemialgebraic~\cite{GaoJiLiu}.
+Beigi exhibited unrestricted tables of this size with an infinite-dimensional
+tensor-product realization and no finite-dimensional one~\cite{Beigi2021}.
+
+With five questions and two answers Dykema, Paulsen and Prakash constructed a
+synchronous table that is a limit of finite-dimensional tables and has no
+exact finite-dimensional realization~\cite[Theorem~4.2]{DykemaPaulsenPrakash2019}.
+Musat and R\o rdam obtained the same failure of closedness using sums of
+projections~\cite{MusatRordam2020,KRS}. This gives an upper bound of five
+for Mori's Problem~1.1, which asks when the set of finite-dimensional projection moments first
+fails to be closed~\cite{Mori}. In Problem~1.2 even approximation must fail.
+
+Both proofs use a property of convex sets. If a moment matrix
+lies outside the closed convex set of matrix approximations, a linear
+inequality separates it from that set. For four projections we ask what
+relations hold at the largest possible violation of such an inequality.
+For the upper bound we begin with an inequality that is already violated,
+possibly on many projections. The question then is how to detect its
+violation using the pairwise traces of just eight projections.

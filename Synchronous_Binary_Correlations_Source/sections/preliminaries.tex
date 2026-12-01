@@ -1,0 +1,243 @@
+\section{Synchronous correlations and projection moments}\label{sec:preliminaries}
+
+To see why traces enter the problem, consider a pair of $d$-dimensional systems
+in the maximally entangled state
+\[
+   \xi_d=d^{-1/2}\sum_{r=1}^d e_r\otimes e_r .
+\]
+Here $e_1,\ldots,e_d$ is the standard basis of $\mathbb C^d$. Choose projections
+$P_1,\ldots,P_n$ in $M_d(\mathbb C)$. On input $i$, Alice
+uses $P_i$ for outcome $1$ and $1-P_i$ for outcome $0$. Bob uses the transposes
+of these projections in the displayed basis. We take inner products linear in
+the second variable. For matrices $A,B$, expansion in the basis gives
+\[
+ \langle \xi_d,(A\otimes B^{\mathsf T})\xi_d\rangle
+      =\frac1d\sum_{r,s=1}^d A_{rs}B_{sr}
+      =\operatorname{tr}_d(AB),
+ \qquad \operatorname{tr}_d=\frac1d\operatorname{Tr}_d ,
+\]
+where $\operatorname{Tr}_d$ is the ordinary trace. Thus the probability that both
+players answer $1$ on inputs $i,j$ is $m_{ij}=\operatorname{tr}_d(P_iP_j)$.
+When both receive $i$, the probability of answering $1,0$ is zero because
+$P_i(1-P_i)=0$. The other disagreement has probability zero for the same reason.
+
+The diagonal entry $m_{ii}=\operatorname{tr}_d(P_i)$ is Alice's probability of
+answering $1$ on input $i$. Bob's corresponding probability on input $j$ is
+$m_{jj}$. Subtracting the joint probability $m_{ij}$ from each marginal gives
+the probabilities of $1,0$ and $0,1$. The remaining probability makes the total
+one. In the order $0,1$ for both players, the table on inputs $i,j$ is therefore
+\begin{equation}\label{eq:binary-table}
+\begin{array}{c|cc}
+ a\backslash b &0&1\\ \hline
+ 0&1-m_{ii}-m_{jj}+m_{ij}&m_{jj}-m_{ij}\\
+ 1&m_{ii}-m_{ij}&m_{ij}
+\end{array}
+\end{equation}
+For example, take $d=2$ and let $P_1,P_2$ project onto the unit vectors
+$e_1$ and $(\sqrt{3}\,e_1+e_2)/2$. Both marginals are $1/2$. The ordinary
+trace of $P_1P_2$ is the squared inner product of the two vectors, namely
+$3/4$, so $m_{12}=3/8$. On the input pair $(1,2)$,
+\eqref{eq:binary-table} gives probabilities $3/8$ for each of $0,0$ and
+$1,1$, and $1/8$ for each of $0,1$ and $1,0$. On either repeated input the
+two diagonal probabilities are $1/2$ each.
+
+\subsection{The three models}
+
+More generally, the finite-dimensional tensor-product model allows any unit
+vector $\xi\in H_A\otimes H_B$ with $H_A,H_B$ finite-dimensional. Alice and
+Bob choose binary projective measurements $(E_i^0,E_i^1)$ and $(F_j^0,F_j^1)$
+on their respective spaces. Each pair consists of complementary projections.
+The set $C_{\mathrm q}(n,2)$ consists of the resulting tables
+\[
+ p(a,b\mid i,j)=\langle\xi,(E_i^a\otimes F_j^b)\xi\rangle,
+ \qquad i,j\in\{1,\ldots,n\},\quad a,b\in\{0,1\}.
+\]
+The set $C_{\mathrm{qa}}(n,2)$ is its entrywise closure. In the
+commuting-operator model, the two families act on a single Hilbert space of
+arbitrary dimension, and each $E_i^a$ commutes with every $F_j^b$. The
+probabilities are $\langle\xi,E_i^a F_j^b\xi\rangle$, and their tables form
+$C_{\mathrm{qc}}(n,2)$. In all three cases the superscript $s$ selects the
+synchronous tables, those satisfying $p(a,b\mid i,i)=0$ whenever $a\ne b$.
+
+The generalization of the matrix trace that we need is a tracial state
+$\tau$ on a finite von Neumann algebra $N$. Thus $\tau$ is positive,
+$\tau(1)=1$, and $\tau(AB)=\tau(BA)$. We take the trace to be normal, so it preserves increasing bounded
+limits of positive operators, and faithful, so $\tau(A^*A)=0$ implies
+$A=0$. It therefore defines a norm $\|A\|_{2,\tau}=\tau(A^*A)^{1/2}$.
+Following Mori~\cite[\S1]{Mori}, write $\mathcal D(n)$ for the set of matrices
+\[
+       (\tau(P_iP_j))_{i,j=1}^n
+       \qquad (P_1,\ldots,P_n\text{ projections in }N)
+\]
+as $(N,\tau)$ varies. The entries are real because
+$\tau(P_iP_j)=\tau(P_jP_iP_j)\ge0$, and the tracial identity gives symmetry. Requiring $N$ to be finite-dimensional gives
+$\mathcal D_{\mathrm{fin}}(n)$. In that case $N$ is a direct sum of full
+matrix algebras, and $\tau$ is a convex combination of their normalized traces.
+
+\begin{proposition}[Tracial description of synchrony]\label{prop:moments}
+The map $p\mapsto(p(1,1\mid i,j))_{i,j=1}^n$ is an affine bijection from
+$C_{\mathrm q}^s(n,2)$, $C_{\mathrm{qa}}^s(n,2)$ and
+$C_{\mathrm{qc}}^s(n,2)$ onto $\mathcal D_{\mathrm{fin}}(n)$,
+$\overline{\mathcal D_{\mathrm{fin}}(n)}$ and $\mathcal D(n)$,
+respectively. Its inverse is given by~\eqref{eq:binary-table}.
+Both $\mathcal D_{\mathrm{fin}}(n)$ and $\mathcal D(n)$ are convex, and
+$\mathcal D(n)$ is compact. In forming
+$\overline{\mathcal D_{\mathrm{fin}}(n)}$, one may use projections in single
+full matrix algebras with normalized trace.
+\end{proposition}
+
+\begin{proof}
+Consider a synchronous commuting-operator realization and write
+$E_i=E_i^1$, $F_i=F_i^1$. When the two players receive input $i$, their total
+probability of disagreeing is
+\[
+ p(1,0\mid i,i)+p(0,1\mid i,i)
+   =\langle\xi,(E_i+F_i-2E_iF_i)\xi\rangle
+   =\|(E_i-F_i)\xi\|^2 .
+\]
+Here we used commutation and idempotence to complete the square. Synchrony
+therefore gives $E_i\xi=F_i\xi$. This equality allows us to move an Alice
+generator from one end of a word to the other. Indeed, for a word $w$ in
+Alice's projections,
+\[
+ \langle\xi,E_iw\xi\rangle
+    =\langle F_i\xi,w\xi\rangle
+    =\langle\xi,wF_i\xi\rangle
+    =\langle\xi,wE_i\xi\rangle .
+\]
+The middle equality uses the fact that Bob's $F_i$ commutes with every
+letter of $w$. Applying the identity to successive letters of a word $u$
+gives $\langle\xi,uw\xi\rangle=\langle\xi,wu\xi\rangle$. By linearity and
+norm continuity the vector state gives a trace $\tau$ on the $C^*$-algebra
+generated by Alice's projections. To obtain a faithful trace, first identify
+elements whose difference has $2$-norm zero and then complete for the inner
+product $\langle A,B\rangle=\tau(A^*B)$. Left multiplication on this Hilbert
+space gives the tracial GNS representation. Its weak closure is a finite von
+Neumann algebra on which the trace extends to a faithful normal tracial state. Writing $P_i$ for the
+image of $E_i$, we obtain
+\[
+   p(1,1\mid i,j)
+      =\langle\xi,E_i F_j\xi\rangle
+      =\langle\xi,E_i E_j\xi\rangle
+      =\tau(P_iP_j).
+\]
+Expanding the complements gives~\eqref{eq:binary-table} again. These
+steps are the tracial characterization of Paulsen, Severini, Stahlke,
+Todorov and Winter~\cite[Theorem~5.5 and Corollary~5.6]{PaulsenEtAl2016},
+specialized to two outcomes as in~\cite[Proposition~7]{Russell}.
+
+Conversely, given projections in $(N,\tau)$, take $L^2(N,\tau)$, the
+completion of $N$ for the inner product $\langle A,B\rangle=\tau(A^*B)$. Alice acts by left
+multiplication by $P_i$ and Bob by right multiplication by $P_j$. These
+actions commute, and their joint expectation in the unit vector $1$ is
+$\tau(P_iP_j)$. This proves the assertion for $C_{\mathrm{qc}}^s(n,2)$.
+
+If the initial tensor factors are finite-dimensional, we can run the same
+argument with $E_i\otimes 1$ and $1\otimes F_i$ on their tensor product.
+Alice's generated algebra and its tracial GNS representation are then
+finite-dimensional. Conversely, each matrix summand of a finite-dimensional
+tracial algebra gives the maximally entangled strategy computed above.
+For trace weights $\lambda_r$, take the direct sums of the local spaces and
+block diagonal measurements on each side. Use the vector
+$\sum_r\sqrt{\lambda_r}\,\xi_{d_r}$, placing each summand in the tensor product
+of the two matching $r$th blocks. Distinct blocks are orthogonal, so the
+probabilities add with weights $\lambda_r$. This proves the assertion for
+$C_{\mathrm q}^s(n,2)$. The same direct-sum construction gives every convex
+combination of two finite-dimensional moment matrices, so
+$\mathcal D_{\mathrm{fin}}(n)$ and its closure are convex.
+
+For the closure, the definition of $C_{\mathrm{qa}}^s(n,2)$ requires
+synchrony of the limiting table. The finite-dimensional tables converging
+to it may assign a positive probability to a disagreement on equal inputs.
+Kim, Paulsen and Schafhauser proved that every such limit also admits a
+sequence of exactly synchronous finite-dimensional approximants
+\cite[Theorem~3.6, (1)$\Leftrightarrow$(2)]{KPS}. Since the map taking a
+table to its moments and the inverse in~\eqref{eq:binary-table} are both
+continuous, this gives the asserted identification with
+$\overline{\mathcal D_{\mathrm{fin}}(n)}$.
+
+We can also realize an arbitrary choice of finite trace weights to any
+prescribed accuracy in a single matrix algebra. If summand $r$ has size
+$d_r$, form block diagonal projections using $\lfloor L\lambda_r/d_r\rfloor$
+copies of its tuple. The normalized trace weights the $r$th family by its
+share of the total dimension. Its dimension is $L\lambda_r+O(d_r)$, and the
+total is $L+O(\sum_r d_r)$, so its share tends to $\lambda_r$ as $L\to\infty$.
+
+Finally, let $A$ be the universal unital $C^*$-algebra on projections
+$e_1,\ldots,e_n$. The tracial states on $A$ form a weak-$*$ compact convex
+set. Evaluation on the finitely many products $e_i e_j$ is continuous and
+affine. Every tuple defining a point of $\mathcal D(n)$ gives such a state by
+pulling its trace back to $A$. Conversely the tracial GNS construction used
+above gives a tuple from each such state. The image is therefore exactly
+$\mathcal D(n)$, which proves compactness and convexity.
+\end{proof}
+
+\subsection{How the table records the dimension of a realization}
+
+There are two useful matrices associated with a synchronous correlation.
+The $n\times n$ matrix in Proposition~\ref{prop:moments} keeps the probabilities
+of the answer pair $(1,1)$. Alternatively, arrange the entire table into a
+$2n\times2n$ matrix, with entry $p(a,b\mid i,j)$ in row $(i,a)$ and
+column $(j,b)$. In the strategy at the beginning of this section, let
+$P_i^a$ denote the projection for answer $a$ and put $X_{i,a}=P_i^a/\sqrt d$.
+The expansion in the maximally entangled state then reads
+\[
+             p(a,b\mid i,j)=\operatorname{Tr}_d(X_{i,a}X_{j,b}) .
+\]
+Thus the full table is a Gram matrix of positive semidefinite matrices
+with respect to the ordinary trace inner product. For a direct sum with
+trace weights $\lambda_r$, multiply the projections of block $r$ by
+$\sqrt{\lambda_r/d_r}$ and take their direct sum to get the same formula.
+
+Such Gram matrices form the completely positive semidefinite cone, used
+by Laurent and Piovesan to study quantum graph
+parameters~\cite{LaurentPiovesan2015}. Conversely, a synchronous table
+with such a Gram representation admits a finite-dimensional
+strategy~\cite{SikoraVarvitsiotis2017}. For complex Hermitian factors,
+the least possible factor size equals the minimum local Hilbert space
+dimension of a strategy realizing the table~\cite[Proposition~1]{GriblingDeLaatLaurent2018}.
+Burgdorf, Laurent and Piovesan described the closure of the cone by allowing
+limits of matrix traces~\cite{BurgdorfLaurentPiovesan2017}. The five-question
+example of Dykema, Paulsen and Prakash gives the distinction already for
+a $10\times 10$ matrix. It is a limit of these Gram matrices and admits no
+factorization of any finite size~\cite{DykemaPaulsenPrakash2019}.
+
+\subsection{A finite family whose moments cannot be approximated}
+
+The proposition turns the approximation question into a simultaneous matrix
+problem. For fixed $P_1,\ldots,P_n$ and $\varepsilon>0$, we seek a dimension
+$d$ and projections $E_1,\ldots,E_n\in M_d(\mathbb C)$ satisfying
+\[
+   \max_{i,j}\big|\tau(P_iP_j)-\operatorname{tr}_d(E_iE_j)\big|
+        <\varepsilon .
+\]
+Each entry of~\eqref{eq:binary-table} then changes by at most $3\varepsilon$.
+In the other direction, an entrywise bound on the whole table applies in
+particular to its $(1,1)$ entries.
+
+Allowing $d$ to grow does not always give the desired accuracy. The
+following consequence of the negative solution of Connes' embedding problem
+gives the starting family for the eight-question construction.
+
+\begin{lemma}[A finite family without matrix approximation]\label{lem:nonapproximable-family}
+There exist a positive integer $h$, projections $P_1,\ldots,P_h$ in a
+finite von Neumann algebra with faithful normal tracial state $\tau$, and
+$\varepsilon_0>0$ such that, for every $d\ge 1$ and every choice of
+projections $E_1,\ldots,E_h\in M_d(\mathbb C)$,
+\[
+   \max_{1\le i,j\le h}
+   \big|\tau(P_iP_j)-\operatorname{tr}_d(E_iE_j)\big|\ge\varepsilon_0 .
+\]
+\end{lemma}
+\begin{proof}
+Harris~\cite[Theorem~1.9.5]{Harris2019} and Russell~\cite[Theorem~10]{Russell}
+proved that equality $C_{\mathrm{qa}}^s(n,2)=C_{\mathrm{qc}}^s(n,2)$
+for every $n$ is equivalent to an affirmative answer to Connes' embedding
+problem. The negative answer of Ji, Natarajan, Vidick, Wright and
+Yuen~\cite[\S1.3]{JiEtAl2020} therefore gives a finite $h$ at which the
+two sets differ. By Proposition~\ref{prop:moments}, there is a moment
+matrix $M=(\tau(P_iP_j))_{i,j=1}^h$ in $\mathcal D(h)$ outside
+$\overline{\mathcal D_{\mathrm{fin}}(h)}$. Its distance from this closed
+set in the entrywise maximum norm is positive. Taking that distance for
+$\varepsilon_0$ gives the inequality for every matrix tuple.
+\end{proof}

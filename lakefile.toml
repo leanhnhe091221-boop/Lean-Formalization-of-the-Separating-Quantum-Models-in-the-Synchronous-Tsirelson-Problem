@@ -1,0 +1,32 @@
+name = "synchronous_binary"
+version = "0.1.0"
+defaultTargets = ["SynchronousBinary"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "SynchronousBinary"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "FourChallenge"
+
+[[lean_lib]]
+name = "FourChainChallenge"
+
+[[lean_lib]]
+name = "FourChainSolution"
+
+[[lean_lib]]
+name = "FourSolution"
