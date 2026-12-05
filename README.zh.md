@@ -2,7 +2,7 @@
 
 [English](README.md) | 中文
 
-本项目用 Lean 形式化 Minbo Gao、Tianshi Yu 和 Lihong Zhi 的论文
+本项目用 Lean 形式化论文
 *Separating Quantum Models in the Synchronous Tsirelson Problem*。
 对于每个输入有两个答案的同步关联，四输入时，有限维张量积关联的闭包与对易算子关联集相等。八输入时，前者严格包含于后者。
 

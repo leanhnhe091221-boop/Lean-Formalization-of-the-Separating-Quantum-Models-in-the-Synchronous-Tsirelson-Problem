@@ -2,8 +2,8 @@
 
 English | [中文](README.zh.md)
 
-Lean formalization of *Separating Quantum Models in the Synchronous Tsirelson Problem*
-by Minbo Gao, Tianshi Yu and Lihong Zhi. For synchronous correlations with two
+Lean formalization of *Separating Quantum Models in the Synchronous Tsirelson Problem*.
+For synchronous correlations with two
 answers per question, the quantum closure and commuting-operator sets coincide
 at four questions. At eight questions the former is a proper subset of the latter.
 
