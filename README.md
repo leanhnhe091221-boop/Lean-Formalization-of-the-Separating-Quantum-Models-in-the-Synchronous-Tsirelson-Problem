@@ -2,16 +2,25 @@
 
 English | [中文](README.zh.md)
 
-Lean formalization of *Four and eight binary measurements in the synchronous
-Tsirelson problem*. The main theorem proves equality of the synchronous binary
-quantum closure and commuting correlation sets for four questions, and strict
-inclusion for eight questions.
+Lean formalization of *Separating Quantum Models in the Synchronous Tsirelson Problem*
+by Minbo Gao, Tianshi Yu and Lihong Zhi. For synchronous correlations with two
+answers per question, the quantum closure and commuting-operator sets coincide
+at four questions. At eight questions the former is a proper subset of the latter.
 
-The release covers all **37 numbered statements** in the supplied paper sources.
-Its **300 Comparator targets** include the complete four-projection approximation
-theorem and the combined four/eight theorem. The production library contains
-**1,878 Lean modules**. Proof sources are unchanged from the verified working
-version; development logs, scratch files and compiled artifacts are omitted.
+## Paper and Lean declarations
+
+- [Paper (PDF, 32 pages)](docs/paper.pdf)
+- [Paper–Lean correspondence in English](docs/correspondence.md)
+- [论文与 Lean 声明中文对照表](docs/correspondence.zh.md)
+
+Both tables follow the PDF numbering. They link all **4 numbered definitions**
+and **32 numbered results** to Lean source lines, including the lemmas in
+Appendices A and B. For the eight projections in (4.14), see
+[`cycleEight`](SynchronousBinary/IntervalWordEightDefinitions.lean#L14).
+
+The verified release contains **1,878 Lean modules** and **300 Comparator
+targets**, including the four-projection approximation theorem and the
+combined four/eight theorem.
 
 ## Start with the main theorem
 
@@ -80,9 +89,9 @@ also includes the fixed hyperfinite ultrapower, corner POVM approximation
 sequences, and seven/eight-projection replacement and comparison with the same
 chosen replacement projection.
 
-- [37-statement coverage index](docs/coverage.md)
-- [Machine-readable correspondence](verification/coverage.json)
-- [Paper source](Synchronous_Binary_Correlations_Source/main.tex)
+- [Earlier source inventory (37 labels)](docs/coverage.md)
+- [Machine-readable inventory for the earlier sources](verification/coverage.json)
+- [Original LaTeX sources used for verification](Synchronous_Binary_Correlations_Source/main.tex)
 - [Verification receipt](verification/result.json)
 - [Source provenance and notices](THIRD_PARTY_NOTICES.md)
 
@@ -107,7 +116,7 @@ SynchronousBinary.lean               Library entry point
 Synchronous_Binary_Correlations_Source/  Original paper sources
 verification/                        Check configurations, audit and release receipts
 tools/                               Check scripts and vendored verification tools
-docs/                                Verification guide and paper coverage index
+docs/                                Paper, bilingual correspondence and verification guides
 SHA256SUMS                           Release file integrity manifest
 ```
 

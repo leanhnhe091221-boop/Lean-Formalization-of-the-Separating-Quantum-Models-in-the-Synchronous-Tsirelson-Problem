@@ -1,25 +1,33 @@
-# 同步二元相关的 Lean 形式化
+# 同步二元关联的 Lean 形式化
 
 [English](README.md) | 中文
 
-本项目形式化论文 *Four and eight binary measurements in the synchronous
-Tsirelson problem*。主定理证明：四个问题时，同步二元量子相关闭包与交换算子
-相关集合相等；八个问题时，前者严格包含于后者。
+本项目用 Lean 形式化 Minbo Gao、Tianshi Yu 和 Lihong Zhi 的论文
+*Separating Quantum Models in the Synchronous Tsirelson Problem*。
+对于每个输入有两个答案的同步关联，四输入时，有限维张量积关联的闭包与对易算子关联集相等。八输入时，前者严格包含于后者。
 
-发布版覆盖论文源码的 **37 条编号陈述**，包含 **300 个 Comparator 检查目标**
-和 **1,878 个证明模块**。四投影逼近定理及四／八问总主定理均有完整证明。
-证明源码与已验证工作版本逐字节一致；开发过程中的草稿、日志和编译缓存未打包。
+## 论文与 Lean 声明
+
+- [论文 PDF（32 页）](docs/paper.pdf)
+- [论文与 Lean 声明中文对照表](docs/correspondence.zh.md)
+- [Paper–Lean correspondence in English](docs/correspondence.md)
+
+两份对照表均按 PDF 编号排列，列出全部 **4 条编号定义** 和 **32 条编号结果**，包括附录 A、B 的引理。点击声明名可跳转到相应源码行。例如，式 (4.14) 中的八个投影见
+[`cycleEight`](SynchronousBinary/IntervalWordEightDefinitions.lean#L14)。
+
+已核验的发布版包含 **1,878 个 Lean 证明模块** 和 **300 个 Comparator 检查目标**，
+其中包括四投影逼近定理和四输入、八输入的总定理。
 
 ## 从主定理开始
 
 总入口是 [EightQuestionSeparation.lean](SynchronousBinary/EightQuestionSeparation.lean)
 中的 `SynchronousBinary.QuantumCorrelations.four_eight_main`。
-其中量子闭包指有限维张量积相关的闭包，同步条件施加在最终相关表上。
+其中量子闭包指有限维张量积关联的闭包，同步条件施加在极限关联表上。
 
 | 文件 | 审阅内容 |
 | --- | --- |
 | [Definitions.lean](SynchronousBinary/Definitions.lean) | 二元相关表、同步条件、投影矩及矩阵逼近 |
-| [FiniteTensorStrategyDefinitions.lean](SynchronousBinary/FiniteTensorStrategyDefinitions.lean) | 有限维张量积相关的定义 |
+| [FiniteTensorStrategyDefinitions.lean](SynchronousBinary/FiniteTensorStrategyDefinitions.lean) | 有限维张量积关联的定义 |
 | [CommutingRealizableDefinitions.lean](SynchronousBinary/CommutingRealizableDefinitions.lean) | 交换算子相关的定义 |
 | [FourProjectionApproximation.lean](SynchronousBinary/FourProjectionApproximation.lean) | 任意四投影迹矩的实际有限矩阵逼近 |
 | [EightQuestionSeparation.lean](SynchronousBinary/EightQuestionSeparation.lean) | 八问严格分离与四／八问总主定理 |
@@ -66,9 +74,9 @@ Challenge 文件有意使用 `sorry` 作为待核对陈述的占位；正式证�
 覆盖范围还包括固定超有限因子的超幂、角落 POVM 的矩阵逼近序列，以及使用
 同一个替换投影的七／八投影替换与比较。
 
-- [37 条编号陈述的索引](docs/coverage.md)
-- [完整机器可读对应表](verification/coverage.json)
-- [原始论文源码](Synchronous_Binary_Correlations_Source/main.tex)
+- [早期论文源码索引（37 个标签）](docs/coverage.md)
+- [早期源码的机器可读核验清单](verification/coverage.json)
+- [核验所用的原始 LaTeX 源码](Synchronous_Binary_Correlations_Source/main.tex)
 - [最终核验记录](verification/result.json)
 - [来源与第三方声明](THIRD_PARTY_NOTICES.md)
 
@@ -81,7 +89,7 @@ Comparator 与 lean4export 的固定源码、许可证和本地调整记录位�
 [tools/](tools/PROVENANCE.md)。复现时无需更新依赖版本。
 
 `SynchronousBinary/` 存放正式证明，根目录的 Challenge／Solution 文件提供三组
-独立检查接口，`verification/` 存放审计、配置与最终核验记录，`docs/` 存放详细说明。
+独立检查接口，`verification/` 存放审计、配置与最终核验记录，`docs/` 存放论文、双语对照表和核验说明。
 `SHA256SUMS` 记录发布文件的校验值。
 
 目录说明参考
