@@ -28,11 +28,13 @@ are retained.
 The toolchain and local dependency adjustments are documented in
 [tools/PROVENANCE.md](tools/PROVENANCE.md). Upstream files and notices are preserved.
 
-## Paper and dependencies
+## Papers and dependencies
 
-The supplied LaTeX paper sources are reproduced unchanged; their original hashes
-are in [verification/source-sha256.json](verification/source-sha256.json).
-No new license is assigned to the paper.
+The [four/eight paper](docs/paper_four_eight.pdf) and the [six-question paper](docs/paper_six.pdf)
+are included as PDFs. No new license is assigned to either paper.
+[verification/source-sha256.json](verification/source-sha256.json) records the
+historical source hashes for the first paper. Its [source inventory](docs/coverage.md)
+links to the corresponding revision.
 
 Lean, mathlib and its transitive dependencies are obtained separately at the
 pinned revisions. They retain their respective upstream licenses and are not

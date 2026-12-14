@@ -1,0 +1,7 @@
+{
+  "challenge_module": "SixChallenge",
+  "solution_module": "SixSolution",
+  "theorem_names": ["SixVerification.six_binary_separation"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}

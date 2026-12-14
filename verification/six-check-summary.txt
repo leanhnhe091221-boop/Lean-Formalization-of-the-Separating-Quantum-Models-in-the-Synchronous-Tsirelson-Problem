@@ -1,0 +1,11 @@
+Lean 4.33.1; mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+PASS: lake build SynchronousBinary SixChallenge SixSolution.
+PASS: original four-projection and four/eight public results; verification/CheckMain.lean.
+PASS: 25322 theorem declarations; 45173 total project declarations; recursive axiom audit.
+PASS: the public six-question strict subset, inequality and witness have only propext, Classical.choice, Quot.sound.
+PASS: 6105 declarations in the six-question namespaces/private modules; recursive whitelist audit.
+PASS: 257 six-question modules replayed by leanchecker against compiled imports.
+PASS: direct unconditional target SixVerification.six_binary_separation compared in separate modules.
+Lean default kernel accepts the solution
+Your solution is okay!
+PASS: 2135 proof module source hashes matched between the workspace and Linux build mirror.

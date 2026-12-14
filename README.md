@@ -2,33 +2,24 @@
 
 English | [中文](README.zh.md)
 
-Lean formalization of *Separating Quantum Models in the Synchronous Tsirelson Problem*.
-For synchronous correlations with two
-answers per question, the quantum closure and commuting-operator sets coincide
-at four questions. At eight questions the former is a proper subset of the latter.
+This repository formalizes two papers on synchronous binary correlations. The first proves equality at four questions and strict inclusion at eight. The second lowers the upper bound for separation from eight questions to six. The only open case for synchronous binary correlations is now five questions.
 
-## Paper and Lean declarations
+## Papers and Lean declarations
 
-- [Paper (PDF, 32 pages)](docs/paper.pdf)
-- [Paper–Lean correspondence in English](docs/correspondence.md)
-- [论文与 Lean 声明中文对照表](docs/correspondence.zh.md)
+| Paper | Results | Paper–Lean correspondence |
+| --- | --- | --- |
+| [Separating Quantum Models in the Synchronous Tsirelson Problem](docs/paper_four_eight.pdf) (32 pages) | $C^s_{qa}(4,2)=C^s_{qc}(4,2)$ and $C^s_{qa}(8,2)\subsetneq C^s_{qc}(8,2)$ | [English](docs/correspondence.md) · [中文](docs/correspondence.zh.md) |
+| [Six Binary Measurements Separate Synchronous Quantum Models](docs/paper_six.pdf) (36 pages) | $C^s_{qa}(6,2)\subsetneq C^s_{qc}(6,2)$ and a counterexample to the selfadjoint matrix formulation of the shuffle-word-embedding conjecture in three variables | [English](docs/correspondence-six.md) · [中文](docs/correspondence-six.zh.md) |
 
-Both tables follow the PDF numbering. They link all **4 numbered definitions**
-and **32 numbered results** to Lean source lines, including the lemmas in
-Appendices A and B. For the eight projections in (4.14), see
-[`cycleEight`](SynchronousBinary/IntervalWordEightDefinitions.lean#L14).
+Each table follows its own PDF. The first covers 4 numbered definitions and 32 numbered results, including the lemmas in Appendices A and B. The second covers 9 numbered definitions and 34 numbered results. Page numbers link to the paper and declaration names link to source lines. The tables indicate where Lean combines steps or uses a different statement.
 
-The verified release contains **1,878 Lean modules** and **300 Comparator
-targets**, including the four-projection approximation theorem and the
-combined four/eight theorem.
+## Start with the main theorems
 
-## Start with the main theorem
+Both papers first take the closure of all finite-dimensional tensor-product correlations, then impose synchrony on the limit table, as in [`qa`](SynchronousBinary/SixMomentCriterion.lean#L11). For each of the three models, [`physical_synchrony_iff`](SynchronousBinary/NormalCommutingMomentCorrespondence.lean#L71) identifies Lean’s synchrony condition with agreement of the answers whenever the questions coincide.
 
-The endpoint is
-`SynchronousBinary.QuantumCorrelations.four_eight_main` in
-[EightQuestionSeparation.lean](SynchronousBinary/EightQuestionSeparation.lean).
-Here “quantum closure” means the closure of finite-dimensional tensor-product
-correlations, with the synchronous condition imposed on the resulting table.
+- For Theorem 1.1 of the first paper, see [`four_eight_main`](SynchronousBinary/EightQuestionSeparation.lean#L78). The eight projections in (4.14) are [`cycleEight`](SynchronousBinary/IntervalWordEightDefinitions.lean#L14).
+- For Theorem 1.1 of the second paper, see [`six_question_synchronous_quantum_strict_subset`](SynchronousBinary/SixQuestionSeparation.lean#L58). The witness theorem [`exists_six_synchronous_separation`](SynchronousBinary/SixQuestionSeparation.lean#L49) gives a synchronous commuting correlation outside the closure.
+- For the factor counterexample obtained from Theorems 3.3 and 3.4 of the second paper, see [`exists_factor_pencil_with_bmv_gap`](ShuffleWord.lean#L29). The statement [`not_selfAdjointShuffleConjecture`](ShuffleWord.lean#L50) allows approximating matrices of arbitrary size and norm.
 
 | Read | Purpose |
 | --- | --- |
@@ -37,10 +28,23 @@ correlations, with the synchronous condition imposed on the resulting table.
 | [CommutingRealizableDefinitions.lean](SynchronousBinary/CommutingRealizableDefinitions.lean) | Commuting-operator correlations |
 | [FourProjectionApproximation.lean](SynchronousBinary/FourProjectionApproximation.lean) | Every four-projection tracial moment table is matrix approximable |
 | [EightQuestionSeparation.lean](SynchronousBinary/EightQuestionSeparation.lean) | Eight-question separation and the combined main theorem |
-| [FourChallenge.lean](FourChallenge.lean), [FourSolution.lean](FourSolution.lean) | Independently stated four-projection interface and its proof |
+| [SixMomentCriterion.lean](SynchronousBinary/SixMomentCriterion.lean) | Equivalence between six-question separation and a nonapproximable six-projection moment table |
+| [SixQuestionSeparation.lean](SynchronousBinary/SixQuestionSeparation.lean) | Six-question strict inclusion, inequality and existence of a witness |
+| [ShuffleWord.lean](ShuffleWord.lean) | Trace approximation for BMV polynomials in three variables and the selfadjoint matrix counterexample |
 
-After installing [Lean via elan](https://github.com/leanprover/elan), run from
-this directory:
+## Paper coverage and proof structure
+
+For four projections, stationarity and algebraically independent weights give relations that bound the growth of the word spaces. A faithful tracial realization, tensor norm estimates and spectral rounding then give matrix projections approximating all pairwise moments. The theorem requires no growth assumption.
+
+The eight-question proof starts with a finite family of projection moments separated from all matrix models by a uniform positive gap. It encodes that gap using eight projections. To rule out an approximation, Lean realizes the putative moment table in a tracial ultraproduct of matrices and compares the seven- and eight-projection realizations using the same replacement projection. The library also characterizes matrix approximability by realizability in the ultrapower of the hyperfinite factor and proves that POVM moments in a nonzero corner admit matrix approximation.
+
+For six questions, the spectral distributions of real linear combinations of three operators yield a functional $J$ whose value in a tracial model exceeds the supremum over matrices. If the two correlation sets were equal, the sixth projection would allow us to compare the positive-part traces of affine combinations of the first five. Under this assumption, Section 5 gives equality of the suprema of $W_{\mathbf d}$ at fixed distances. The uniform limit $\pi T W_{\mathbf d(T)}\to J$ in (4.24) would then give equality for $J$ as well. See [`clock_transfer`](SynchronousBinary/SixQuestionSeparation.lean#L16) and [`six_strict`](SynchronousBinary/SixQuestionSeparation.lean#L38).
+
+The same spectral obstruction gives the counterexample in Theorem 3.4. A finite family of BMV polynomials forces a uniform positive lower bound on the maximum trace error for all selfadjoint matrix triples. The six-question separation proof is independent of this additional result.
+
+## Verification
+
+After installing [Lean via elan](https://github.com/leanprover/elan), run the following commands from the repository root to check the first paper's main theorem.
 
 ```sh
 lake exe cache get
@@ -48,77 +52,36 @@ lake build SynchronousBinary.EightQuestionSeparation
 lake env lean verification/CheckMain.lean
 ```
 
-The focused check prints the definitions and endpoint statements and recursively
-checks their axiom dependencies. Read the definitions as well as the theorem:
-Lean verifies formal statements, while their correspondence with the paper
-requires mathematical review.
+On Linux or WSL, run `bash reproduce.sh quick` for the six-question endpoints and the shuffle-word counterexample. Run `bash reproduce.sh all` for both papers, including all four Comparator configurations and the control tests.
 
-## Reproduce the full verification
-
-```sh
-sh tools/check.sh
-python3 tools/comparator_controls.py
-```
-
-The full check builds the library, audits all project declarations, and runs
-all three Comparator configurations. Comparator checks the challenge/solution
-statements and proof dependencies and replays exported proofs through Lean's
-default kernel. The controls accept a correct proof and reject both a changed
-statement and a proof using `sorry`.
-
-Only `propext`, `Classical.choice` and `Quot.sound` are permitted. Intentional
-`sorry` placeholders occur in **challenge specifications**, not in the production
-proofs or solution files. Challenge modules are checked separately from solutions.
-
-This release uses the upstream **development runner without Landrun isolation**.
-**Nanoda is disabled**; Lean's default kernel replay is enabled. See
-[verification details](docs/verification.md) for scope, trust assumptions, cache
-reuse and exact commands. A full first build is substantial; the archive contains
-no compiled library or dependency cache.
-
-## Paper coverage and proof structure
-
-The four-projection chain goes from stationarity and generic weights through
-word-space growth, tracial realization, tensor estimates and spectral rounding
-to actual finite matrix projections. The final theorem has no extra growth or
-matrix-approximability hypothesis.
-
-The eight-question chain constructs a finite nonapproximable family and a
-uniform positive gap, then compresses it to eight projections. The coverage
-also includes the fixed hyperfinite ultrapower, corner POVM approximation
-sequences, and seven/eight-projection replacement and comparison with the same
-chosen replacement projection.
-
-- [Earlier source inventory (37 labels)](docs/coverage.md)
-- [Machine-readable inventory for the earlier sources](verification/coverage.json)
-- [Original LaTeX sources used for verification](Synchronous_Binary_Correlations_Source/main.tex)
-- [Verification receipt](verification/result.json)
-- [Source provenance and notices](THIRD_PARTY_NOTICES.md)
+`SynchronousBinary/` contains the original 1,878 modules and 257 six-question modules. A separate script builds and checks the five `ShuffleWord` modules. The four Comparator configurations have 301 targets in total. See the [verification guide](docs/verification.md) for the scope of each check, the allowed axioms and the recorded runs.
 
 ## Pinned environment
 
-- Lean: **4.33.1**, selected by [lean-toolchain](lean-toolchain).
-- mathlib: **`0df444a360eaa60ab8c11dca51a86af692955474`**, locked in
-  [lake-manifest.json](lake-manifest.json).
-- Comparator: **`3927ad383f208ae977c340a91c48ac9b497d2097`**.
-- lean4export: **`15f6055e299ad5b89345e533cc2192f4cc00f659`**.
+- [lean-toolchain](lean-toolchain) selects Lean **4.33.1**.
+- [lake-manifest.json](lake-manifest.json) pins mathlib to **`0df444a360eaa60ab8c11dca51a86af692955474`**.
+- Comparator is pinned to **`3927ad383f208ae977c340a91c48ac9b497d2097`**.
+- lean4export is pinned to **`15f6055e299ad5b89345e533cc2192f4cc00f659`**.
 
-The two verification tools are vendored as source with their licenses and
-[recorded local adjustments](tools/PROVENANCE.md). No moving dependency update
-is needed to reproduce this release.
+The repository includes both verification tools, their licenses and a [record of local changes](tools/PROVENANCE.md). Reproduction uses the pinned versions above.
 
 ## Repository map
 
 ```text
-SynchronousBinary/                    Production proofs
-SynchronousBinary.lean               Library entry point
-*Challenge.lean / *Solution.lean      Three independent checking interfaces
-Synchronous_Binary_Correlations_Source/  Original paper sources
-verification/                        Check configurations, audit and release receipts
-tools/                               Check scripts and vendored verification tools
-docs/                                Paper, bilingual correspondence and verification guides
-SHA256SUMS                           Release file integrity manifest
+SynchronousBinary/                Proofs for four, eight and six questions
+SynchronousBinary.lean            Lake library entry point
+ShuffleWord/ and ShuffleWord.lean Supplement for Theorems 3.3 and 3.4
+*Challenge.lean / *Solution.lean  Four Comparator interfaces
+verification/                     Checks, configurations and verification records
+evidence/                         Build logs and source hashes from earlier runs
+tools/                            Check scripts and vendored verification tools
+docs/                             Both PDFs, bilingual correspondence and guides
+SHA256SUMS                        Integrity manifest for the current files
 ```
+
+The [earlier source inventory](docs/coverage.md) and [coverage.json](verification/coverage.json) use 37 historical labels from the first paper. See also [source provenance and notices](THIRD_PARTY_NOTICES.md).
+
+[SHA256SUMS](SHA256SUMS) lists the file hashes for this checkout, including both papers.
 
 The organization follows
 [explicit-linear-system-game-formalization](https://github.com/leanhnhe091221-boop/explicit-linear-system-game-formalization).

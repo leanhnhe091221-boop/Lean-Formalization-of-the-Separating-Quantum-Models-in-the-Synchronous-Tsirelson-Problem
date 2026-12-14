@@ -1,0 +1,9 @@
+# Use LF on every platform for scripts and checksum verification.
+* text=auto eol=lf
+*.pdf binary
+# Preserve the original byte streams recorded by the six-question audit.
+SynchronousBinary/Six*.lean -text
+SixChallenge.lean -text
+SixSolution.lean -text
+evidence/six-proof-inputs.json -text
+verification/six-*.json -text

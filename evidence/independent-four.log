@@ -1,0 +1,219 @@
+Building FourChallenge
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build FourChallenge
+⚠ [2970/2971] Built FourChallenge (2.2s)
+warning: FourChallenge.lean:14:8: declaration uses `sorry`
+Build completed successfully (2971 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec $BUILD_ROOT/tools/lean4export/.lake/build/bin/lean4export FourChallenge -- FourMain.four_projection_approximation propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce
+Exporting #[FourMain.four_projection_approximation, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from FourChallenge
+Building FourSolution
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build FourSolution
+⚠ [3553/3650] Replayed SynchronousBinary.VectorStateSeparation
+warning: SynchronousBinary/VectorStateSeparation.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.norm_le_of_quadratic_bounds`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/VectorStateSeparation.lean:68:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.quadratic_bound_of_unit_bound`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3561/3650] Replayed SynchronousBinary.FiniteProjectionCompression
+warning: SynchronousBinary/FiniteProjectionCompression.lean:37:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.projectionInCarrier_coe`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteProjectionCompression.lean:41:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.projectionInCarrier_isSymmetricProjection`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3562/3650] Replayed SynchronousBinary.FiniteTensorCompression
+warning: SynchronousBinary/FiniteTensorCompression.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.tensor_inclusion_trans`:
+  [CompleteSpace H]
+  [CompleteSpace K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [CompleteSpace K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteTensorCompression.lean:24:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.tensor_projection_agreement`:
+  [CompleteSpace H]
+  [CompleteSpace K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [CompleteSpace K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteTensorCompression.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCompression.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3566/3650] Replayed SynchronousBinary.FiniteTensorCoordinates
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:49:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:51:4: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:54:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:56:4: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:74:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3567/3650] Replayed SynchronousBinary.GrowthEuclideanModels
+warning: SynchronousBinary/GrowthEuclideanModels.lean:36:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:37:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:40:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:41:4: Try `simp at hw1` instead of `simpa using hw1`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3583/3650] Replayed SynchronousBinary.SpectralStepCoarea
+warning: SynchronousBinary/SpectralStepCoarea.lean:34:39: This simp argument is unused:
+  min_lt_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spectralStep, Set.indicator, le_max_iff, hx, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/SpectralStepCoarea.lean:34:51: This simp argument is unused:
+  le_max_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spectralStep, Set.indicator, min_lt_iff, hx, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3585/3650] Replayed SynchronousBinary.MatrixHalfSpectralCut
+warning: SynchronousBinary/MatrixHalfSpectralCut.lean:51:57: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3594/3650] Replayed SynchronousBinary.ProjectionCornerMatrices
+warning: SynchronousBinary/ProjectionCornerMatrices.lean:21:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3595/3650] Replayed SynchronousBinary.MatrixMomentObjective
+warning: SynchronousBinary/MatrixMomentObjective.lean:18:24: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/MatrixMomentObjective.lean:18:53: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/MatrixMomentObjective.lean:38:24: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3600/3650] Replayed SynchronousBinary.ProjectionSpectralCoarea
+warning: SynchronousBinary/ProjectionSpectralCoarea.lean:23:20: Unused tactic linter: `change _ = 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3601/3650] Replayed SynchronousBinary.SpectralObjectiveIntegral
+warning: SynchronousBinary/SpectralObjectiveIntegral.lean:14:48: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3616/3650] Replayed SynchronousBinary.TracialWordAlgebra
+warning: SynchronousBinary/TracialWordAlgebra.lean:31:14: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/TracialWordAlgebra.lean:34:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/TracialWordAlgebra.lean:47:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3649/3650] Built FourSolution (2.1s)
+Build completed successfully (3650 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec $BUILD_ROOT/tools/lean4export/.lake/build/bin/lean4export FourSolution -- FourMain.four_projection_approximation propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce
+Exporting #[FourMain.four_projection_approximation, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from FourSolution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!

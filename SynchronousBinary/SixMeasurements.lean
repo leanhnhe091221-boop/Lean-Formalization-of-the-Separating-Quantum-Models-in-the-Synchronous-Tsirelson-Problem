@@ -1,0 +1,17 @@
+import SynchronousBinary.SixClockGap
+import SynchronousBinary.SixRootColumns
+import SynchronousBinary.SixFiniteClockPath
+import SynchronousBinary.SixQuestionSeparation
+import SynchronousBinary.SixVariationalTest
+import SynchronousBinary.SixPositivePartObstruction
+import SynchronousBinary.SixFiniteGrid
+import SynchronousBinary.SixSupportSeparation
+import SynchronousBinary.SixFiveRows
+import SynchronousBinary.SixPairedPlanes
+import SynchronousBinary.SixInversePenalty
+import SynchronousBinary.SixPathInteraction
+
+/-! The revised six-measurement theorem. `Six.clock_transfer` closes the
+manuscript's comparison; `QuantumCorrelations.six_question_synchronous_quantum_strict_subset`
+and `QuantumCorrelations.six_question_synchronous_quantum_ne` state the
+unconditional conclusions directly in the existing physical definitions. -/

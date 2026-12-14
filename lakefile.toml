@@ -30,3 +30,9 @@ name = "FourChainSolution"
 
 [[lean_lib]]
 name = "FourSolution"
+
+[[lean_lib]]
+name = "SixChallenge"
+
+[[lean_lib]]
+name = "SixSolution"

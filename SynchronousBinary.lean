@@ -143,3 +143,5 @@ import SynchronousBinary.IntervalWordRawSevenReplacement
 import SynchronousBinary.HyperfiniteSevenEight
 import SynchronousBinary.IntervalWordComparisonConstants
 import SynchronousBinary.HyperfiniteEightComparison
+
+import SynchronousBinary.SixMeasurements

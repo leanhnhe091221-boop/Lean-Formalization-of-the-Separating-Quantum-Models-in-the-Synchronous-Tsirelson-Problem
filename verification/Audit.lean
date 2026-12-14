@@ -110,3 +110,7 @@ run_cmd do
 #check SynchronousBinary.IntervalWord.hyperfinite_seven_eight_replacement
 #check SynchronousBinary.IntervalWord.cycle_comparison_uniform_parameters
 #check SynchronousBinary.IntervalWord.hyperfinite_eight_competitor
+
+-- Revised six-measurement endpoint, without a transfer premise.
+#check SynchronousBinary.QuantumCorrelations.six_question_synchronous_quantum_strict_subset
+#check SynchronousBinary.QuantumCorrelations.six_question_synchronous_quantum_ne

@@ -1,108 +1,79 @@
 # Verification guide
 
-[中文](verification.zh.md) · [Project overview](../README.md)
+[中文](verification.zh.md) · [Project overview](../README.md) · [Four/eight correspondence](correspondence.md) · [Six-question correspondence](correspondence-six.md)
 
 ## Environment and first build
 
-Install elan and Python 3. Run all commands below at the repository root.
-`lean-toolchain` selects Lean 4.33.1; `lake-manifest.json` locks mathlib and its
-transitive dependencies. Keep these files unchanged when reproducing this release.
+On Linux or WSL, install Bash, Git, Python 3, [elan](https://github.com/leanprover/elan) and standard build tools. The control tests in `all` require Python 3.9 or later. Run these commands from the repository root.
 
 ```sh
+sha256sum -c SHA256SUMS --quiet
 lake exe cache get
-lake build
+bash reproduce.sh quick
 ```
 
-The first command downloads mathlib artifacts. It does not supply the project's
-1,878 compiled modules. A first source build requires substantial time, memory
-and disk space. Existing Lake artifacts are reused when their inputs match.
+The first command checks file integrity. The optional second command downloads mathlib artifacts. [lean-toolchain](../lean-toolchain) selects Lean 4.33.1 and [lake-manifest.json](../lake-manifest.json) pins mathlib and its transitive dependencies. Lake fetches missing dependencies. Even `quick` builds the dependencies of the six-question proof on first use.
 
-## Focused main-theorem check
+## Choose a check
+
+| Command | Scope |
+| --- | --- |
+| `bash reproduce.sh quick` | Check the three six-question statements and their axioms, replay the final separation module, and check and replay all five shuffle-word modules |
+| `bash reproduce.sh shuffle` | Build the supplement and its dependencies, check the statement of Theorem 3.4, audit axioms and replay the five modules |
+| `bash reproduce.sh six` | Check the six-question statements, replay all 257 six-question modules and run the six-question Comparator configuration |
+| `bash reproduce.sh all` | Check both papers, run all four Comparator configurations and the control tests, and verify the supplement |
+
+[reproduce.sh](../reproduce.sh) saves a separate log directory under `repro-runs/` for each run. To check only the first paper's main theorem, run
 
 ```sh
 lake build SynchronousBinary.EightQuestionSeparation
 lake env lean verification/CheckMain.lean
 ```
 
-The check prints the definitions of tables, synchrony, matrix approximation,
-finite tensor realizability and commuting realizability. It checks the complete
-four-projection and four/eight endpoints, recursively traversing their axiom
-dependencies. Only `propext`, `Classical.choice` and `Quot.sound` are accepted.
+[CheckMain.lean](../verification/CheckMain.lean) prints the definitions and checks the four-projection approximation theorem and the combined four/eight theorem. [CheckSix.lean](../verification/CheckSix.lean) expands the sets in the statements of strict inclusion, inequality and existence of a witness. Both checks traverse axiom dependencies recursively.
 
-## Complete audit and Comparator run
+## Library audit and Comparator
 
-```sh
-sh tools/check.sh
-python3 tools/comparator_controls.py
-```
-
-`check.sh` stops on a failing command. To save output without losing its exit
-status, use `sh tools/check.sh > verification/check.local.log 2>&1`.
-The script performs these checks in order:
-
-1. `lake build` builds the production library.
-2. `lake env lean verification/Audit.lean` recursively audits all declarations in
-   the production namespace, including private and generated declarations.
-3. The pinned Comparator and lean4export tools are built from their vendored source.
-4. The three configurations below compare independently loaded challenge and
-   solution environments and replay exported proofs through Lean's default kernel.
+The default `lake build` builds [SynchronousBinary](../SynchronousBinary.lean), with 1,878 original modules and 257 six-question modules. [check.sh](../tools/check.sh) runs [Audit.lean](../verification/Audit.lean) and the first three configurations below. The `--supporting-only` option skips the third. For [check-six.sh](../tools/check-six.sh), `--compare` runs the fourth configuration and `--replay` checks each six-question module.
 
 | Configuration | Interface | Targets |
 | --- | --- | ---: |
 | [comparator.json](../verification/comparator.json) | `Challenge` / `Solution` | 263 |
 | [four-chain-comparator.json](../verification/four-chain-comparator.json) | `FourChainChallenge` / `FourChainSolution` | 36 |
 | [four-comparator.json](../verification/four-comparator.json) | `FourChallenge` / `FourSolution` | 1 |
-| Total | | 300 |
+| [six-comparator.json](../verification/six-comparator.json) | `SixChallenge` / `SixSolution` | 1 |
+| Total | | 301 |
 
-Do not use `--supporting-only` to certify the release: it deliberately skips the
-separate four-projection main theorem. A complete run has three occurrences each
-of `Your solution is okay!` and `Lean default kernel accepts the solution`, and exits successfully.
+The first three Challenge files use `sorry` to specify expected statements. [SixChallenge.lean](../SixChallenge.lean) deduces strict inclusion from inclusion and the existence of a witness. [SixSolution.lean](../SixSolution.lean) invokes the strict inclusion theorem directly. Both proofs depend on [`six_strict`](../SynchronousBinary/SixQuestionSeparation.lean#L38).
 
-Challenge files use intentional `sorry` placeholders for expected statements.
-They are not production proofs. The actual solution dependency graphs must not
-contain `sorryAx` or any axiom outside the three permitted standard axioms.
+Comparator loads the two statements separately, compares their types, checks proof dependencies and replays the exported proofs through Lean's default kernel. The permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. The [controls](../tools/comparator_controls.py) require a correct proof to pass, a changed statement to fail and a solution using `sorry` to fail. All four configurations use the development runner without Landrun isolation. Nanoda is disabled. See [tool provenance](../tools/PROVENANCE.md).
 
-The controls build tiny separate projects and require a correct proof to pass,
-a changed statement to fail, and an unproved solution to fail. Their generated
-files go in the ignored `verification/controls/` directory.
+## Supplement to Theorems 3.3 and 3.4
 
-## Scope and trust
+[check-shuffle.sh](../tools/check-shuffle.sh) separately builds [ShuffleWord.lean](../ShuffleWord.lean) and four modules in [ShuffleWord/](../ShuffleWord/). [CheckShuffle.lean](../verification/CheckShuffle.lean) states the finite maximum-error bound with explicit quantifiers over sizes and selfadjoint triples, then audits axiom dependencies. These five modules are replayed by `leanchecker` against their compiled imports, separately from Comparator. After `quick` or `all` you can use both imports in one file.
 
-Comparator checks the configured formal statements, their dependencies and
-kernel acceptance. It does not read the LaTeX paper or establish that a formal
-definition expresses the intended mathematics. Review the
-[coverage index](coverage.md), definitions and challenge statements for that step.
-The full-library axiom audit covers more declarations than the 300 selected
-Comparator interfaces.
+```lean
+import SynchronousBinary.SixMeasurements
+import ShuffleWord
 
-`check.sh` uses upstream's `fake-landrun.sh` development runner: it executes local
-source without Landrun isolation. Nanoda is disabled in all three configurations.
-The release claims Lean's default kernel replay, not verification by a second
-independent kernel or sandbox isolation. Tool source revisions and local changes
-are recorded in [tools/PROVENANCE.md](../tools/PROVENANCE.md).
-
-## Release receipts and integrity
-
-The release preparation copied the production proofs, challenge/solution files,
-tool sources and dependency pins without changing their contents. Temporary
-copies of matching project and tool build artifacts, together with the existing
-pinned dependency cache, were used for validation in the new release directory.
-This was a relocated cached build and a fresh audit/Comparator run, **not a full
-recompilation of every module from an empty cache**. No cache is distributed.
-
-[result.json](../verification/result.json) records the actual run outcomes.
-The corresponding logs are [check.log](../verification/check.log),
-[main.log](../verification/main.log) and [controls.log](../verification/controls.log).
-Historical progress reports are not part of the release. Absolute local paths
-in the distributed logs are replaced with portable placeholders; proof output
-and acceptance messages are preserved.
-
-```sh
-shasum -a 256 -c SHA256SUMS
+#check SynchronousBinary.QuantumCorrelations.six_question_synchronous_quantum_strict_subset
+#check SynchronousBinary.Six.not_selfAdjointShuffleConjecture
 ```
 
-This checks every distributed file except the checksum manifest itself.
-[source-sha256.json](../verification/source-sha256.json) separately preserves
-the 13 supplied paper-source hashes. The supplied source collection includes
-`sections/matrix-limits.tex`, which is listed in the coverage inventory but is
-not included by the supplied `main.tex`; the original files are preserved exactly.
+## Recorded checks
+
+The logs cover three stages. The 301 Comparator targets are the sum of the 300 targets checked for the first paper and the one target checked for the second. The runs reused caches. The [log inventory](../evidence/README.md) lists the files for each stage.
+
+| Record | Results in the logs | Comparator |
+| --- | --- | --- |
+| [Four and eight questions, 2026-11-29](../verification/result.json) | [`four_eight_main`](../verification/main.log#L58) passed. The [recursive audit](../verification/check.log#L3107) covered 20,672 theorem declarations among 39,065 declarations. | The kernel accepted [263](../verification/check.log#L7929), [36](../verification/check.log#L11084) and [1](../verification/check.log#L11302) targets. All three [control tests](../verification/controls.log) behaved as expected. |
+| [Combined library, 2026-12-09](../verification/six-result.json) · [Summary](../verification/six-check-summary.txt) | The run rechecked [the first paper’s main theorem](../evidence/six-complete.log#L3798) and audited [25,322 theorem declarations among 45,173 declarations](../evidence/six-complete.log#L3799). It checked [six-question strict inclusion](../evidence/six-complete.log#L7081), audited [6,105 six-question declarations](../evidence/six-complete.log#L7087) and [replayed 257 modules](../evidence/six-complete.log#L7345). | The kernel accepted [`SixVerification.six_binary_separation`](../evidence/six-comparator-final.log#L5027). |
+| [Shuffle words](../evidence/quick.log#L4429) | The cached `quick` run checked the [factor counterexample](../evidence/quick.log#L4437), audited [124 declarations](../evidence/quick.log#L4440) and [replayed five modules](../evidence/quick.log#L4446). | No additional target. |
+
+## Matching the records to this checkout
+
+- **Four and eight questions.** Of the 1,991 [original inputs](../verification/verified-inputs-sha256.json), 1,975 match byte for byte, including all 1,878 proof modules. The other 16 entries are the 13 [earlier manuscript files](../verification/source-sha256.json) and three files updated for the combined library, `SynchronousBinary.lean`, `lakefile.toml` and `verification/Audit.lean`. The [earlier inventory](coverage.md) uses 37 source labels. The correspondence table follows the 36 numbered items in the current PDF.
+- **Combined library.** All [2,135 proof modules](../evidence/six-all-project-hashes.txt) and all [268 recorded inputs](../evidence/six-proof-inputs.json) match their hashes, including the three updated files. The two lists overlap. The recorded manuscript hash identifies an earlier draft of the six-question paper.
+- **Shuffle words.** The five modules match the source archive `six-binary-lean-source-2026-12-14-clean.zip`. The `quick` log records the checks but contains no file hashes for these modules. They are outside both December 9 lists.
+
+[SHA256SUMS](../SHA256SUMS) covers every file in this distribution except itself, including both PDFs and the five supplementary modules. The [first](correspondence.md) and [second](correspondence-six.md) tables compare the numbered statements with the Lean declarations and describe differences in the proofs.

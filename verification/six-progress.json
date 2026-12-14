@@ -1,0 +1,9 @@
+{
+  "status": "verified",
+  "six_question_separation_proved": true,
+  "remaining_bridge": null,
+  "strongest_endpoint": "SynchronousBinary.QuantumCorrelations.six_question_synchronous_quantum_strict_subset",
+  "six_declarations_audited": 6105,
+  "kernel_replay_modules": 257,
+  "verification_record": "verification/six-result.json"
+}

@@ -1,0 +1,4 @@
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build SixChallenge
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec $BUILD_ROOT/tools/lean4export/.lake/build/bin/lean4export SixChallenge -- SixVerification.six_binary_separation propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build SixSolution
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec $BUILD_ROOT/tools/lean4export/.lake/build/bin/lean4export SixSolution -- SixVerification.six_binary_separation propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce

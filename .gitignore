@@ -9,6 +9,7 @@ verification/controls/
 /verification/*.ndjson
 # Local rerun logs (the release receipts are tracked)
 *.local.log
+/repro-runs/
 # Paper build products
 *.aux
 *.bbl

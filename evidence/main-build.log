@@ -1,0 +1,2970 @@
+⚠ [3557/3716] Replayed SynchronousBinary.ProjectionMeasurementRelations
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:15:28: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:15:60: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:13:0: automatically included section variable(s) unused in theorem `SynchronousBinary.Quantum.bitProjection_mirror`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:18:0: automatically included section variable(s) unused in theorem `SynchronousBinary.Quantum.mirror_mul`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:57:40: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bitProjection, bitSign_one, add_mul, h, ha, bitSign_zero, bitSign_one, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:58:35: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bitProjection, bitSign_one, smul_mul_assoc, add_mul, h, ha, bitSign_zero, bitSign_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ProjectionMeasurementRelations.lean:58:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3570/3716] Replayed SynchronousBinary.VonNeumannProjectionLimits
+warning: SynchronousBinary/VonNeumannProjectionLimits.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/VonNeumannProjectionLimits.lean:43:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/VonNeumannProjectionLimits.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3578/3716] Replayed SynchronousBinary.TracialWordAlgebra
+warning: SynchronousBinary/TracialWordAlgebra.lean:31:14: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/TracialWordAlgebra.lean:34:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/TracialWordAlgebra.lean:47:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3600/3716] Replayed SynchronousBinary.VectorStateSeparation
+warning: SynchronousBinary/VectorStateSeparation.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.norm_le_of_quadratic_bounds`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/VectorStateSeparation.lean:68:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.quadratic_bound_of_unit_bound`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3608/3716] Replayed SynchronousBinary.FiniteProjectionCompression
+warning: SynchronousBinary/FiniteProjectionCompression.lean:37:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.projectionInCarrier_coe`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteProjectionCompression.lean:41:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.projectionInCarrier_isSymmetricProjection`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3609/3716] Replayed SynchronousBinary.FiniteTensorCompression
+warning: SynchronousBinary/FiniteTensorCompression.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.tensor_inclusion_trans`:
+  [CompleteSpace H]
+  [CompleteSpace K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [CompleteSpace K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteTensorCompression.lean:24:0: automatically included section variable(s) unused in theorem `SynchronousBinary.GrowthAnalysis.tensor_projection_agreement`:
+  [CompleteSpace H]
+  [CompleteSpace K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [CompleteSpace K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteTensorCompression.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCompression.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3612/3716] Replayed SynchronousBinary.FiniteTensorCoordinates
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:49:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:51:4: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:54:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:56:4: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTensorCoordinates.lean:74:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3613/3716] Replayed SynchronousBinary.GrowthEuclideanModels
+warning: SynchronousBinary/GrowthEuclideanModels.lean:36:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:37:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:40:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:41:4: Try `simp at hw1` instead of `simpa using hw1`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/GrowthEuclideanModels.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3629/3716] Replayed SynchronousBinary.SpectralStepCoarea
+warning: SynchronousBinary/SpectralStepCoarea.lean:34:39: This simp argument is unused:
+  min_lt_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spectralStep, Set.indicator, le_max_iff, hx, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/SpectralStepCoarea.lean:34:51: This simp argument is unused:
+  le_max_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spectralStep, Set.indicator, min_lt_iff, hx, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3631/3716] Replayed SynchronousBinary.MatrixHalfSpectralCut
+warning: SynchronousBinary/MatrixHalfSpectralCut.lean:51:57: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3637/3716] Replayed SynchronousBinary.ProjectionCornerMatrices
+warning: SynchronousBinary/ProjectionCornerMatrices.lean:21:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3638/3716] Replayed SynchronousBinary.MatrixMomentObjective
+warning: SynchronousBinary/MatrixMomentObjective.lean:18:24: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/MatrixMomentObjective.lean:18:53: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/MatrixMomentObjective.lean:38:24: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3643/3716] Replayed SynchronousBinary.ProjectionSpectralCoarea
+warning: SynchronousBinary/ProjectionSpectralCoarea.lean:23:20: Unused tactic linter: `change _ = 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3644/3716] Replayed SynchronousBinary.SpectralObjectiveIntegral
+warning: SynchronousBinary/SpectralObjectiveIntegral.lean:14:48: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3684/3716] Replayed SynchronousBinary.SolutionGroupProjectionFamily
+warning: SynchronousBinary/SolutionGroupProjectionFamily.lean:48:9: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/SolutionGroupProjectionFamily.lean:48:41: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/SolutionGroupProjectionFamily.lean:51:9: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/SolutionGroupProjectionFamily.lean:51:42: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/SolutionGroupProjectionFamily.lean:106:9: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/SolutionGroupProjectionFamily.lean:106:41: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3691/3716] Replayed SynchronousBinary.PositiveOperatorStrongBounds
+warning: SynchronousBinary/PositiveOperatorStrongBounds.lean:17:0: automatically included section variable(s) unused in theorem `SynchronousBinary.PositiveOperator.quadratic_mono`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/PositiveOperatorStrongBounds.lean:42:0: automatically included section variable(s) unused in theorem `SynchronousBinary.PositiveOperator.quadratic_le_norm_bound`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3693/3716] Replayed SynchronousBinary.PositiveOperatorStrongOrder
+warning: SynchronousBinary/PositiveOperatorStrongOrder.lean:12:0: automatically included section variable(s) unused in theorem `SynchronousBinary.PositiveOperator.nonneg_of_strong_limit`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3695/3716] Replayed SynchronousBinary.VonNeumannPositiveNormality
+warning: SynchronousBinary/VonNeumannPositiveNormality.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/VonNeumannPositiveNormality.lean:18:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/VonNeumannPositiveNormality.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/VonNeumannPositiveNormality.lean:50:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3696/3716] Replayed SynchronousBinary.TracialGNSPositiveNormality
+warning: SynchronousBinary/TracialGNSPositiveNormality.lean:33:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3698/3716] Replayed SynchronousBinary.FiniteTraceDensity
+warning: SynchronousBinary/FiniteTraceDensity.lean:31:40: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3701/3716] Replayed SynchronousBinary.FiniteTensorCommuting
+warning: SynchronousBinary/FiniteTensorCommuting.lean:23:24: This simp argument is unused:
+  TensorProduct.mapL_tmul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [TensorProduct.sub_tmul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/FiniteTensorCommuting.lean:36:24: This simp argument is unused:
+  TensorProduct.mapL_tmul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [TensorProduct.tmul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3715/3716] Replayed SynchronousBinary.FiniteTracialMatrixRepresentation
+warning: SynchronousBinary/FiniteTracialMatrixRepresentation.lean:71:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3718/3951] Replayed SynchronousBinary.FiniteFaithfulMatrixTrace
+warning: SynchronousBinary/FiniteFaithfulMatrixTrace.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteFaithfulMatrixTrace.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteFaithfulMatrixTrace.lean:31:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteFaithfulMatrixTrace.lean:32:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3720/3951] Replayed SynchronousBinary.FiniteTracialTensorRealization
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:30:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:32:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:33:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:66:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:72:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:74:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FiniteTracialTensorRealization.lean:75:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3724/3951] Replayed SynchronousBinary.NormalTracialMomentModels
+warning: SynchronousBinary/NormalTracialMomentModels.lean:50:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/NormalTracialMomentModels.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/NormalTracialMomentModels.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3726/3951] Replayed SynchronousBinary.SolutionProjectionGroupModel
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:16:0: automatically included section variable(s) unused in theorem `SynchronousBinary.SolutionProjection.reflection_square`:
+  [PartialOrder B]
+  [StarOrderedRing B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder B] [StarOrderedRing B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:26:20: Unused tactic linter: `change _ = 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:28:0: automatically included section variable(s) unused in theorem `SynchronousBinary.SolutionProjection.weighted_partition_mul`:
+  [PartialOrder B]
+  [StarOrderedRing B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder B] [StarOrderedRing B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:36:45: This simp argument is unused:
+  Finset.smul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smul_mul_assoc, Finset.mul_sum, mul_smul_comm, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:43:0: automatically included section variable(s) unused in theorem `SynchronousBinary.SolutionProjection.reflection_eq_row_sum`:
+  [PartialOrder B]
+  [StarOrderedRing B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder B] [StarOrderedRing B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:51:69: Unused tactic linter: `abel` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:51:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/SolutionProjectionGroupModel.lean:110:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [4405/4708] Replayed SynchronousBinary.ALTCorrectionParameters
+info: SynchronousBinary/ALTCorrectionParameters.lean:49:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [4711/4981] Replayed SynchronousBinary.ReferenceFiniteWheelSystem
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:63:53: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    columns, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:63:76: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    columns, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:106:26: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, Row,
+    Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:106:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, Row,
+    Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:106:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, Row,
+    Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:106:92: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail, Row,
+    Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:106:108: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Row,
+    Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:111:26: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, Col,
+    Auxiliary, Fintype.card_sum, Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:111:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, Col,
+    Auxiliary, Fintype.card_sum, Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:111:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, Col,
+    Auxiliary, Fintype.card_sum, Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:111:92: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail, Col,
+    Auxiliary, Fintype.card_sum, Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelSystem.lean:111:108: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Col,
+    Auxiliary, Fintype.card_sum, Fintype.card_sigma, Fintype.card_prod, totalLength, Finset.sum_mul, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4924/4981] Replayed SynchronousBinary.ReferenceFiniteWheelCentralRetract
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:37:61: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:37:82: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:37:105: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:37:127: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:37:143: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:60:26: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:60:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:60:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:60:92: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:60:108: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:64:26: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:64:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:64:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:64:92: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:64:108: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:69:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, centralRetractEdge, aux, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:69:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, centralRetractEdge, aux, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:84:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, centralRetractEdge, aux, centralNeighbourhood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:84:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, centralRetractEdge, aux, centralNeighbourhood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:90:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, centralRetractEdge, aux, centralNeighbourhood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:90:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, centralRetractEdge, aux, centralNeighbourhood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:100:32: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:100:53: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:100:76: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:100:98: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractVertex] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:100:114: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractVertex] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:107:30: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex, hsr] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:107:51: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex, hsr] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:107:74: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex, hsr] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:107:96: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractVertex, hsr] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:107:112: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractVertex, hsr] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:121:32: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:121:53: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:121:76: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:121:98: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:121:114: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:122:32: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:122:53: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:122:76: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:122:98: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:122:114: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractVertex] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:136:28: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:136:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:136:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:136:94: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:136:110: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralRetractVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:138:40: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralGeneralizedHom, centralOpenEmbedding, centralEdgeInclusion, centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:138:61: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    centralGeneralizedHom, centralOpenEmbedding, centralEdgeInclusion, centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:138:84: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    centralGeneralizedHom, centralOpenEmbedding, centralEdgeInclusion, centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:138:106: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    centralGeneralizedHom, centralOpenEmbedding, centralEdgeInclusion, centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:138:122: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    centralGeneralizedHom, centralOpenEmbedding, centralEdgeInclusion, centralRetractEdge, aux]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:160:37: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe, List.mem_cons,
+    reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:160:49: This simp argument is unused:
+  Fin.reduceFinMk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe, List.mem_cons,
+    reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:163:17: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    true_and, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:163:27: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:163:37: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:164:15: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, false_and, List.not_mem_nil, or_self, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:164:25: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, false_and, List.not_mem_nil, or_self, or_false, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:166:23: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.mk_one,
+    Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe, List.mem_cons,
+    reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:166:49: This simp argument is unused:
+  Fin.reduceFinMk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe, List.mem_cons,
+    reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:167:77: This simp argument is unused:
+  reduceCtorEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:169:17: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    true_and, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:169:27: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:169:37: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:170:15: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, false_and, List.not_mem_nil, or_self, false_or, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:170:25: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, false_and, List.not_mem_nil, or_self, or_false, finRotate_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:182:37: This simp argument is unused:
+  heq_eq_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, Prod.mk.injEq, Fin.reduceEq, and_false, and_true,
+    true_and, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:182:48: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Fin.reduceEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:182:63: This simp argument is unused:
+  Fin.reduceEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, and_false, and_true, true_and,
+    false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:183:6: This simp argument is unused:
+  and_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_true,
+    true_and, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:183:17: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    true_and, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:183:27: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, false_and, List.not_mem_nil, or_self, or_false, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:184:15: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, false_and, List.not_mem_nil, or_self, false_or, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelCentralRetract.lean:184:25: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseSystem.hypergraph, system, columns, aux, Fin.isValue, finRotate_apply, Fin.zero_eta,
+    Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Multiset.mem_coe,
+    List.mem_cons, reduceCtorEq, Sum.inr.injEq, Sigma.mk.injEq, heq_eq_eq, Prod.mk.injEq, Fin.reduceEq, and_false,
+    and_true, true_and, false_and, List.not_mem_nil, or_self, or_false, finRotate_symm_apply, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4928/4981] Replayed SynchronousBinary.ReferenceFiniteWheelAuxIncidence
+warning: SynchronousBinary/ReferenceFiniteWheelAuxIncidence.lean:31:74: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    auxEndpoints, SparseSystem.hypergraph, system, columns, aux, hn, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelAuxIncidence.lean:34:74: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    auxEndpoints, SparseSystem.hypergraph, system, columns, aux, hsr, hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4929/4981] Replayed SynchronousBinary.ReferenceFiniteWheelPentagon
+warning: SynchronousBinary/ReferenceFiniteWheelPentagon.lean:97:30: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    List.count_cons, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelPentagon.lean:97:51: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    List.count_cons, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelPentagon.lean:97:74: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    List.count_cons, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelPentagon.lean:97:96: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    List.count_cons, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceFiniteWheelPentagon.lean:97:112: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    List.count_cons, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4931/4981] Replayed SynchronousBinary.ReferenceFiniteWheelPentagonFold
+warning: SynchronousBinary/ReferenceFiniteWheelPentagonFold.lean:40:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, system, columns, foldEdge, aux, foldHit, PentagonFold.aux, PentagonFold.rowImages,
+    PentagonFold.step, hn, List.filterMap_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5136/5441] Replayed SynchronousBinary.ReferencePicturesPermutationCoverFibers
+warning: SynchronousBinary/ReferencePicturesPermutationCoverFibers.lean:64:22: `_root_.not_imp` has been deprecated: Use `Classical.not_imp` instead
+⚠ [5156/5441] Replayed SynchronousBinary.ReferencePicturesWheelCopyAssembly
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:55:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:55:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:59:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:59:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:78:28: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:78:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:78:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:78:94: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    system, columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:78:110: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    system, columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:82:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:82:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:87:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:87:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:91:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:91:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:96:28: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:96:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:96:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:96:94: This simp argument is unused:
+  Matrix.vecHead
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecTail,
+    system, columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:96:110: This simp argument is unused:
+  Matrix.vecTail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.cons_val_four, Matrix.vecHead,
+    system, columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:100:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:100:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:105:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:105:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:109:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:109:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:114:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:114:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:118:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferencePicturesWheelCopyAssembly.lean:118:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5169/5441] Replayed SynchronousBinary.HilbertMatrixCoordinates
+warning: SynchronousBinary/HilbertMatrixCoordinates.lean:14:8: automatically included section variable(s) unused in theorem `SynchronousBinary.HilbertMatrix.injection_apply`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/HilbertMatrixCoordinates.lean:16:51: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [injection, ContinuousLinearMap.single_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/HilbertMatrixCoordinates.lean:18:8: automatically included section variable(s) unused in theorem `SynchronousBinary.HilbertMatrix.entry_apply`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/HilbertMatrixCoordinates.lean:21:8: automatically included section variable(s) unused in theorem `SynchronousBinary.HilbertMatrix.ofMatrix_apply`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/HilbertMatrixCoordinates.lean:51:45: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+warning: SynchronousBinary/HilbertMatrixCoordinates.lean:52:4: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [5171/5441] Replayed SynchronousBinary.BicommutantFiniteApproximation
+warning: SynchronousBinary/BicommutantFiniteApproximation.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.Bicommutant.diagonal_apply`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/BicommutantFiniteApproximation.lean:20:10: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hji]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5198/5441] Replayed SynchronousBinary.BinaryWordNumeral
+warning: SynchronousBinary/BinaryWordNumeral.lean:49:40: This simp argument is unused:
+  pow_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [orbitWord, List.ofFn_succ, Equiv.Perm.one_apply, Fin.val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/BinaryWordNumeral.lean:49:49: This simp argument is unused:
+  Equiv.Perm.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [orbitWord, List.ofFn_succ, pow_zero, Fin.val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5199/5441] Replayed SynchronousBinary.BinaryWordBounds
+warning: SynchronousBinary/BinaryWordBounds.lean:24:115: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_false, Bool.not_true, Bool.toNat_false, Bool.toNat_true, zero_mul, one_mul, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5265/5441] Replayed SynchronousBinary.ClockIntervalPoincare
+warning: SynchronousBinary/ClockIntervalPoincare.lean:16:59: `Fin.coe_castSucc` has been deprecated: Use `Fin.val_castSucc` instead
+⚠ [5266/5441] Replayed SynchronousBinary.ClockPartitionEntries
+warning: SynchronousBinary/ClockPartitionEntries.lean:13:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.column_compression_entry`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockPartitionEntries.lean:18:4: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.conjTranspose_apply, star_smul, apply_ite, mul_smul_comm, smul_smul,
+    ← Complex.ofReal_mul, Complex.coe_smul, mul_ite, smul_ite, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionEntries.lean:18:19: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.conjTranspose_apply, star_smul, apply_ite, smul_mul_assoc, smul_smul,
+    ← Complex.ofReal_mul, Complex.coe_smul, mul_ite, smul_ite, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionEntries.lean:18:43: This simp argument is unused:
+  ← Complex.ofReal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.conjTranspose_apply, star_smul, apply_ite, smul_mul_assoc, mul_smul_comm,
+    smul_smul, Complex.coe_smul, mul_ite, smul_ite, mul_comm]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionEntries.lean:18:81: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.conjTranspose_apply, star_smul, apply_ite, smul_mul_assoc, mul_smul_comm,
+    smul_smul, ← Complex.ofReal_mul, Complex.coe_smul, smul_ite, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionEntries.lean:18:89: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.conjTranspose_apply, star_smul, apply_ite, smul_mul_assoc, mul_smul_comm,
+    smul_smul, ← Complex.ofReal_mul, Complex.coe_smul, mul_ite, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5267/5441] Replayed SynchronousBinary.ClockPartitionNormalization
+warning: SynchronousBinary/ClockPartitionNormalization.lean:17:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.mass_pos`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockPartitionNormalization.lean:25:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.scale_sq`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockPartitionNormalization.lean:63:36: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [star_smul, mul_smul_comm, smul_smul, pow_two, ← Complex.ofReal_mul, Complex.coe_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionNormalization.lean:63:51: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [star_smul, smul_mul_assoc, smul_smul, pow_two, ← Complex.ofReal_mul, Complex.coe_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionNormalization.lean:63:83: This simp argument is unused:
+  ← Complex.ofReal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [star_smul, smul_mul_assoc, mul_smul_comm, smul_smul, pow_two, Complex.coe_smul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockPartitionNormalization.lean:72:15: This simp argument is unused:
+  hr'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hr, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5270/5441] Replayed SynchronousBinary.ClockKernelNorm
+warning: SynchronousBinary/ClockKernelNorm.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockCoordinates.kernel_row_zero`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5273/5441] Replayed SynchronousBinary.ClockSubspaceIsometry
+warning: SynchronousBinary/ClockSubspaceIsometry.lean:62:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockSubspace.embedding_kernel`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockSubspaceIsometry.lean:75:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockSubspace.embedding_horizontal_constant`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5274/5441] Replayed SynchronousBinary.ClockDifferenceBounds
+warning: SynchronousBinary/ClockDifferenceBounds.lean:10:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockSubspace.norm_sub_sq_le`:
+  [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockDifferenceBounds.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockSubspace.horizontal_norm_sq_le`:
+  [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockDifferenceBounds.lean:26:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockSubspace.small_jump_bound`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5275/5441] Replayed SynchronousBinary.ClockSubspaceDistance
+warning: SynchronousBinary/ClockSubspaceDistance.lean:39:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockSubspace.exists_embedding_with_horizontal_values`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5276/5441] Replayed SynchronousBinary.ClockIntervalEstimates
+warning: SynchronousBinary/ClockIntervalEstimates.lean:11:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockInterval.interior_energy_bound`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5279/5441] Replayed SynchronousBinary.ClockCycleClosure
+warning: SynchronousBinary/ClockCycleClosure.lean:17:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/ClockCycleClosure.lean:10:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockDynamics.full_orbit_period`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockCycleClosure.lean:25:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockDynamics.orbit_rotate`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5280/5441] Replayed SynchronousBinary.BinaryWordScalarData
+warning: SynchronousBinary/BinaryWordScalarData.lean:25:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5284/5441] Replayed SynchronousBinary.ClockScalarPlanes
+warning: SynchronousBinary/ClockScalarPlanes.lean:18:51: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [← π.eq_symm_apply, ← π.symm_apply_eq, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:18:59: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [← π.eq_symm_apply, ← π.symm_apply_eq, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:20:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.plane_star`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:24:49: This simp argument is unused:
+  conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, star_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:60:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.plane_add`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: SynchronousBinary/ClockScalarPlanes.lean:80:31: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: SynchronousBinary/ClockScalarPlanes.lean:80:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:88:6: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.conjTranspose_apply, mul_ite, ← π.eq_symm_apply,
+    Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:88:40: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.conjTranspose_apply, ite_mul, mul_ite,
+    ← π.eq_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:93:6: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.conjTranspose_apply, mul_ite, ← π.eq_symm_apply,
+    Matrix.one_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarPlanes.lean:93:40: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.conjTranspose_apply, ite_mul, mul_ite,
+    ← π.eq_symm_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5286/5441] Replayed SynchronousBinary.ClockScalarData
+warning: SynchronousBinary/ClockScalarData.lean:16:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.B_plane`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarData.lean:19:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:19:75: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:19:61: Unused tactic linter: `split_ifs` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:19:75: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:21:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.Y_plane`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarData.lean:24:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:24:75: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:24:61: Unused tactic linter: `split_ifs` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:24:75: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:26:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.endpoint_plane`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarData.lean:29:68: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:29:82: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:29:68: Unused tactic linter: `split_ifs` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:29:82: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarData.lean:46:28: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [coefficients, hx1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarData.lean:46:32: This simp argument is unused:
+  hx1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [coefficients, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarData.lean:49:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.recurrence`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarData.lean:54:34: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [digit, apply_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockScalarData.lean:53:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SynchronousBinary/ClockScalarData.lean:54:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SynchronousBinary/ClockScalarData.lean:65:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SynchronousBinary/ClockScalarData.lean:67:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.endpoint_digit`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarData.lean:136:69: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply, Pi.zero_apply, zero_add, add_zero, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5287/5441] Replayed SynchronousBinary.ClockScalarIdentities
+warning: SynchronousBinary/ClockScalarIdentities.lean:13:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.endpoint_spectral`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockScalarIdentities.lean:19:67: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarIdentities.lean:19:81: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SynchronousBinary/ClockScalarIdentities.lean:19:67: Unused tactic linter: `split_ifs` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ClockScalarIdentities.lean:19:81: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5288/5441] Replayed SynchronousBinary.ClockScalarSquareTraces
+warning: SynchronousBinary/ClockScalarSquareTraces.lean:18:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.difference_plane`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5291/5441] Replayed SynchronousBinary.ClockCommonNegativePart
+warning: SynchronousBinary/ClockCommonNegativePart.lean:72:43: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.mul_re, sub_zero, Complex.zero_re] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockCommonNegativePart.lean:72:52: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.mul_re, zero_mul, Complex.zero_re] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5294/5441] Replayed SynchronousBinary.OperatorRangeIsometry
+warning: SynchronousBinary/OperatorRangeIsometry.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorSupport.closedRangeMap_dense`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5302/5441] Replayed SynchronousBinary.FactorCorners
+warning: SynchronousBinary/FactorCorners.lean:91:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5307/5441] Replayed SynchronousBinary.FactorProjectionEquivalence
+warning: SynchronousBinary/FactorProjectionEquivalence.lean:33:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/FactorProjectionEquivalence.lean:34:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5310/5441] Replayed SynchronousBinary.ProjectionPairCompletion
+warning: SynchronousBinary/ProjectionPairCompletion.lean:17:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionDifference.triple_of_initial_projection`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5316/5441] Replayed SynchronousBinary.ProjectionCornerInverse
+warning: SynchronousBinary/ProjectionCornerInverse.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_isUnit_iff`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerInverse.lean:28:88: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← mul_assoc, mul_add, mul_sub, mul_one, hBb, hB.isIdempotentElem.eq, sub_self, add_zero] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ProjectionCornerInverse.lean:32:87: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, add_mul, sub_mul, one_mul, hbB, hB.isIdempotentElem.eq, sub_self, add_zero] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5325/5441] Replayed SynchronousBinary.ProjectionPairEndpointPullback
+warning: SynchronousBinary/ProjectionPairEndpointPullback.lean:42:4: Unused tactic linter: `change A₀ * (star V * R * V) = star V * R * V` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ProjectionPairEndpointPullback.lean:44:4: Unused tactic linter: `change τ (star V * R * V) = τ R` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SynchronousBinary/ProjectionPairEndpointPullback.lean:46:4: Unused tactic linter: `change V * (star V * R * V) * star V = R` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5328/5441] Replayed SynchronousBinary.ClockEigenOrbit
+warning: SynchronousBinary/ClockEigenOrbit.lean:65:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockDynamics.eigenprojections_orthogonal`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5329/5441] Replayed SynchronousBinary.ClockTraceExhaustion
+warning: SynchronousBinary/ClockTraceExhaustion.lean:11:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockDynamics.orthogonal_sum_projection`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5331/5441] Replayed SynchronousBinary.MatchedClockResolution
+warning: SynchronousBinary/MatchedClockResolution.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/MatchedClockResolution.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5332/5441] Replayed SynchronousBinary.ProjectionCornerDefinitions
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:35:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_left`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:37:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_right`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:40:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_one`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:41:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_star`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:43:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_smul`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:45:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_add`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:47:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_mul`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:49:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_zero`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerDefinitions.lean:50:8: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.corner_coe_sum`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5333/5441] Replayed SynchronousBinary.MatrixFrame
+warning: SynchronousBinary/MatrixFrame.lean:10:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.reconstruct`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/MatrixFrame.lean:19:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.coordinate_mul`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/MatrixFrame.lean:37:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.trace_coordinates`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5335/5441] Replayed SynchronousBinary.OrthogonalFrame
+warning: SynchronousBinary/OrthogonalFrame.lean:9:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.gram_of_orthogonal_ranges`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OrthogonalFrame.lean:55:4: Unused tactic linter: `change
+  (∑ i : I ⊕ I, Sum.elim W (fun i => V * W i) i * star (Sum.elim W (fun i => V * W i) i)) = 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5337/5441] Replayed SynchronousBinary.MatrixCornerCenter
+warning: SynchronousBinary/MatrixCornerCenter.lean:11:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.corner_scalar_center`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5338/5441] Replayed SynchronousBinary.ProjectionCornerTrace
+warning: SynchronousBinary/ProjectionCornerTrace.lean:42:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.normalized_matrix_trace`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5339/5441] Replayed SynchronousBinary.MatrixFrameDiagonal
+warning: SynchronousBinary/MatrixFrameDiagonal.lean:10:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.coordinate_diagonal`:
+  [StarModule ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5341/5441] Replayed SynchronousBinary.PairSpectralColumns
+warning: SynchronousBinary/PairSpectralColumns.lean:33:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionDifference.swapped_column_difference`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5345/5602] Replayed SynchronousBinary.ClockReturnColumns
+warning: SynchronousBinary/ClockReturnColumns.lean:12:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockDynamics.transition_orbit_range`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5346/5602] Replayed SynchronousBinary.MatchedClockSecondPairColumns
+warning: SynchronousBinary/MatchedClockSecondPairColumns.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5347/5602] Replayed SynchronousBinary.FrameScalarColumns
+warning: SynchronousBinary/FrameScalarColumns.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.frame_scalar_columns`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FrameScalarColumns.lean:34:18: This simp argument is unused:
+  hgram
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ClockScalar.plane, smul_mul_smul_comm, hL.isIdempotentElem.eq, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/FrameScalarColumns.lean:34:42: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hgram, ClockScalar.plane, hL.isIdempotentElem.eq, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/FrameScalarColumns.lean:35:46: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [smul_smul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5348/5602] Replayed SynchronousBinary.PairFrameCoordinates
+warning: SynchronousBinary/PairFrameCoordinates.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.column_range_outer`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/PairFrameCoordinates.lean:22:20: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, add_mul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/PairFrameCoordinates.lean:24:20: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, add_mul, mul_assoc, hHL]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5350/5602] Replayed SynchronousBinary.FramePermutedColumns
+warning: SynchronousBinary/FramePermutedColumns.lean:15:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixFrame.frame_permuted_scalar_columns`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FramePermutedColumns.lean:33:42: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hgram, ClockScalar.plane, hL.isIdempotentElem.eq, ← π.eq_symm_apply, ← π.symm_apply_eq, smul_smul,
+    mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/FramePermutedColumns.lean:35:41: This simp argument is unused:
+  Equiv.apply_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Equiv.symm_apply_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/FramePermutedColumns.lean:35:64: This simp argument is unused:
+  Equiv.symm_apply_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Equiv.apply_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5351/5602] Replayed SynchronousBinary.FrameClockZ
+warning: SynchronousBinary/FrameClockZ.lean:51:65: This simp argument is unused:
+  add_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ClockScalar.Z, ClockScalar.endpoint, Matrix.diagonal, hij, ite_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/FrameClockZ.lean:51:74: This simp argument is unused:
+  ite_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ClockScalar.Z, ClockScalar.endpoint, Matrix.diagonal, hij, add_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5352/5602] Replayed SynchronousBinary.MatchedClockSixCoordinates
+warning: SynchronousBinary/MatchedClockSixCoordinates.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/MatchedClockSixCoordinates.lean:74:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/MatchedClockSixCoordinates.lean:75:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5354/5602] Replayed SynchronousBinary.OperatorCornerMaps
+warning: SynchronousBinary/OperatorCornerMaps.lean:13:8: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.compress_extend`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OperatorCornerMaps.lean:20:0: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.extend_compress`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OperatorCornerMaps.lean:25:8: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.extend_zero`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OperatorCornerMaps.lean:26:8: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.extend_one`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OperatorCornerMaps.lean:27:8: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.extend_add`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OperatorCornerMaps.lean:29:8: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.extend_smul`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/OperatorCornerMaps.lean:31:8: automatically included section variable(s) unused in theorem `SynchronousBinary.OperatorCorner.extend_mul`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5357/5602] Replayed SynchronousBinary.StarEquivTraceTransfer
+warning: SynchronousBinary/StarEquivTraceTransfer.lean:47:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ProjectionCorner.transfer_scalar_center`:
+  [PartialOrder B]
+  [StarOrderedRing B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder B] [StarOrderedRing B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5359/5602] Replayed SynchronousBinary.CornerNormality
+warning: SynchronousBinary/CornerNormality.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/CornerNormality.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5362/5602] Replayed SynchronousBinary.ClockOrbitEquiv
+warning: SynchronousBinary/ClockOrbitEquiv.lean:20:18: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hβ, pow_zero, Equiv.Perm.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5363/5602] Replayed SynchronousBinary.ClockScalarRelabel
+warning: SynchronousBinary/ClockScalarRelabel.lean:13:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockScalar.plane_relabel`:
+  [Fintype I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5369/5602] Replayed SynchronousBinary.AmplifiedTracialPairing
+warning: SynchronousBinary/AmplifiedTracialPairing.lean:23:0: automatically included section variable(s) unused in theorem `SynchronousBinary.amplified_corner_pairing`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5370/5602] Replayed SynchronousBinary.RepresentedAmplifiedTrace
+warning: SynchronousBinary/RepresentedAmplifiedTrace.lean:21:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixSpectral.matrixTrace_square_nonneg`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5373/5602] Replayed SynchronousBinary.TracialProjectionPairing
+warning: SynchronousBinary/TracialProjectionPairing.lean:13:0: automatically included section variable(s) unused in theorem `SynchronousBinary.TracialPositivePart.projection_pairing_eq_compression`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5379/5602] Replayed SynchronousBinary.VonNeumannRectMatrix
+warning: SynchronousBinary/VonNeumannRectMatrix.lean:17:0: automatically included section variable(s) unused in theorem `SynchronousBinary.HilbertMatrix.representedRect_mul`:
+  [Fintype I]
+  [DecidableEq I]
+  [DecidableEq J]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [DecidableEq J] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5381/5602] Replayed SynchronousBinary.POVMProjectionBlocks
+warning: SynchronousBinary/POVMProjectionBlocks.lean:70:0: automatically included section variable(s) unused in theorem `SynchronousBinary.povm_projection_blocks`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5382/5602] Replayed SynchronousBinary.ClockPartitionTrace
+warning: SynchronousBinary/ClockPartitionTrace.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.trace_real_smul_sq`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockPartitionTrace.lean:35:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.block_trace_symmetric`:
+  [Fintype J]
+  [DecidableEq J]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5384/5602] Replayed SynchronousBinary.ClockPartitionCoordinateTrace
+warning: SynchronousBinary/ClockPartitionCoordinateTrace.lean:13:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.coordinate_block`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockPartitionCoordinateTrace.lean:26:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockPartition.rectangular_trace_cyclic`:
+  [DecidableEq K]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5403/5602] Replayed SynchronousBinary.FiniteSpectralResolution
+warning: SynchronousBinary/FiniteSpectralResolution.lean:11:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.projection_sum`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteSpectralResolution.lean:37:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.operator_selfAdjoint`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteSpectralResolution.lean:42:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.projection_operator`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/FiniteSpectralResolution.lean:79:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.operator_norm_le`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5404/5602] Replayed SynchronousBinary.DiagonalSpectralResolution
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:20:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixSpectral.coordinate_isStarProjection`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:27:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixSpectral.scalarDiagonal_hermitian`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:37:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixSpectral.scalarDiagonal_embedding`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:43:47: This simp argument is unused:
+  Matrix.diagonal_apply_ne _ hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [scalarEmbedding_apply, scalarDiagonal, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:45:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixSpectral.positiveDiagonal_embedding`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:51:49: This simp argument is unused:
+  Matrix.diagonal_apply_ne _ hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [scalarEmbedding_apply, positiveDiagonal, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/DiagonalSpectralResolution.lean:53:0: automatically included section variable(s) unused in theorem `SynchronousBinary.MatrixSpectral.coordinate_spectral_resolution`:
+  [PartialOrder B]
+  [StarOrderedRing B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder B] [StarOrderedRing B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5408/5602] Replayed SynchronousBinary.FiniteSpectralSylvester
+warning: SynchronousBinary/FiniteSpectralSylvester.lean:83:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.block_norm_le`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5418/5602] Replayed SynchronousBinary.FiniteSpectralTraceNormalForm
+warning: SynchronousBinary/FiniteSpectralTraceNormalForm.lean:14:0: automatically included section variable(s) unused in theorem `SynchronousBinary.UnitaryConjugation.orbit_selfAdjoint`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5420/5602] Replayed SynchronousBinary.ProjectionCornerPositivePart
+warning: SynchronousBinary/ProjectionCornerPositivePart.lean:11:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.corner_of_commutes`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ProjectionCornerPositivePart.lean:17:35: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [5421/5602] Replayed SynchronousBinary.FiniteSpectralCornerSigns
+warning: SynchronousBinary/FiniteSpectralCornerSigns.lean:12:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.sign_operator_commutes`:
+  [PartialOrder A]
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder A] [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5422/5602] Replayed SynchronousBinary.SpectralCoefficientTrace
+warning: SynchronousBinary/SpectralCoefficientTrace.lean:11:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.trace_smul_real`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/SpectralCoefficientTrace.lean:36:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.pair_commutator_trace`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/SpectralCoefficientTrace.lean:45:0: automatically included section variable(s) unused in theorem `SynchronousBinary.FiniteSpectral.block_square_trace`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5430/5602] Replayed SynchronousBinary.ClockDiagonalCoefficient
+warning: SynchronousBinary/ClockDiagonalCoefficient.lean:12:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockTrace.hamiltonian_eq_clock`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockDiagonalCoefficient.lean:17:46: This simp argument is unused:
+  Complex.coe_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hamiltonian, MatrixSpectral.scalarDiagonal, levels, ClockScalar.A, ClockScalar.Y, ClockScalar.plane,
+    Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ClockDiagonalCoefficient.lean:20:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockTrace.levels_ne_zero`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockDiagonalCoefficient.lean:27:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockTrace.positiveDiagonal_levels`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SynchronousBinary/ClockDiagonalCoefficient.lean:36:0: automatically included section variable(s) unused in theorem `SynchronousBinary.ClockTrace.diagonalQuadratic_levels`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5445/5602] Replayed SynchronousBinary.EffectNormalizerScalar
+warning: SynchronousBinary/EffectNormalizerScalar.lean:15:61: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/EffectNormalizerScalar.lean:49:41: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5446/5602] Replayed SynchronousBinary.MatrixEffectNormalizer
+warning: SynchronousBinary/MatrixEffectNormalizer.lean:22:19: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SynchronousBinary/MatrixEffectNormalizer.lean:23:24: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5464/5602] Replayed SynchronousBinary.IntervalWordApproximableCompetitor
+warning: SynchronousBinary/IntervalWordApproximableCompetitor.lean:38:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5486/5602] Replayed SynchronousBinary.POVMDirectSum
+warning: SynchronousBinary/POVMDirectSum.lean:49:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/POVMDirectSum.lean:49:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/POVMDirectSum.lean:55:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/POVMDirectSum.lean:55:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SynchronousBinary/POVMDirectSum.lean:51:31: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [R, Matrix.sum_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/POVMDirectSum.lean:52:31: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [R, Matrix.sum_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5491/5602] Replayed SynchronousBinary.NormalizedTraceEstimates
+warning: SynchronousBinary/NormalizedTraceEstimates.lean:35:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SynchronousBinary/NormalizedTraceEstimates.lean:50:68: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_sub, Matrix.sub_mul, Matrix.mul_add, Matrix.add_mul, Matrix.smul_mul, Matrix.mul_smul,
+    Matrix.mul_one, Matrix.one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5494/5602] Replayed SynchronousBinary.BinaryProjectionPOVM
+warning: SynchronousBinary/BinaryProjectionPOVM.lean:56:0: automatically included section variable(s) unused in theorem `SynchronousBinary.binaryProjectionEffects_recovery_identities`:
+  [StarOrderedRing A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarOrderedRing A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5504/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort08 (64s)
+✔ [5505/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort07 (28s)
+✔ [5506/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort06 (27s)
+✔ [5507/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort05 (28s)
+✔ [5508/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort04 (32s)
+✔ [5509/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort03 (34s)
+✔ [5510/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort02 (32s)
+✔ [5511/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort01 (34s)
+✔ [5512/5602] Built SynchronousBinary.ReferenceCertificatesLambdaSort00 (29s)
+✔ [5513/5602] Built SynchronousBinary.ReferenceCertificatesLambdaNormalized (36s)
+✔ [5514/5602] Built SynchronousBinary.ReferenceGroupsLambdaChecks (8.5s)
+✔ [5515/5602] Built SynchronousBinary.ReferenceConstructionCounts (1.3s)
+✔ [5516/5602] Built SynchronousBinary.ReferenceConstructionNumbering (1.2s)
+⚠ [5517/5602] Built SynchronousBinary.ReferenceConstructionWheelRetractions (1.2s)
+warning: SynchronousBinary/ReferenceConstructionWheelRetractions.lean:36:47: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, numberedSystem, SparseSystem.reindex_column, system, Wheel.Family.system,
+    Wheel.Family.columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceConstructionWheelRetractions.lean:36:70: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail,
+    SparseSystem.hypergraph, numberedSystem, SparseSystem.reindex_column, system, Wheel.Family.system,
+    Wheel.Family.columns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [5518/5602] Built SynchronousBinary.ReferenceConstructionWheelPentagons (1.2s)
+✔ [5519/5602] Built SynchronousBinary.ReferenceConstructionWheelPentagonRetractions (1.5s)
+⚠ [5520/5602] Built SynchronousBinary.ReferenceConstructionMatrixData (3.0s)
+warning: SynchronousBinary/ReferenceConstructionMatrixData.lean:42:49: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_four, Matrix.vecHead, Matrix.vecTail, system,
+    Wheel.Family.system, Wheel.Family.columns, Wheel.Family.aux, colNumber, sourceTriples, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SynchronousBinary/ReferenceConstructionMatrixData.lean:42:72: This simp argument is unused:
+  Matrix.cons_val_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-Matrix.cons_val, Matrix.cons_val_two, Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail, system,
+    Wheel.Family.system, Wheel.Family.columns, Wheel.Family.aux, colNumber, sourceTriples, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [5521/5602] Built SynchronousBinary.ReferenceConstructionWheelConstellation (1.6s)
+✔ [5522/5602] Built SynchronousBinary.ReferenceConstructionSolutionGroup (1.5s)
+✔ [5523/5602] Built SynchronousBinary.ReferenceConstructionWheelHom (1.4s)
+✔ [5524/5602] Built SynchronousBinary.ReferenceConstructionWheelTrace (1.3s)
+✔ [5525/5602] Built SynchronousBinary.ReferenceConstructionWheelDiagram (1.5s)
+✔ [5526/5602] Built SynchronousBinary.ReferenceConstructionWheelGraph (1.5s)
+✔ [5527/5602] Built SynchronousBinary.ReferenceConstructionWheelDiagramRetractions (1.6s)
+✔ [5528/5602] Built SynchronousBinary.ReferenceConstructionWheelCycleRestriction (1.6s)
+✔ [5529/5602] Built SynchronousBinary.ReferenceConstructionWheelGraphWitness (1.8s)
+✔ [5530/5602] Built SynchronousBinary.ReferenceConstructionWheelCycleSeparation (1.4s)
+✔ [5531/5602] Built SynchronousBinary.ReferenceConstructionWheelRegionGraph (1.4s)
+✔ [5532/5602] Built SynchronousBinary.ReferenceConstructionWheelRegionDiagrams (1.4s)
+✔ [5533/5602] Built SynchronousBinary.ReferenceConstructionWheelGermGraph (1.5s)
+✔ [5534/5602] Built SynchronousBinary.ReferenceConstructionWheelMinimalGerm (1.4s)
+✔ [5535/5602] Built SynchronousBinary.ReferenceConstructionWheelGermSmoothing (1.5s)
+✔ [5536/5602] Built SynchronousBinary.ReferenceConstructionWheelGermDiagrams (1.5s)
+✔ [5537/5602] Built SynchronousBinary.ReferenceConstructionWheelMinimalRecovery (1.5s)
+✔ [5538/5602] Built SynchronousBinary.ReferenceConstructionWheelMinimalRegionDiagrams (1.5s)
+✔ [5539/5602] Built SynchronousBinary.ReferenceConstructionWheelLiftedFaces (1.6s)
+✔ [5540/5602] Built SynchronousBinary.ReferenceConstructionWheelGermRetraction (1.4s)
+✔ [5541/5602] Built SynchronousBinary.ReferenceConstructionWheelSunDiagrams (1.5s)
+✔ [5542/5602] Built SynchronousBinary.ReferenceConstructionWheelMinimalGraphState (1.7s)
+✔ [5543/5602] Built SynchronousBinary.ReferenceConstructionWheelSunTermination (1.7s)
+✔ [5544/5602] Built SynchronousBinary.ReferenceConstructionWheelGermSunGraph (2.1s)
+✔ [5545/5602] Built SynchronousBinary.ReferenceConstructionWheelSunFaces (1.6s)
+✔ [5546/5602] Built SynchronousBinary.ReferenceConstructionWheelSunCovers (1.5s)
+✔ [5547/5602] Built SynchronousBinary.ReferenceConstructionWheelSunEmbedding (1.8s)
+✔ [5548/5602] Built SynchronousBinary.ReferenceConstructionWheelSunFrontier (2.1s)
+✔ [5549/5602] Built SynchronousBinary.ReferenceConstructionWheelSunBandExclusion (1.7s)
+✔ [5550/5602] Built SynchronousBinary.ReferenceConstructionWheelSunReverseFrontier (1.8s)
+✔ [5551/5602] Built SynchronousBinary.ReferenceConstructionWheelSunGluing (2.1s)
+✔ [5552/5602] Built SynchronousBinary.ReferenceConstructionWheelSunInteriorCycles (1.6s)
+✔ [5553/5602] Built SynchronousBinary.ReferenceConstructionWheelSunOrientedGluing (2.3s)
+✔ [5554/5602] Built SynchronousBinary.ReferenceConstructionWheelGluedCircuitClassification (1.8s)
+✔ [5555/5602] Built SynchronousBinary.ReferenceConstructionWheelGermSunNormalization (2.0s)
+✔ [5556/5602] Built SynchronousBinary.ReferenceConstructionWheelPrimaryCircuitFaces (1.0s)
+✔ [5557/5602] Built SynchronousBinary.ReferenceConstructionWheelGermQuadLabels (1.8s)
+✔ [5558/5602] Built SynchronousBinary.ReferenceConstructionWheelNonfacialDescent (1.8s)
+✔ [5559/5602] Built SynchronousBinary.ReferenceConstructionWheelExteriorCircuitRecovery (1.9s)
+✔ [5560/5602] Built SynchronousBinary.ReferenceConstructionWheelGermQuadTop (2.2s)
+✔ [5561/5602] Built SynchronousBinary.ReferenceConstructionWheelGermStructuralGluing (1.6s)
+✔ [5562/5602] Built SynchronousBinary.ReferenceConstructionWheelGermCrossing (1.6s)
+✔ [5563/5602] Built SynchronousBinary.ReferenceConstructionWheelGermOldFaces (1.7s)
+✔ [5564/5602] Built SynchronousBinary.ReferenceConstructionWheelGermFaceNormalization (1.6s)
+✔ [5565/5602] Built SynchronousBinary.ReferenceConstructionWheelOtherCircuitFaces (1.6s)
+✔ [5566/5602] Built SynchronousBinary.ReferenceConstructionWheelDecreasingReplacement (1.5s)
+✔ [5567/5602] Built SynchronousBinary.ReferenceConstructionWheelReplacementState (1.4s)
+✔ [5568/5602] Built SynchronousBinary.ReferenceConstructionWheelRimNormalization (1.4s)
+✔ [5569/5602] Built SynchronousBinary.ReferenceConstructionWheelConstellationNormalization (1.4s)
+✔ [5570/5602] Built SynchronousBinary.ReferenceConstructionWheelStellarCovers (1.3s)
+✔ [5571/5602] Built SynchronousBinary.ReferenceConstructionWheelOddCoveredPath (1.5s)
+✔ [5572/5602] Built SynchronousBinary.ReferenceConstructionWheelOddPathCopies (1.6s)
+✔ [5573/5602] Built SynchronousBinary.ReferenceConstructionWheelOddInsertion (1.8s)
+✔ [5574/5602] Built SynchronousBinary.ReferenceConstructionWheelOddInsertionEuler (1.6s)
+✔ [5575/5602] Built SynchronousBinary.ReferenceConstructionWheelOddInsertedCircuit (1.7s)
+✔ [5576/5602] Built SynchronousBinary.ReferenceConstructionWheelOddInsertedFace (1.8s)
+✔ [5577/5602] Built SynchronousBinary.ReferenceConstructionWheelOddPathMeasure (1.5s)
+✔ [5578/5602] Built SynchronousBinary.ReferenceConstructionWheelOddInsertionDescent (1.6s)
+✔ [5579/5602] Built SynchronousBinary.ReferenceConstructionWheelOddPathTerminal (1.5s)
+✔ [5580/5602] Built SynchronousBinary.ReferenceConstructionWheelOddPathNormalization (1.4s)
+✔ [5581/5602] Built SynchronousBinary.ReferenceConstructionWheelRimCharacterMinimum (1.4s)
+✔ [5582/5602] Built SynchronousBinary.ReferenceConstructionWheelOddIndependentRim (1.5s)
+✔ [5583/5602] Built SynchronousBinary.ReferenceConstructionWheelOddIndependentCut (1.5s)
+✔ [5584/5602] Built SynchronousBinary.ReferenceConstructionWheelOddIndependentErasure (1.5s)
+✔ [5585/5602] Built SynchronousBinary.ReferenceConstructionWheelOddErasurePorts (1.5s)
+✔ [5586/5602] Built SynchronousBinary.ReferenceConstructionWheelOddErasureCircuits (1.5s)
+✔ [5587/5602] Built SynchronousBinary.ReferenceConstructionWheelOddErasurePrepared (1.5s)
+✔ [5588/5602] Built SynchronousBinary.ReferenceConstructionWheelAllFacialCovers (1.3s)
+✔ [5589/5602] Built SynchronousBinary.ReferenceConstructionWheelRimMaximum (1.5s)
+✔ [5590/5602] Built SynchronousBinary.ReferenceConstructionWheelCopyObstruction (1.4s)
+✔ [5591/5602] Built SynchronousBinary.ReferenceConstructionWheelPrivateCopies (1.4s)
+✔ [5592/5602] Built SynchronousBinary.ReferenceConstructionWheelSharedCopySurgery (1.4s)
+✔ [5593/5602] Built SynchronousBinary.ReferenceConstructionWheelAllFacialCopies (1.4s)
+✔ [5594/5602] Built SynchronousBinary.ReferenceConstructionWheelWholeComponents (1.4s)
+✔ [5595/5602] Built SynchronousBinary.ReferenceConstructionWheelCollapse (1.4s)
+✔ [5596/5602] Built SynchronousBinary.ReferenceConstructionSigmaNontrivial (1.3s)
+✔ [5597/5602] Built SynchronousBinary.ReferenceConstructionApproximationReduction (1.7s)
+✔ [5598/5602] Built SynchronousBinary.SigmaMatrixObstruction (2.4s)
+✔ [5599/5602] Built SynchronousBinary.SigmaMatrixQuotientObstruction (2.8s)
+✔ [5600/5602] Built SynchronousBinary.NonapproximableProjectionFamily (8.1s)
+⚠ [5601/5602] Built SynchronousBinary.NonapproximableProjectionGap (2.6s)
+warning: SynchronousBinary/NonapproximableProjectionGap.lean:18:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [5602/5602] Built SynchronousBinary.EightQuestionSeparation (69s)
+Build completed successfully (5602 jobs).
