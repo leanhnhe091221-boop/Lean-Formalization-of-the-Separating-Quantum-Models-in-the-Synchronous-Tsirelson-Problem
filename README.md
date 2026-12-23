@@ -87,3 +87,9 @@ The organization follows
 [explicit-linear-system-game-formalization](https://github.com/leanhnhe091221-boop/explicit-linear-system-game-formalization).
 Reused proof sources are attributed at their exact pinned revision in
 [reference-port.json](verification/reference-port.json).
+
+## Revised manuscript and exact realization for four questions
+
+We have added a [revised manuscript](docs/paper_four_eight_new.pdf) to `main` alongside the [original version](docs/paper_four_eight.pdf). Theorem 4.1 (p. 12) strengthens the approximation result for four questions. Every synchronous commuting-operator correlation with four questions and two answers per question admits an **exact realization** by a finite-dimensional tensor product strategy. Thus $C^s_q(4,2)=C^s_{qa}(4,2)=C^s_{qc}(4,2)$.
+
+The [`unified` branch](https://github.com/leanhnhe091221-boop/Lean-Formalization-of-the-Separating-Quantum-Models-in-the-Synchronous-Tsirelson-Problem/tree/unified) contains the [Lean source](https://github.com/leanhnhe091221-boop/Lean-Formalization-of-the-Separating-Quantum-Models-in-the-Synchronous-Tsirelson-Problem/tree/unified/unified/Lean) and [verification records](https://github.com/leanhnhe091221-boop/Lean-Formalization-of-the-Separating-Quantum-Models-in-the-Synchronous-Tsirelson-Problem/tree/unified/unified/Verification). We are still aligning the Lean formalization with the revised manuscript, so the full documentation and the paper–Lean correspondence table for this revision are not yet available. We will complete the alignment and merge `unified` into `main` as soon as possible.

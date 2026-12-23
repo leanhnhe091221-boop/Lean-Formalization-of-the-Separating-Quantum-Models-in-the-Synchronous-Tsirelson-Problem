@@ -82,3 +82,9 @@ SHA256SUMS                        当前文件的校验清单
 [`SHA256SUMS`](SHA256SUMS) 列出当前文件的校验值，包括两篇论文。
 
 前作的[早期源码索引](docs/coverage.md)按 37 个历史标签编排，原始记录见 [coverage.json](verification/coverage.json)。目录组织参考 [explicit-linear-system-game-formalization](https://github.com/leanhnhe091221-boop/explicit-linear-system-game-formalization)。移植证明的固定版本及来源见 [reference-port.json](verification/reference-port.json) 和[第三方声明](THIRD_PARTY_NOTICES.md)。
+
+## 新版手稿与四输入情形的精确实现
+
+我们在 `main` 分支新增了[新版手稿](docs/paper_four_eight_new.pdf)，同时保留了[旧版手稿](docs/paper_four_eight.pdf)。旧版证明了四输入、二输出的同步对易算子关联可以用有限维张量积策略任意精确地逼近。新版定理 4.1（第 12 页）进一步证明，每个这样的关联都能由有限维张量积策略**精确实现**。因此 $C^s_q(4,2)=C^s_{qa}(4,2)=C^s_{qc}(4,2)$。
+
+[`unified` 分支](https://github.com/leanhnhe091221-boop/Lean-Formalization-of-the-Separating-Quantum-Models-in-the-Synchronous-Tsirelson-Problem/tree/unified)收录了[统一版 Lean 源码](https://github.com/leanhnhe091221-boop/Lean-Formalization-of-the-Separating-Quantum-Models-in-the-Synchronous-Tsirelson-Problem/tree/unified/unified/Lean)和[核验记录](https://github.com/leanhnhe091221-boop/Lean-Formalization-of-the-Separating-Quantum-Models-in-the-Synchronous-Tsirelson-Problem/tree/unified/unified/Verification)。由于 Lean 形式化与新版手稿尚未完全对齐，我们暂未提供完整的说明文档，也未列出新版手稿与 Lean 声明的对照表。我们会尽快完成对齐工作，并将 `unified` 分支合并到 `main`。
