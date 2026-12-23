@@ -1,0 +1,4 @@
+Challenge.lean:15:8: error: declaration uses `sorry`
+Challenge.lean:19:8: error: declaration uses `sorry`
+Challenge.lean:23:8: error: declaration uses `sorry`
+Challenge.lean:27:8: error: declaration uses `sorry`

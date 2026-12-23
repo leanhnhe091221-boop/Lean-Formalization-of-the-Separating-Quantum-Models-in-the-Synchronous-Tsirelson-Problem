@@ -1,0 +1,5 @@
+PASS SynchronousBinary.Main.four_binary_equality depends on [propext, Classical.choice, Quot.sound]
+PASS SynchronousBinary.Main.eight_binary_separation depends on [propext, Classical.choice, Quot.sound]
+PASS SynchronousBinary.Main.six_binary_separation depends on [propext, Classical.choice, Quot.sound]
+PASS SynchronousBinary.Main.shuffle_word_counterexample depends on [propext, Classical.choice, Quot.sound]
+PASS 4 results and 45955 declarations in 2176 library modules

@@ -1,0 +1,82 @@
+统一入口核验记录    2026-12-22
+
+Lean 4.33.1    819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Mathlib 4.33.1    0df444a360eaa60ab8c11dca51a86af692955474
+运行环境    Windows 上的 WSL Ubuntu，x86_64
+源码与最终重放工作目录    E:\CqaCqc\Lean
+输入清单    provenance/SHA256SUMS
+清单文件 SHA-256    e0b34ea63e07881d9550e1eeed59dfdda7417f1cfc483584829b6d7175721ffc
+
+1. 构建范围
+
+项目构建目录初始为空。第三方依赖使用锁定版本的本地副本。
+在 WSL Linux 文件系统上的相同源码副本中构建。工具链包装器限制并发，
+对大型排序证书及入口使用 -j1 -DElab.async=false，保留正常的内核检查。
+核验脚本对照 2,178 个 Lean 源文件和 3 个项目配置文件。
+源码副本的检查在构建前、构建后、内核重放后均通过。
+首次整库枚举中，通配符选中了已移除的同名根文件。更正为 SynchronousBinary.+
+后，显式整库目标及默认目标均成功。原有库模块仍有风格警告。
+Challenge 只导入 13 个定义模块，不参与正向证明或内核重放。
+Solution 直接或间接导入全部 2,176 个库模块。其余 1 个参与重放的项目模块是 Solution。
+
+lake build SynchronousBinary    exit 0
+lake build                      exit 0
+lake build Challenge            按预期失败，仅 4 处预留证明错误
+leanchecker --fresh --verbose Solution    exit 0
+
+2. 导入 Solution 后的主声明
+
+SynchronousBinary.Main.four_binary_equality : Cqcˢ 4 = Cqaˢ 4 ∧ Cqaˢ 4 = Cqˢ 4
+SynchronousBinary.Main.eight_binary_separation : Cqaˢ 8 ⊂ Cqcˢ 8
+SynchronousBinary.Main.six_binary_separation : Cqaˢ 6 ⊂ Cqcˢ 6
+SynchronousBinary.Main.shuffle_word_counterexample : ¬Six.SelfAdjointShuffleConjecture
+'SynchronousBinary.Main.four_binary_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+3. Challenge 的独立失败检查
+
+error: Challenge.lean:15:8: declaration uses `sorry`
+error: Challenge.lean:19:8: declaration uses `sorry`
+error: Challenge.lean:23:8: declaration uses `sorry`
+error: Challenge.lean:27:8: declaration uses `sorry`
+
+4. 公理审计与从空环境重放的输出节选
+
+PASS matched four statements, 13 definition modules, 2176 library modules
+Build completed successfully (6043 jobs).
+PASS Challenge rejected on exactly four intentional placeholders
+PASS SynchronousBinary.Main.four_binary_equality depends on [propext, Classical.choice, Quot.sound]
+PASS SynchronousBinary.Main.eight_binary_separation depends on [propext, Classical.choice, Quot.sound]
+PASS SynchronousBinary.Main.six_binary_separation depends on [propext, Classical.choice, Quot.sound]
+PASS SynchronousBinary.Main.shuffle_word_counterexample depends on [propext, Classical.choice, Quot.sound]
+PASS 4 results and 45955 declarations in 2176 library modules
+Replaying Solution and its full import graph from /mnt/e/CqaCqc/Lean
+replaying Solution with --fresh
+PASS fresh kernel replay of Solution and all imports
+real	34m48.104s
+
+5. 定义一致性
+
+以下为迁移前后 20 个关键声明的附加检查。分别读取旧版编译声明及新版定义，
+使用 Lean.Kernel.isDefEq 比较声明类型和存在的定义体。旧版编译产物只用于这项
+对照检查，未导入新工程的构建、Solution 或重放。该检查独立于 tools/verify.py。
+
+PASS kernel defeq SynchronousBinary.Table
+PASS kernel defeq SynchronousBinary.Moments
+PASS kernel defeq SynchronousBinary.SynchronousTable.mk
+PASS kernel defeq SynchronousBinary.CommutingStrategy.table
+PASS kernel defeq SynchronousBinary.CommutingStrategy.outcome
+PASS kernel defeq SynchronousBinary.GrowthAnalysis.LocalSpace
+PASS kernel defeq SynchronousBinary.GrowthAnalysis.BipartiteSpace
+PASS kernel defeq SynchronousBinary.QuantumCorrelations.tensorTable
+PASS kernel defeq SynchronousBinary.QuantumCorrelations.FiniteTensorRealizable
+PASS kernel defeq SynchronousBinary.QuantumCorrelations.CommutingRealizable
+PASS kernel defeq SynchronousBinary.VonNeumannFactor.IsFactor
+PASS kernel defeq SynchronousBinary.VonNeumannProjection.Diffuse
+PASS kernel defeq SynchronousBinary.VonNeumannProjection.NormalOnPositive
+PASS kernel defeq SynchronousBinary.Six.FiniteModel.mk
+PASS kernel defeq SynchronousBinary.MatrixAnalysis.CMatrix
+PASS kernel defeq SynchronousBinary.MatrixAnalysis.normalizedTrace
+PASS kernel defeq SynchronousBinary.Six.Shuffle.Index
+PASS kernel defeq SynchronousBinary.Six.Shuffle.content
+PASS kernel defeq SynchronousBinary.Six.Shuffle.bmv
+PASS kernel defeq SynchronousBinary.Six.SelfAdjointShuffleConjecture

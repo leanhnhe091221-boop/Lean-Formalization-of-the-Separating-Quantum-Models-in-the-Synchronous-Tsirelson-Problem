@@ -1,0 +1,7 @@
+'SynchronousBinary.QuantumCorrelations.four_question_synchronous_quantum_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SynchronousBinary.QuantumCorrelations.eight_question_synchronous_quantum_strict_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SynchronousBinary.Six.not_selfAdjointShuffleConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]

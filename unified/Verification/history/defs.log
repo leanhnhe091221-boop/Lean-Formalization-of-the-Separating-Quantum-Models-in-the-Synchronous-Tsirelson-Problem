@@ -1,0 +1,21 @@
+✔ [3035/3046] Built SynchronousBinary.Definitions.Tables (2.5s)
+✔ [3037/3048] Built SynchronousBinary.Definitions.TensorSpaces (2.3s)
+✔ [3038/3048] Built SynchronousBinary.Definitions.Normality (2.6s)
+✔ [3039/3048] Built SynchronousBinary.Definitions.Diffuse (3.8s)
+✔ [3040/3048] Built SynchronousBinary.Definitions.MatrixTrace (1.5s)
+✔ [3041/3048] Built SynchronousBinary.Definitions.CommutingStrategy (2.1s)
+✔ [3042/3048] Built SynchronousBinary.Definitions.OperatorSupport (2.9s)
+✔ [3043/3048] Built SynchronousBinary.Definitions.CommutingModel (1.7s)
+✔ [3044/3048] Built SynchronousBinary.Definitions.FiniteTensorStrategy (2.9s)
+✔ [3045/3048] Built SynchronousBinary.Definitions.Factor (2.3s)
+✖ [3046/3048] Building SynchronousBinary.Definitions.Correlations (1.7s)
+trace: .> LEAN_PATH=/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/Cli/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/batteries/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/Qq/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/aesop/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/importGraph/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/plausible/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/mathlib/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/lib/lean /home/yutia/.local/share/cqacqc-lean4331/lean-bounded/bin/lean /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/SynchronousBinary/Definitions/Correlations.lean -o /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/lib/lean/SynchronousBinary/Definitions/Correlations.olean -i /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/lib/lean/SynchronousBinary/Definitions/Correlations.ilean -c /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/ir/SynchronousBinary/Definitions/Correlations.c --setup /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/ir/SynchronousBinary/Definitions/Correlations.setup.json --json
+error: SynchronousBinary/Definitions/Correlations.lean:15:6: unexpected token 'ˢ'; expected ':=', 'where' or '|'
+error: SynchronousBinary/Definitions/Correlations.lean:19:7: unexpected token 'ˢ'; expected ':=', 'where' or '|'
+error: SynchronousBinary/Definitions/Correlations.lean:23:7: unexpected token 'ˢ'; expected ':=', 'where' or '|'
+error: Lean exited with code 1
+✔ [3047/3048] Built SynchronousBinary.Definitions.FiniteModel (5.7s)
+✔ [3048/3048] Built SynchronousBinary.Definitions.ShuffleWord (1.8s)
+Some required targets logged failures:
+- SynchronousBinary.Definitions.Correlations
+error: build failed

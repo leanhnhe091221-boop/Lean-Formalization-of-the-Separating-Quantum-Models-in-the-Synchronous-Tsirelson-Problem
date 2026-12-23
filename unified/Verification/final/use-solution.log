@@ -1,0 +1,5 @@
+SynchronousBinary.Main.four_binary_equality : Cqcˢ 4 = Cqaˢ 4 ∧ Cqaˢ 4 = Cqˢ 4
+SynchronousBinary.Main.eight_binary_separation : Cqaˢ 8 ⊂ Cqcˢ 8
+SynchronousBinary.Main.six_binary_separation : Cqaˢ 6 ⊂ Cqcˢ 6
+SynchronousBinary.Main.shuffle_word_counterexample : ¬Six.SelfAdjointShuffleConjecture
+'SynchronousBinary.Main.four_binary_equality' depends on axioms: [propext, Classical.choice, Quot.sound]

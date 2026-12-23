@@ -7,3 +7,5 @@ SixChallenge.lean -text
 SixSolution.lean -text
 evidence/six-proof-inputs.json -text
 verification/six-*.json -text
+# Preserve the original line endings in the unified verification baseline.
+unified/Verification/baseline/original.json -text

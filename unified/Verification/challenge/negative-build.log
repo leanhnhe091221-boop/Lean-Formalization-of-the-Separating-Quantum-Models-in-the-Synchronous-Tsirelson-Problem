@@ -1,0 +1,10 @@
+✖ [3049/3050] Building Challenge (2.8s)
+trace: .> LEAN_PATH=/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/Cli/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/batteries/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/Qq/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/aesop/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/importGraph/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/plausible/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/packages/mathlib/.lake/build/lib/lean:/home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/lib/lean /home/yutia/.local/share/cqacqc-lean4331/lean-bounded/bin/lean /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/Challenge.lean -o /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/lib/lean/Challenge.olean -i /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/lib/lean/Challenge.ilean -c /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/ir/Challenge.c --setup /home/yutia/.local/share/cqacqc-lean4331/unified-lean-20261222/.lake/build/ir/Challenge.setup.json --json
+error: Challenge.lean:15:8: declaration uses `sorry`
+error: Challenge.lean:19:8: declaration uses `sorry`
+error: Challenge.lean:23:8: declaration uses `sorry`
+error: Challenge.lean:27:8: declaration uses `sorry`
+error: Lean exited with code 1
+Some required targets logged failures:
+- Challenge
+error: build failed

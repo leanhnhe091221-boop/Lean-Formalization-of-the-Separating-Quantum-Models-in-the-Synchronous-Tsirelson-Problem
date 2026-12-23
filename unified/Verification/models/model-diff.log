@@ -1,0 +1,22 @@
+PASS kernel defeq SynchronousBinary.Table
+PASS kernel defeq SynchronousBinary.Moments
+PASS kernel defeq SynchronousBinary.SynchronousTable.mk
+PASS kernel defeq SynchronousBinary.CommutingStrategy.table
+PASS kernel defeq SynchronousBinary.CommutingStrategy.outcome
+PASS kernel defeq SynchronousBinary.GrowthAnalysis.LocalSpace
+PASS kernel defeq SynchronousBinary.GrowthAnalysis.BipartiteSpace
+PASS kernel defeq SynchronousBinary.QuantumCorrelations.tensorTable
+PASS kernel defeq SynchronousBinary.QuantumCorrelations.FiniteTensorRealizable
+PASS kernel defeq SynchronousBinary.QuantumCorrelations.CommutingRealizable
+PASS kernel defeq SynchronousBinary.VonNeumannFactor.IsFactor
+PASS kernel defeq SynchronousBinary.VonNeumannProjection.Diffuse
+PASS kernel defeq SynchronousBinary.VonNeumannProjection.NormalOnPositive
+DIFF SynchronousBinary.Six.FiniteModel.mk type forall trace domain -> app.(some PositiveLinearMap) 8 arg -> app.(some NormedSpace.toModule) 3 arg -> app.(some NonUnitalSeminormedRing.toSeminormedAddCommGroup) 1 arg -> app.(some NonUnitalNormedRing.toNonUnitalSeminormedRing) 1 arg -> NonUnitalCStarAlgebra.toNonUnitalNormedRing vs NormedRing.toNonUnitalNormedRing
+PASS kernel defeq SynchronousBinary.Six.FiniteModel.mk
+PASS kernel defeq SynchronousBinary.MatrixAnalysis.CMatrix
+PASS kernel defeq SynchronousBinary.MatrixAnalysis.normalizedTrace
+PASS kernel defeq SynchronousBinary.Six.Shuffle.Index
+PASS kernel defeq SynchronousBinary.Six.Shuffle.content
+PASS kernel defeq SynchronousBinary.Six.Shuffle.bmv
+DIFF SynchronousBinary.Six.SelfAdjointShuffleConjecture value app.(some Exists) 1 arg -> app.(some And) 1 arg -> app.(some Exists) 1 arg -> app.(some And) 1 arg -> app.(some LT.lt) 2 arg -> app.(some Norm.norm) 2 arg -> app.(some HSub.hSub) 4 arg -> DFunLike.coe arg -> app.(some PositiveLinearMap) 8 arg -> app.(some NormedSpace.toModule) 3 arg -> app.(some NonUnitalSeminormedRing.toSeminormedAddCommGroup) 1 arg -> app.(some NonUnitalNormedRing.toNonUnitalSeminormedRing) 1 arg -> NonUnitalCStarAlgebra.toNonUnitalNormedRing vs NormedRing.toNonUnitalNormedRing
+PASS kernel defeq SynchronousBinary.Six.SelfAdjointShuffleConjecture
