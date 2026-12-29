@@ -1,0 +1,39 @@
+1.1	1	定理	已证	theorem_1_1 not_E_five factor_five_tests equality_le_four nonclosure_ge_five	同步二输出相关集合在一至四问时三者相等，五问起两重包含均严格。已由因子上的五投影测试推出 ¬ E₅。
+1.2	2	定理	已证	theorem_1_2 theorem_1_2_of_factor_tests factor_five_tests four_pairwise_tests	对可分预对偶、带忠实正规迹态的有限冯诺依曼代数，Connes 可嵌入性等价于每次矩阵放大中五投影的两两乘积迹均可任意逼近。四投影总可逼近。
+1.3	2	定理	已证	theorem_1_3 extreme_radii	所有极点均有单个矩阵代数实现。非平衡情形给出两类边缘模式、最小维数 1/‖t − h‖₂ 及整除性。平衡情形给出至少三条无向直线的平面 Gram 判据及最小维数二。
+1.4	3	定理	已证	theorem_1_4 cycle_of_E_five cycle_infima_iff corollary_6_2	由 E₅ 推出五个给定律下式 (1.1) 的两个下确界相等，再推出每个正整数 n 的 Eₙ。五环逐元比较与下确界相等双向等价。
+1.5	3	推论	已证	corollary_1_5 rational_separation_iff five_gap_iff	证明存在由十五个有理系数和正有理间距给出的五投影分离，并证明存在五个有限支撑律使式 (1.1) 有严格下确界差。
+2.1	5	命题	已证	proposition_2_1 E_iff_eq E_iff_density	证明三个同步模型与相应矩集合的仿射对应、Dfin(n) 和 D(n) 的凸性、D(n) 的紧性及满矩阵实现的闭包刻画。近似模型先取有限维模型的闭包再要求同步。
+3.1	6	引理	已证	lemma_3_1 exact_four	四投影有限维矩的稠密性及更强的精确实现。
+3.2	7	引理	已证	FourSubspaces.rank_radius FourSubspaces.exists_iso FourSubspaces.restriction_permutation	对斜率小于二的稳定子空间系统证明秩恒等式，给出各维数相同的系统间的同构，并证明任意置换后的限制映射满射。
+3.3	8	命题	已证	generic_stationary_stability	给定维数上界，构造开稠密系数集。不可约驻点若四个投影的秩之和小于环境维数的两倍，则四个像空间构成稳定系统并满足式 (3.5)。
+3.4	11	推论	已证	corollary_3_4 extreme_diagonals_not_semialgebraic	四投影矩集合非半代数。采用多项式曲线与谱反射论证。
+4.1	13	引理	已证	Weighted.atoms_tests_iff Weighted.transfer_iff_infima Weighted.same_infima_iff Weighted.cycle_infimum_iff	用全部幂矩表示有界自伴元的律。对可实现的律，逐元比较等价于下确界相等，也等价于不存在有限支撑律的严格差。
+5.1	13	定理	已证	pentagon_splitting theorem_5_1_v2 LocalCycle.pair_transfers	由五环比较推出每个正参数下式 (5.1) 的转移，含分裂、系数消元和固定代数各次放大的版本。
+5.2	13	引理	已证	lemma_5_2 Split.Frame.correction Split.Frame.transfer	对一般框架证明 D 的核与正性、R 消去 s、H 与 S 正半定及转移蕴含，含矩阵极限中的共同坐标修正。
+6.1	15	命题	已证	proposition_6_1 exact_povm_of_pair_comparison LocalCycle.povm	从五环比较出发，在矩阵极限中精确实现有限 POVM 的全部两两乘积复迹。另证固定代数各次放大下的矩阵逼近。
+6.2	17	推论	已证	corollary_6_2 all_E_of_C LocalCycle.test	由式 (1.1) 的下确界相等推出每个正整数 n 的 Eₙ。固定代数的各次放大也有相应结论。
+7.1	18	引理	已证	Rigid.Weights.block_traces Rigid.canonical_irred Rigid.irreducible_unique Rigid.hilbert_amplification Rigid.exact_of_admissible Rigid.exact_equal Rigid.moving_stability	两类实块的迹、不可约表示唯一性及任意表示的放大分解。算子范数稳定性允许权重趋于固定的容许参数。
+7.2	19	引理	已证	Physical.Generators.lemma_7_2 Response.Flow.Varying.uniform_exp_chart Physical.Generators.varying_orbit Physical.moving_bound	在放大家族上构造实解析截面。每个近邻对称元组可由截面经 exp(iG) 共同共轭得到，G 与截面坐标都自伴且部分迹为零。半径及前三阶导数界对辅助代数统一，对物理参数局部统一。
+7.3	20	引理	已证	Rigid.LinearRepair.diffuse_stability Rigid.LinearRepair.matrix_stability	在弥散有限因子和尺寸为 d 的倍数的矩阵代数中，以和的缺陷线性控制到共同酉轨道的归一化二范数距离。
+8.1	22	引理	已证	ScalarTrace.finite_projection_bound ScalarTrace.extract_finite_projection ScalarTrace.minimizing_face ScalarTrace.tracial_face ScalarTrace.matrix_limit_face	证明下界和等号时的交换关系，从极小元提取顶层投影并给出反向构造。分别验证迹模型和矩阵极限模型中的可实现性等价。
+8.2	23	引理	已证	ScalarTrace.Pure.frame_score ScalarTrace.Pure.ell_increment ScalarTrace.Pure.unused_label ScalarTrace.Pure.transfer_power	在极小面上计算纯幂路径的二次目标、公共因子 r³、线性系数增量及未使用标签的影响，给出对应的转移。
+9.1	25	命题	已证	Threshold.Physical.proposition_9_1_score Threshold.Physical.gapJacobian_iff Threshold.Physical.proposition_9_1_of_E_five Threshold.Physical.physical_frame Threshold.Physical.proposition_9_1_physical Threshold.Physical.physical_motion Word.Shift.deformation_of_motion Word.Shift.face_transfer ScalarTrace.Pure.transport	在 E₅ 下，从容许权重处的任意单谱正交本征基构造局部解析分支。由互异非零有序差、八个谱隙的满秩 Jacobian 和纯幂条件推出式 (9.7) 在所有迹模型中的转移，允许任意 0 < η < 8 及线性项。
+9.2	27	命题	已证	Threshold.Physical.proposition_9_2 Threshold.Physical.charts_near_center Threshold.Physical.chart_arithmetic Threshold.Physical.SelectedPoint.transfer	在充分大奇数维的等权对角场邻域内证明选择稠密。沿同一整数直线取无界参数，同时保证谱隙满秩、单谱及差互异、互素长度、纯幂唯一性、系数符号和两对比值的算术界。
+10.1	28	引理	已证	Word.top_positions Word.Level.frame_position_score Word.Level.phi_eq Word.phi_difference	识别顶层词，按前缀和后缀计数，得到式 (10.4) 的目标、两类二次系数和位置线性项。
+10.2	29	引理	已证	Word.PairApprox.simultaneous Word.second_lengths	给定误差后，对整数直线上充分大的第一参数，可同时选取任意长的互素长度和 N，使 D₀₀ 为负，式 (10.7) 的总误差受控且 D₀₀N − Dₕₕ 任意大。
+11.1	31	引理	已证	Threshold.tracial_filler Threshold.lemma_11_1	仅依赖范数上界选取投影数，在保迹扩张中将零迹自伴元精确写成迹为二分之一的投影减去半单位之和。
+11.2	32	命题	已证	Threshold.proposition_11_2_of_E_five Threshold.proposition_11_2_five Threshold.Physical.physical_input_five Threshold.Physical.goodFive_of_lines	在 E₅ 下，对式 (11.1) 的六个正参数和实对称二阶矩阵，若 tₚ = −a < 0，则对任意正整数 n、线性项及规定形式的非降阈值网格，式 (11.2) 在四个任意投影上转移。
+11.3	33	引理	已证	Threshold.lemma_11_3_of_E_five Threshold.coeff_epsilon_expansion Threshold.coeff_fixed	在 E₅ 下，先统一选取 ε 的邻域，再对曲线网格证明转移。系数关于 δ 在零点解析，零点值与后选参数无关，给出首阶展开及 O(ε³ᐟ²) 余项。
+11.4	34	引理	已证	Threshold.phase_rectangle Threshold.phase_diagonal	证明相位几乎处处有理独立，且可微扰动下可沿递减序列逼近任意给定环面向量。另给出满足后续误差条件的共同序列。
+12.1	35	定理	已证	Response.Phys.theorem_12_1 Response.Phys.Section.response_dagger Response.Phys.Section.response_independent Response.Full.fullResponse_orbit Response.Phys.response_row_zero Response.Phys.response_col_zero Response.response_unique Response.Phys.anchor_transfers	在 E₅ 下，设 ε 充分小且近邻驻点处的投影和具有单谱。在物理切空间上证明响应等于 L H† Lᵀ，且与截面选择无关。证明行和、列和为零，以及任意线性项下式 (12.2) 在无秩或和约束的 d 个投影上的转移。
+12.2	35	引理	已证	GlobalCritical.lemma_12_2_arbitrary GlobalCritical.lemma_12_2 GlobalCritical.cauchy_operator GlobalCritical.General.coefficient_solution GlobalCritical.local_unique GlobalCritical.Stable.matrix GlobalCritical.Stable.diffuse	对固定复邻域上有界解析且在 [0,4] 上实值的 f 和小的线性、二次扰动，构造解析临界点分支，给出 O(σ) 位移、共同酉共轭下的局部唯一性及矩阵放大与弥散因子上的统一二次下界。
+13.1	38	引理	已证	Response.Phys.lemma_13_1 Response.Phys.Section.dagger_limit Response.Phys.Section.variation_independent Band.Contrast.hess_chain Response.FaceTransfers.congr Band.universalRules Response.Phys.chain_response	在 E₅ 下，对单谱乘子计算有限链 Hessian 在两谱投影之差上的值，得到标量和约束下的转移。同一组差分值的对称二次型可相互替换，允许任意线性项。
+14.1	41	引理	已证	Band.physical_parameters Band.central_simple Band.distant_simple Band.Localized.strong	对 d = 4m + 1 的链，在避开 −1/4 + ℤ 的中心模态及远处固定奇偶性的格点附近选择单特征值，证明相应的能量渐近式。平移补零并选定符号后特征向量在 ℓ² 中收敛，远处极限仅支撑在偶位移上。
+15.1	42	引理	已证	Band.lemma_15_1_of_E_five Band.mixed_limits_of_E_five Band.block_transfers_of_limits Band.CommWindow.polar_central Band.CommWindow.polar_cut Band.CommWindow.polar_end	在 E₅ 下，对选定的四个中心单特征值，利用中心、截断及末端三类系数的极限证明式 (15.3) 的分块转移。允许任意正整数 n、m，0 < γ < 1，L > 20，固定标量总和及任意线性项。
+15.2	44	命题	已证	Band.proposition_15_2_of_E_five Band.four_of_block_transfers AppendixB.certified_modes	在 E₅ 下，对任意迹模型的四个投影及任意线性项，构造矩阵极限中的四个投影，保持投影和的全部幂矩及其律，同时使中心二次目标值不增。
+16.1	45	引理	已证	lemma_16_1 AppendixB.appendix_b_certificate	从无限算子的四个中心模态得到实际乘子及其五个互异特征值。五个指定的极化值均小于 −0.067，并验证印刷数值的误差。
+16.2	45	引理	已证	lemma_16_2 Dual.inverse_cycle_gap not_C	在非受限迹模型中，从五个严格负号和五环比较失效构造零和见证，对保持各自分布及零和约束的矩阵极限给出一致正间距。
+17.1	46	引理	已证	lemma_17_1_vonNeumann lemma_17_1_gns connes_iff_triple connes_iff_all_tests	可分预对偶情形下，三阶放大中所有有限投影族的逼近推出保迹嵌入，并得到与三阶测试、所有放大测试的等价。也有迹 GNS 空间可分的版本。
+18.1	48	推论	已证	corollary_18_1 Weighted.Horn.horn_pair Weighted.Horn.exchange Weighted.Horn.grid_approx Weighted.Horn.transpose_twice odd_weighted_gap	对各顶点任意给定的紧支撑概率律，正权环的两种下确界总是相等当且仅当环长为三或偶数。其余环均有有限支撑的严格差。三角形所需的两变量及其和的矩阵逼近已通过两次谱网格转置直接证明。
+A.1	49	引理	已证	AppendixA.eventual_gap_rank AppendixA.FullRank.determinant AppendixA.eventual_diagonal_charts	在充分大的奇数维及一般参数下，任一根与其余八个不同根所成的八个谱隙的导数矩阵行列式非零。

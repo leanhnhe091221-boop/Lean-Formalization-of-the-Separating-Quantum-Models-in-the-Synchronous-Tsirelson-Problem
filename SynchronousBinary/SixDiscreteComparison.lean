@@ -24,7 +24,7 @@ lemma Resolution.relabel_cancel {K : Type} [Fintype K] {A : Type} [CStarAlgebra 
 namespace Word.AuxLayout
 variable [Nonempty I] [Nonempty J] {l : I→ℕ} {r : J→ℕ}
 
-theorem fixed_distance_comparison (eq : qa (Fin 6)=qc (Fin 6)) (C : Codes l r) (U : AuxLayout l r) (lp : ∀ i,0<l i) (rp : ∀ j,0<r j)
+theorem fixed_distance_comparison (eq : StructuredApproximation) (C : Codes l r) (U : AuxLayout l r) (lp : ∀ i,0<l i) (rp : ∀ j,0<r j)
     {θ : ℝ} (h0 : 0<θ) (hπ : θ<π/8) (B : FiniteModel) (F : Resolution I (Coeff B)) (E : Resolution J (Coeff B)) (β : ℝ) (win : β<U.discrete θ (sourceLaw B F E)) :
     ∃ d : ℕ, ∃ pos : 0<d, ∃ (F' : Resolution I (CMatrix d)) (E' : Resolution J (CMatrix d)), β<U.discrete θ (finiteLaw d pos F' E') := by
   let L := F.relabel C.left.symm; let V := E.relabel C.right.symm

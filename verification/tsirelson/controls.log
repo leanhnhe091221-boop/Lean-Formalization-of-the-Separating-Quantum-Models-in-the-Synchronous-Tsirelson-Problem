@@ -1,0 +1,4 @@
+PASS valid accepted
+PASS different goal rejected
+PASS missing proof rejected
+PASS new axiom rejected

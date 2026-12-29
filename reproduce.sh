@@ -1,54 +1,79 @@
 #!/usr/bin/env bash
-# Run in a standard Lean/Lake environment. No bundled toolchain or build cache.
+# Run from any directory with Bash, Git and elan. Keep the pinned Lake manifest.
 set -euo pipefail
 cd -- "$(dirname -- "$0")"
-case "${1:-all}" in
-  -h|--help) echo 'Usage: bash reproduce.sh [all|quick|six|shuffle]'; exit 0;;
-  all|quick|six|shuffle) mode=${1:-all};;
-  *) echo 'Usage: bash reproduce.sh [all|quick|six|shuffle]' >&2; exit 2;;
+
+usage() {
+  cat <<'HELP'
+Usage: bash reproduce.sh [quick|core|audit|all]
+  quick  Check Theorems 1.1 and 1.2, including the four- and five-question
+         conclusions of Theorem 1.1 and both theorems' axiom lists (default).
+  core   Compare the 30 core statements and replay their proof modules.
+  audit  Check the inventory, imports, axiom lists and v3 dependencies.
+  all    Run the audit and replay the core and extended proof modules.
+Set SKIP_CACHE=1 to skip the mathlib cache download on a prepared checkout.
+HELP
+}
+
+if (( $# > 1 )); then usage >&2; exit 2; fi
+mode=${1-quick}
+case "$mode" in
+  quick|core|audit|all) ;;
+  -h|--help) usage; exit 0 ;;
+  *) usage >&2; exit 2 ;;
 esac
-[[ $# -le 1 ]] || { echo 'Too many arguments' >&2; exit 2; }
-for cmd in lake lean git python3; do command -v "$cmd" >/dev/null || { echo "Missing: $cmd" >&2; exit 1; }; done
-# Some ZIP extractors ignore Unix execution bits.
-[[ -x tools/comparator/scripts/fake-landrun.sh ]] || chmod u+x tools/comparator/scripts/fake-landrun.sh
-log="repro-runs/$(date -u +%Y%m%dT%H%M%SZ)-$mode-$$"; mkdir -p "$log"
-run() { local name=$1; shift; printf 'Running %s (log: %s/%s.log)\n' "$name" "$log" "$name"; "$@" 2>&1 | tee "$log/$name.log"; }
-run lean-version lean --version
-run lake-version lake --version
-grep -Fq '819816b2e0a3bf405af45ae5c7af2491d8f5bee6' "$log/lean-version.log" || { echo 'Expected official Lean 4.33.1 from lean-toolchain.' >&2; exit 1; }
-# Lake materializes missing packages using the SHAs already recorded in our manifest.
-# Do not run `lake update`, which would re-resolve dependencies.
-if [[ $mode == all ]]; then
-  run build lake build SynchronousBinary SixChallenge SixSolution
-elif [[ $mode == shuffle ]]; then
-  run build lake build SynchronousBinary.SixPencilObstruction
-elif [[ $mode == quick ]]; then
-  run build lake build SynchronousBinary.SixMeasurements
-else
-  run build lake build SixChallenge SixSolution SynchronousBinary.SixMeasurements
+
+export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-2}"
+expected=$(<lean-toolchain)
+version=$(lean --version)
+printf '%s\n' "$version"
+if [[ "$version" != "Lean (version ${expected#leanprover/lean4:v},"* ]]; then
+  printf 'Expected %s from lean-toolchain. Check the active elan override.\n' "$expected" >&2
+  exit 1
 fi
-python3 - <<'PY'
-from pathlib import Path
-import json, subprocess
-m=json.loads(Path('lake-manifest.json').read_text())
-for p in m['packages']:
-    if p['type']!='git': raise SystemExit('Unexpected non-Git dependency: '+p['name'])
-    path=Path(m['packagesDir'])/p['name']
-    sha=subprocess.check_output(['git','-C',str(path),'rev-parse','HEAD'], text=True).strip()
-    if sha!=p['rev']: raise SystemExit(f"Revision mismatch: {p['name']} {sha} != {p['rev']}")
-    subprocess.run(['git','-C',str(path),'diff','--quiet','HEAD','--'],check=True)
-    print(p['name'],sha)
-PY
-if [[ $mode == all ]]; then
-  run four-eight-endpoints lake env lean verification/CheckMain.lean
-  run original-and-project-audit sh tools/check.sh
+if [[ ${SKIP_CACHE:-0} != 1 ]]; then
+  lake exe cache get
 fi
-if [[ $mode == all || $mode == six ]]; then
-  run six-audit-replay-comparator sh tools/check-six.sh --replay --compare
-elif [[ $mode == quick ]]; then
-  run six-audit lake env lean verification/CheckSix.lean
-  run six-final-replay lake env leanchecker --verbose SynchronousBinary.SixQuestionSeparation
-fi
-if [[ $mode != six ]]; then run shuffle-audit-replay sh tools/check-shuffle.sh --replay; fi
-if [[ $mode == all ]]; then run comparator-controls python3 tools/comparator_controls.py; fi
-printf 'PASS %s\n' "$mode" | tee "$log/RESULT.txt"
+
+v=verification/tsirelson
+case "$mode" in
+  quick)
+    lake build SynchronousBinary.Tsirelson.MainTheorems
+    lake env lean --stdin <<'LEAN'
+import SynchronousBinary.Tsirelson.MainTheorems
+import Lean.Elab.Command
+import Lean.Util.CollectAxioms
+
+open SynchronousBinary.Tsirelson
+#print Sync
+#print Cq
+#print Cqa
+#print Cqc
+#print Dichotomy
+#check (theorem_1_1.1 4 (by decide) (by decide) :
+  Cq 4 = Cqa 4 ∧ Cqa 4 = Cqc 4)
+#check (theorem_1_1.2 5 (by decide) :
+  Cq 5 ⊂ Cqa 5 ∧ Cqa 5 ⊂ Cqc 5)
+#print PairwiseAmplificationTest
+#check theorem_1_2
+#print axioms theorem_1_1
+#print axioms theorem_1_2
+
+set_option maxHeartbeats 0
+open Lean Elab Command in
+run_cmd do
+  let allowed := #[``propext, ``Classical.choice, ``Quot.sound]
+  for name in #[``theorem_1_1, ``theorem_1_2] do
+    for ax in ← collectAxioms name do
+      unless allowed.contains ax do
+        throwError "Unapproved axiom {ax} in {name}"
+LEAN
+    ;;
+  core)
+    lake build TsirelsonCoreChallenge TsirelsonCoreSolution
+    bash "$v/replay.sh" --core
+    ;;
+  audit) bash "$v/check.sh" --audit-only ;;
+  all)   bash "$v/check.sh" --replay ;;
+esac
+printf 'PASS %s\n' "$mode"

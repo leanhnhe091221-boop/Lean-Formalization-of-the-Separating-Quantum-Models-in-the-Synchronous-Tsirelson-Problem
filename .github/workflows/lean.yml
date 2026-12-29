@@ -1,0 +1,47 @@
+name: Lean verification
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Verification scope
+        type: choice
+        options: [quick, core, audit, all]
+        default: quick
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lean 4.33.1 - ${{ inputs.mode }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      LEAN_NUM_THREADS: '3'
+      MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify source tree and dependency pins
+        run: python3 verification/tsirelson/release_check.py
+      - name: Install elan 4.5.0 and the Lean version from lean-toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz \
+            --output elan.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum --check -
+          tar -xzf elan.tar.gz
+          ./elan-init -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          cd "$GITHUB_WORKSPACE"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+      - name: Run selected Lean checks
+        run: bash reproduce.sh "$MODE"
+      - name: Confirm the build preserved all tracked files
+        run: git diff --exit-code HEAD

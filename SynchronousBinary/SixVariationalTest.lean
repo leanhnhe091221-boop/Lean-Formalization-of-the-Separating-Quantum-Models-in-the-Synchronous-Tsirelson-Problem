@@ -25,11 +25,12 @@ private theorem test_pairing {A : Type*} [CStarAlgebra A] [PartialOrder A] [Star
     ← Complex.coe_smul, map_smul, smul_eq_mul]
 
 theorem five_projection_test_in_ultraproduct
-    (heq : qa (Fin 6) = qc (Fin 6))
     {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
     (N : VonNeumannAlgebra H) (σ : N.toStarSubalgebra →ₚ[ℂ] ℂ) (hσ : σ 1 = 1)
     (hcyc : ∀ a b, σ (a*b) = σ (b*a)) (P : Fin 5 → N.toStarSubalgebra)
-    (hP : ∀ i, IsStarProjection (P i)) (c : ℝ) (w : Fin 5 → ℝ) :
+    (hP : ∀ i, IsStarProjection (P i)) (c : ℝ) (w : Fin 5 → ℝ)
+    (heq : ∀ R, IsStarProjection R → MatrixApproximable
+      (fun i j => (σ (Fin.snoc P R i * Fin.snoc P R j)).re)) :
     ∃ (dims : ℕ → ℕ) (hd : ∀ n, 0 < dims n)
       (M : VonNeumannAlgebra (MatrixTraceHilbert dims hd (hyperfilter ℕ)))
       (τ : M.toStarSubalgebra →ₚ[ℂ] ℂ)
@@ -47,8 +48,7 @@ theorem five_projection_test_in_ultraproduct
     refine Fin.lastCases ?_ (fun j => ?_) i
     · simpa only [X, Fin.snoc_last, Fin.snoc_castSucc] using hR
     · simpa only [X, Fin.snoc_last, Fin.snoc_castSucc] using hP j
-  obtain ⟨r, _⟩ := cstar_normal_tracial_realization σ hσ hcyc X hX
-  have hm := (equality_iff_all_moments _).mp heq _ ⟨r⟩
+  have hm := heq R hR
   obtain ⟨dims, hd, M, τ, F, Y, hfac, hdif, hτ, htr, hf, hn, hF, hY, matchY⟩ :=
     matrixApproximable_scaled_projection_diffuse_realization σ hcyc X hX 1 (by simpa using hm)
   have match' (i j : Fin 6) : τ (Y i * Y j) = σ (X i * X j) := by simpa using matchY i j

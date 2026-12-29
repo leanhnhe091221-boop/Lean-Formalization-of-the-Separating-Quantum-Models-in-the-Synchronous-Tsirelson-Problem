@@ -14,7 +14,7 @@ open scoped CStarAlgebra ComplexOrder
 matrix ultraproduct with recovered phases and a dominating positive-part trace
 for the compressed path pencil. The concrete clock-word and continuum integral
 construction are *not* assumed by the finite-dimensional operator argument. -/
-theorem recovered_clock_test (eq : qa (Fin 6)=qc (Fin 6)) {I : Type} [Fintype I] [DecidableEq I] [Nonempty I]
+theorem recovered_clock_test (eq : StructuredApproximation) {I : Type} [Fintype I] [DecidableEq I] [Nonempty I]
     (N : FiniteModel) (π : Option I ≃ Option I) (x : I → Coeff N) (bit : Option I → Coeff N)
     (hp : ∀ i,0≤x i) (hs : ∀ i,(spectrum ℝ (x i)).Finite) (bp : ∀ i,IsStarProjection (bit i)) (cm : ∀ o,Commute (level x o) (bit o))
     (γ r d v u a b c : ℝ) (hg : 1<γ) (hr : 0<r) (r1 : r<1) (d0 : 0<d) (d1 : d<1)

@@ -1,0 +1,29 @@
+name: Source integrity
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check file hashes, pinned versions, statements and recorded proof inputs
+        run: python3 verification/tsirelson/release_check.py
+      - name: Check the reproduction scripts
+        run: |
+          for script in reproduce.sh verification/tsirelson/*.sh; do
+            bash -n "$script"
+          done
+          bash reproduce.sh --help
+          test -x tools/comparator/scripts/fake-landrun.sh

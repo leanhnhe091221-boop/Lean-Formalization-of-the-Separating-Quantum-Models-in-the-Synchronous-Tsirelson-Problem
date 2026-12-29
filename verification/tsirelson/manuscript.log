@@ -1,0 +1,6 @@
+PASS 5.1 pr:threshold 05_five_projections.tex:36-61 709f04937cd22368383459fdaf8c37d0bb2b39641236af08aeefd3e6b5a6522b
+PASS 7.2 cor:game 07_connes_embeddability.tex:110-117 9cbcbcf88206c11afae3792c1be5da0e6f29a83eec6ee74fbb6b41d9f33af2c7
+PASS 7.5 prop:recover 07_connes_embeddability.tex:278-299 29b13e71ee698493a0d055049d2efba8e4729cef26c84608339af2a2d1910c1e
+PASS 7.6 cor:four-binary 07_connes_embeddability.tex:347-361 bb98b97d7b79fa10fa25e6d06844694a1a599b5e3bb424a1bc17e23172c60393
+PASS 7.7 cor:four-game 07_connes_embeddability.tex:406-412 290880fe6b139cda784e02a9cefdd44d2ffef4100d8ee28efeedeb0a204a063e
+PASS Synchronous_Tsirelson_v3_source.zip 44698d84956074e24e01aad9d2c9f6de5eefa59eed885e553352fa61ccf817ab

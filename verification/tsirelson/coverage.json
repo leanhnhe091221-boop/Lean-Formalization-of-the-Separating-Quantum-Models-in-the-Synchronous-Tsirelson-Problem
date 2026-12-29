@@ -1,0 +1,149 @@
+{
+  "source": "Synchronous_Tsirelson_v3_source.zip",
+  "sha256": "44698d84956074e24e01aad9d2c9f6de5eefa59eed885e553352fa61ccf817ab",
+  "manuscript_date": "2026-12-29",
+  "scope": "The five requested v3 results",
+  "complete": true,
+  "results": [
+    {
+      "id": "5.1",
+      "page": 21,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.theorem_5_1",
+        "SynchronousBinary.Tsirelson.threshold_comparison",
+        "SynchronousBinary.Tsirelson.Five.transfer",
+        "SynchronousBinary.Tsirelson.Five.Ready.compare",
+        "SynchronousBinary.Tsirelson.Word.Shift.DiagonalAt.local_data_affine",
+        "SynchronousBinary.Tsirelson.Five.from_factor",
+        "SynchronousBinary.Tsirelson.Five.infima_of_comparison"
+      ],
+      "scope": "只要求满足正权仿射关系的五投影族可逼近。对手稿规定的两类源代数和任意非降阈值，证明式 (5.2) 的逐元比较与下确界相等。",
+      "tex": {
+        "label": "pr:threshold",
+        "file": "05_five_projections.tex",
+        "lines": [
+          36,
+          61
+        ],
+        "environment": "thm",
+        "page": 21,
+        "statement_sha256": "709f04937cd22368383459fdaf8c37d0bb2b39641236af08aeefd3e6b5a6522b"
+      },
+      "core": "TsirelsonCore.theorem_5_1"
+    },
+    {
+      "id": "7.2",
+      "page": 56,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_7_2",
+        "SynchronousBinary.Tsirelson.Binary.synchronous_game_of_separation",
+        "SynchronousBinary.Tsirelson.Binary.symmetric_off",
+        "SynchronousBinary.Tsirelson.Binary.penalize",
+        "SynchronousBinary.Tsirelson.Binary.sync_rule",
+        "SynchronousBinary.Tsirelson.Binary.finite_value",
+        "SynchronousBinary.Tsirelson.Binary.win_strict"
+      ],
+      "scope": "五问二答，独立均匀抽题。有理接受概率满足交换对称，同问时恰好接受相同答案。对全部策略证明 ωq = ωqa < ωqc < 1。",
+      "tex": {
+        "label": "cor:game",
+        "file": "07_connes_embeddability.tex",
+        "lines": [
+          110,
+          117
+        ],
+        "environment": "cor",
+        "page": 56,
+        "statement_sha256": "9cbcbcf88206c11afae3792c1be5da0e6f29a83eec6ee74fbb6b41d9f33af2c7"
+      },
+      "core": "TsirelsonCore.corollary_7_2"
+    },
+    {
+      "id": "7.5",
+      "page": 57,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.proposition_7_5",
+        "SynchronousBinary.Tsirelson.Binary.extend_strategy",
+        "SynchronousBinary.Tsirelson.Binary.Samples.gram",
+        "SynchronousBinary.Tsirelson.Binary.affine_residual",
+        "SynchronousBinary.Tsirelson.Binary.round_against",
+        "SynchronousBinary.Tsirelson.Binary.recover_qa"
+      ],
+      "scope": "有限张量积、空间张量积和近似三种模型均有双向恢复。对任意 ε ≥ 0 保持原空间、状态和所有已知测量，得到式 (7.3) 的误差界。",
+      "tex": {
+        "label": "prop:recover",
+        "file": "07_connes_embeddability.tex",
+        "lines": [
+          278,
+          299
+        ],
+        "environment": "prop",
+        "page": 57,
+        "statement_sha256": "29b13e71ee698493a0d055049d2efba8e4729cef26c84608339af2a2d1910c1e"
+      },
+      "core": "TsirelsonCore.proposition_7_5"
+    },
+    {
+      "id": "7.6",
+      "page": 58,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_7_6",
+        "SynchronousBinary.Tsirelson.Binary.spatial_witness",
+        "SynchronousBinary.Tsirelson.Binary.Tilt.impossible",
+        "SynchronousBinary.Tsirelson.Binary.FiveFrame.limit_moments",
+        "SynchronousBinary.Tsirelson.Binary.Slices.no_irrational",
+        "SynchronousBinary.Tsirelson.Binary.middle_witness",
+        "SynchronousBinary.Tsirelson.Five.obstruction",
+        "SynchronousBinary.Tsirelson.Binary.closing_witness",
+        "SynchronousBinary.Tsirelson.Binary.three_of_split"
+      ],
+      "scope": "四问二答的 Q、Qs、Qa、Qc 依次严格包含。后两重各有前三问同步且第四问不同步的见证。",
+      "tex": {
+        "label": "cor:four-binary",
+        "file": "07_connes_embeddability.tex",
+        "lines": [
+          347,
+          361
+        ],
+        "environment": "cor",
+        "page": 58,
+        "statement_sha256": "bb98b97d7b79fa10fa25e6d06844694a1a599b5e3bb424a1bc17e23172c60393"
+      },
+      "core": "TsirelsonCore.corollary_7_6"
+    },
+    {
+      "id": "7.7",
+      "page": 58,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_7_7",
+        "SynchronousBinary.Tsirelson.Binary.game_of_separation",
+        "SynchronousBinary.Tsirelson.Binary.rational_bell",
+        "SynchronousBinary.Tsirelson.Binary.q_convex",
+        "SynchronousBinary.Tsirelson.Binary.qa_compact"
+      ],
+      "scope": "用有理 Bell 泛函严格分离一个对易见证与整个 Qa。该泛函等于独立均匀抽题的胜率，十六个问题对上每个答案对的接受概率都在 (0,1)，且 ωq = ωqa < ωqc < 1。",
+      "tex": {
+        "label": "cor:four-game",
+        "file": "07_connes_embeddability.tex",
+        "lines": [
+          406,
+          412
+        ],
+        "environment": "cor",
+        "page": 58,
+        "statement_sha256": "290880fe6b139cda784e02a9cefdd44d2ffef4100d8ee28efeedeb0a204a063e"
+      },
+      "core": "TsirelsonCore.corollary_7_7"
+    }
+  ],
+  "previous": "coverage-previous.json"
+}

@@ -8,7 +8,7 @@ namespace SynchronousBinary.Six.Word
 open Front Finset
 open scoped Classical
 
-theorem finite_path_comparison (eq : qa (Fin 6)=qc (Fin 6)) (S T : Finset ℕ) (J P m N : ℕ) (i₀ : S) (j₀ : T)
+theorem finite_path_comparison (eq : StructuredApproximation) (S T : Finset ℕ) (J P m N : ℕ) (i₀ : S) (j₀ : T)
     (js : ∀ i∈S,i≤J) (jt : ∀ j∈T,j≤P) (hm : 2≤m) (room : max J P<m^120) (size : 2*max S.card T.card+2≤m) :
     ∃ W : AlgebraicWord m (max N ((32*m^120)^2)),∀ (gap : ℕ) (holes : Finset ℕ), (∃ s : ℕ,∀ v∈holes,s ≤ v ∧ v ≤ s+W.n) →
     let D := 2*W.n; let c := D+P+1; let axis := D+J+c+gap; let u := axis+D+5; let H := W.n/2+1

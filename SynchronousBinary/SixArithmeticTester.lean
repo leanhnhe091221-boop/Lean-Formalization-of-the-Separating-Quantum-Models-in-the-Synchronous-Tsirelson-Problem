@@ -40,7 +40,7 @@ def Realized {I J : Type} [Fintype I] [Fintype J] {A : FiniteModel} (F : Resolut
       (∀ o,level P.x o=g.X F E i₀ j₀ ((P.index o).val+1)) ∧ (∀ o,P.bit o=g.B F E i₀ j₀ (P.index o).val) ∧ (P.index none).val+1=a ∧
       ∀ v a' b' c' : ℝ,0<v → v<1 → v≠1/2 → MatrixReadout P v (-(v*(1-v))*W.gamma⁻¹/d) a' b' c'
 
-theorem packed_pvm_test (eq : qa (Fin 6)=qc (Fin 6)) (hm : 2≤m) {I J : Type} [Fintype I] [Fintype J]
+theorem packed_pvm_test (eq : StructuredApproximation) (hm : 2≤m) {I J : Type} [Fintype I] [Fintype J]
     (A : FiniteModel) (F : Resolution I (Coeff A)) (E : Resolution J (Coeff A)) (i₀ : I) (j₀ : J)
     (r : J → Finset ℕ) (l : I → Finset ℕ) (mask : Finset ℕ) (c u H n : ℕ) (up : 0<u)
     (early : ∀ j,r j⊆range c) (cu : c≤u) (left : ∀ i,∀ a∈l i,c≤a ∧ a<u)

@@ -1,0 +1,42 @@
+{
+  "challenge_module": "TsirelsonCoreChallenge",
+  "solution_module": "TsirelsonCoreSolution",
+  "theorem_names": [
+    "TsirelsonCore.exact_four",
+    "TsirelsonCore.equality_le_four",
+    "TsirelsonCore.closed_iff_le_four",
+    "TsirelsonCore.nonclosure_ge_five",
+    "TsirelsonCore.separation_ge_six",
+    "TsirelsonCore.dichotomy_iff_not_E_five",
+    "TsirelsonCore.ConnesEmbeddable_approximate",
+    "TsirelsonCore.theorem_1_3",
+    "TsirelsonCore.proposition_2_1",
+    "TsirelsonCore.E_iff_eq",
+    "TsirelsonCore.E_iff_density",
+    "TsirelsonCore.lemma_3_1",
+    "TsirelsonCore.corollary_1_5_cycle",
+    "TsirelsonCore.corollary_6_2",
+    "TsirelsonCore.odd_weighted_gap",
+    "TsirelsonCore.corollary_18_1_ge_four",
+    "TsirelsonCore.lemma_17_1_vonNeumann",
+    "TsirelsonCore.spectral_test",
+    "TsirelsonCore.quadratic_spectral_infima",
+    "TsirelsonCore.not_E_five",
+    "TsirelsonCore.theorem_1_1",
+    "TsirelsonCore.theorem_1_2",
+    "TsirelsonCore.theorem_1_4",
+    "TsirelsonCore.corollary_1_5",
+    "TsirelsonCore.corollary_18_1",
+    "TsirelsonCore.theorem_5_1",
+    "TsirelsonCore.corollary_7_2",
+    "TsirelsonCore.proposition_7_5",
+    "TsirelsonCore.corollary_7_6",
+    "TsirelsonCore.corollary_7_7"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

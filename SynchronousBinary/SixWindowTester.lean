@@ -31,7 +31,7 @@ structure Realized {m N : ℕ} {W : AlgebraicWord m N} (C : Codes l r) (U : AuxL
 /-- No free geometry or mask assumptions on the period chosen by equality.
 The layout is fixed before the atlas, and the comparison is uniform in the
 threshold for the actual finite chart. -/
-theorem window_tester (eq : qa (Fin 6)=qc (Fin 6)) (U : AuxLayout l r) (C : Codes l r) (i₀ : C.S) (j₀ : C.T) {m : ℕ} (hm : 2≤m) (fit : U.Fits C m)
+theorem window_tester (eq : StructuredApproximation) (U : AuxLayout l r) (C : Codes l r) (i₀ : C.S) (j₀ : C.T) {m : ℕ} (hm : 2≤m) (fit : U.Fits C m)
     (size : 2*max C.S.card C.T.card+2≤m) (N period : ℕ) : ∃ W : AlgebraicWord m (max N ((32*m^120)^2)),∃ A : Atlas W C.S C.T,
     period<A.k ∧ A.J=C.leftMax ∧ A.P=C.rightMax ∧ A.c=C.cut A.D ∧ A.axis=C.axis A.D ∧ A.Bands (2*m) ∧
      ∀ (B : FiniteModel) (F : Resolution C.S (Coeff B)) (E : Resolution C.T (Coeff B)) (δ : ℝ),0<δ → Nonempty (Realized C U A i₀ j₀ B F E δ) := by

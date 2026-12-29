@@ -59,15 +59,26 @@ structure Tester (N : FiniteModel) (P : Fin 5 → Coeff N) (γ r d t α v u κ a
   affine : verticalAffine γ r (biased (Q 0) (Q 1) d) (biased (Q 2) (Q 3) t) (Q 4) = -(biased (Q 0) (Q 1) d)⁻
   test : (N.trace (pencil 1 P γ r d t v u κ a b)⁺).re ≤ (τ (pencil 1 Q γ r d t v u κ a b)⁺).re
 
-theorem frame_test (eq : qa (Fin 6)=qc (Fin 6)) (N : FiniteModel) (P : Fin 5 → Coeff N)
-    (hp : ∀ i,IsStarProjection (P i)) (γ r d t α v u κ a b : ℝ) (g1 : 1<γ) (r0 : 0<r) (t0 : 0<t) (td : t<d) (d1 : d<1) (a0 : 0≤α)
+/-- Only the clock rows with this common negative part need approximation. -/
+def StructuredApproximation : Prop :=
+  ∀ (N : FiniteModel) (P : Fin 5 → Coeff N), (∀ i, IsStarProjection (P i)) →
+    ∀ γ r d t : ℝ, 1 < γ → 0 < r → r < 1 → 0 < t → t < d → d < 1 →
+    (biased (P 0) (P 1) d)⁻ = (biased (P 2) (P 3) t)⁻ →
+    verticalAffine γ r (biased (P 0) (P 1) d) (biased (P 2) (P 3) t) (P 4) =
+      -(biased (P 0) (P 1) d)⁻ →
+    ∀ R, IsStarProjection R → MatrixApproximable
+      (fun i j => (N.trace (Fin.snoc P R i * Fin.snoc P R j)).re)
+
+theorem frame_test (eq : StructuredApproximation) (N : FiniteModel) (P : Fin 5 → Coeff N)
+    (hp : ∀ i,IsStarProjection (P i)) (γ r d t α v u κ a b : ℝ) (g1 : 1<γ) (r0 : 0<r) (r1 : r<1) (t0 : 0<t) (td : t<d) (d1 : d<1) (a0 : 0≤α)
     (s₀ : (N.trace (P 0+P 1-1)).re=0) (s₁ : (N.trace (P 2+P 3-1)).re=0)
     (m₀ : (N.trace (P 0-P 1)).re=α) (m₁ : (N.trace (P 2-P 3)).re=α)
     (neg : (biased (P 0) (P 1) d)⁻=(biased (P 2) (P 3) t)⁻)
     (aff : verticalAffine γ r (biased (P 0) (P 1) d) (biased (P 2) (P 3) t) (P 4) = -(biased (P 0) (P 1) d)⁻) :
     Nonempty (Tester N P γ r d t α v u κ a b) := by
   let w := pencil intercept variableRow γ r d t v u κ a b
-  obtain ⟨dims,hd,M,τ,Φ,Q,fac,dif,hτ,tr,faith,norm,pres,hQ,matchQ,test⟩ := five_projection_test_in_ultraproduct eq N.algebra N.trace N.normalized N.cyclic P hp w.1 w.2
+  obtain ⟨dims,hd,M,τ,Φ,Q,fac,dif,hτ,tr,faith,norm,pres,hQ,matchQ,test⟩ := five_projection_test_in_ultraproduct N.algebra N.trace N.normalized N.cyclic P hp w.1 w.2
+    (eq N P hp γ r d t g1 r0 r1 t0 td d1 neg aff)
   have unit : N.trace 1=τ 1 := N.normalized.trans hτ.symm
   have hdg (i) : τ (Q i)=N.trace (P i) := by simpa only [(hQ i).isIdempotentElem.eq,(hp i).isIdempotentElem.eq] using matchQ i i
   have sum (i j) : τ (Q i+Q j-1)=N.trace (P i+P j-1) := by rw [map_sub,map_sub,map_add,map_add,hdg,hdg,unit]
@@ -82,10 +93,10 @@ theorem frame_test (eq : qa (Fin 6)=qc (Fin 6)) (N : FiniteModel) (P : Fin 5 →
 /-- Assuming equality at six, each concrete finite-level path gives the
 manuscript's two shifted source pairs, fifth digit, and a tested competitor in a
 matrix tracial ultraproduct with the full five-row geometry. -/
-theorem tested_source_clock (eq : qa (Fin 6)=qc (Fin 6)) {I : Type} [Fintype I] [DecidableEq I]
+theorem tested_source_clock (eq : StructuredApproximation) {I : Type} [Fintype I] [DecidableEq I]
     (N : FiniteModel) (π : Option I ≃ Option I) (x : I → Coeff N) (bit : Option I → Coeff N) (hp : ∀ i,0≤x i)
     (hs : ∀ i,(spectrum ℝ (x i)).Finite) (hb : ∀ i,IsStarProjection (bit i)) (γ r d t v u κ a b : ℝ)
-    (g1 : 1<γ) (r0 : 0<r) (t0 : 0<t) (td : t<d) (d1 : d<1) (rng : ∀ i s,s∈spectrum ℝ (x i) → d≤s ∧ s≤1)
+    (g1 : 1<γ) (r0 : 0<r) (r1 : r<1) (t0 : 0<t) (td : t<d) (d1 : d<1) (rng : ∀ i s,s∈spectrum ℝ (x i) → d≤s ∧ s≤1)
     (rec : ∀ h,level x (π.symm h)=γ • level x h-r • bit h) :
     ∃ (M : FiniteModel) (φ : Matrix (Site I) (Site I) (Coeff N) →⋆ₐ[ℂ] Coeff M) (P : Fin 5 → Coeff M),
       (∀ z,(M.trace (φ z)).re=ampTrace N.trace z) ∧ P 4=φ (horizontal bit) ∧
@@ -95,6 +106,6 @@ theorem tested_source_clock (eq : qa (Fin 6)=qc (Fin 6)) {I : Type} [Fintype I] 
       (biased (P 0) (P 1) d)⁻=φ (vertical x) ∧ (biased (P 2) (P 3) t)⁻=φ (vertical x) ∧
       Nonempty (Tester M P γ r d t (Fintype.card (Site I):ℝ)⁻¹ v u κ a b) := by
   obtain ⟨M,φ,P,hφ,pP,digit,c₀,c₁,s₀,s₁,m₀,m₁,e₀,e₁,n₀,n₁,aff⟩ := realize_source_clock N π x bit hp hs hb γ r d t g1 t0 td d1 rng rec
-  exact ⟨M,φ,P,hφ,digit,c₀,c₁,e₀,e₁,n₀,n₁,frame_test eq M P pP γ r d t _ v u κ a b g1 r0 t0 td d1 (by positivity) s₀ s₁ m₀ m₁ (n₀.trans n₁.symm) (n₀ ▸ aff)⟩
+  exact ⟨M,φ,P,hφ,digit,c₀,c₁,e₀,e₁,n₀,n₁,frame_test eq M P pP γ r d t _ v u κ a b g1 r0 r1 t0 td d1 (by positivity) s₀ s₁ m₀ m₁ (n₀.trans n₁.symm) (n₀ ▸ aff)⟩
 
 end SynchronousBinary.Six.Front

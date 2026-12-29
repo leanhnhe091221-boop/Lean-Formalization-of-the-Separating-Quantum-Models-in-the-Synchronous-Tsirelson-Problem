@@ -39,7 +39,7 @@ end Scaled
 
 /-- A positive-length clock with no ties already obeys the full finite
 matrix comparison if the six-question correlation sets coincide. -/
-theorem separated_clock (eq : qa (Fin 6)=qc (Fin 6)) (a α u : I→ℝ) (b β v : J→ℝ) (ap : ∀ i,0<a i) (bp : ∀ j,0<b j) (ai : Function.Injective a) (bi : Function.Injective b)
+theorem separated_clock (eq : StructuredApproximation) (a α u : I→ℝ) (b β v : J→ℝ) (ap : ∀ i,0<a i) (bp : ∀ j,0<b j) (ai : Function.Injective a) (bi : Function.Injective b)
     (B : FiniteModel) (F : Resolution I (Coeff B)) (E : Resolution J (Coeff B)) {k : ℝ} (win : k<clockScore (realPartTrace B.trace.toLinearMap) F E a α u b β v) :
     ∃ d : ℕ,0<d ∧ ∃ (L : Resolution I (CMatrix d)) (R : Resolution J (CMatrix d)),k<clockScore (mTrace d) L R a α u b β v := by
   obtain ⟨θ,h0,hπ,irr⟩ := clock_angle

@@ -32,7 +32,16 @@ name = "FourChainSolution"
 name = "FourSolution"
 
 [[lean_lib]]
-name = "SixChallenge"
+name = "TsirelsonChallenge"
 
 [[lean_lib]]
-name = "SixSolution"
+name = "TsirelsonSolution"
+
+[[lean_lib]]
+name = "TsirelsonCore"
+
+[[lean_lib]]
+name = "TsirelsonCoreChallenge"
+
+[[lean_lib]]
+name = "TsirelsonCoreSolution"

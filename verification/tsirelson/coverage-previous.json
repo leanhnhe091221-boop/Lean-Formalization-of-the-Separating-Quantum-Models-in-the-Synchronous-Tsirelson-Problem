@@ -1,0 +1,689 @@
+{
+  "source": "Synchronous_Tsirelson.pdf",
+  "sha256": "36252dfd18325998d5c8bab98bce8d7a57871042506fd0073e8ed0107a9b16f5",
+  "manuscript_date": "2026-12-28",
+  "complete": true,
+  "results": [
+    {
+      "id": "1.1",
+      "page": 1,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.theorem_1_1",
+        "SynchronousBinary.Tsirelson.not_E_five",
+        "SynchronousBinary.Tsirelson.factor_five_tests",
+        "SynchronousBinary.Tsirelson.equality_le_four",
+        "SynchronousBinary.Tsirelson.nonclosure_ge_five"
+      ],
+      "scope": "同步二输出相关集合在一至四问时三者相等，五问起两重包含均严格。已由因子上的五投影测试推出 ¬ E₅。"
+    },
+    {
+      "id": "1.2",
+      "page": 2,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.theorem_1_2",
+        "SynchronousBinary.Tsirelson.theorem_1_2_of_factor_tests",
+        "SynchronousBinary.Tsirelson.factor_five_tests",
+        "SynchronousBinary.Tsirelson.four_pairwise_tests"
+      ],
+      "scope": "对可分预对偶、带忠实正规迹态的有限冯诺依曼代数，Connes 可嵌入性等价于每次矩阵放大中五投影的两两乘积迹均可任意逼近。四投影总可逼近。"
+    },
+    {
+      "id": "1.3",
+      "page": 2,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.theorem_1_3",
+        "SynchronousBinary.Tsirelson.extreme_radii"
+      ],
+      "scope": "所有极点均有单个矩阵代数实现。非平衡情形给出两类边缘模式、最小维数 1/‖t − h‖₂ 及整除性。平衡情形给出至少三条无向直线的平面 Gram 判据及最小维数二。"
+    },
+    {
+      "id": "1.4",
+      "page": 3,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.theorem_1_4",
+        "SynchronousBinary.Tsirelson.cycle_of_E_five",
+        "SynchronousBinary.Tsirelson.cycle_infima_iff",
+        "SynchronousBinary.Tsirelson.corollary_6_2"
+      ],
+      "scope": "由 E₅ 推出五个给定律下式 (1.1) 的两个下确界相等，再推出每个正整数 n 的 Eₙ。五环逐元比较与下确界相等双向等价。"
+    },
+    {
+      "id": "1.5",
+      "page": 3,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_1_5",
+        "SynchronousBinary.Tsirelson.rational_separation_iff",
+        "SynchronousBinary.Tsirelson.five_gap_iff"
+      ],
+      "scope": "证明存在由十五个有理系数和正有理间距给出的五投影分离，并证明存在五个有限支撑律使式 (1.1) 有严格下确界差。"
+    },
+    {
+      "id": "2.1",
+      "page": 5,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.proposition_2_1",
+        "SynchronousBinary.Tsirelson.E_iff_eq",
+        "SynchronousBinary.Tsirelson.E_iff_density"
+      ],
+      "scope": "证明三个同步模型与相应矩集合的仿射对应、Dfin(n) 和 D(n) 的凸性、D(n) 的紧性及满矩阵实现的闭包刻画。近似模型先取有限维模型的闭包再要求同步。"
+    },
+    {
+      "id": "3.1",
+      "page": 6,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.lemma_3_1",
+        "SynchronousBinary.Tsirelson.exact_four"
+      ],
+      "scope": "四投影有限维矩的稠密性及更强的精确实现。"
+    },
+    {
+      "id": "3.2",
+      "page": 7,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.FourSubspaces.rank_radius",
+        "SynchronousBinary.Tsirelson.FourSubspaces.exists_iso",
+        "SynchronousBinary.Tsirelson.FourSubspaces.restriction_permutation"
+      ],
+      "scope": "对斜率小于二的稳定子空间系统证明秩恒等式，给出各维数相同的系统间的同构，并证明任意置换后的限制映射满射。"
+    },
+    {
+      "id": "3.3",
+      "page": 8,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.generic_stationary_stability"
+      ],
+      "scope": "给定维数上界，构造开稠密系数集。不可约驻点若四个投影的秩之和小于环境维数的两倍，则四个像空间构成稳定系统并满足式 (3.5)。"
+    },
+    {
+      "id": "3.4",
+      "page": 11,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_3_4",
+        "SynchronousBinary.Tsirelson.extreme_diagonals_not_semialgebraic"
+      ],
+      "scope": "四投影矩集合非半代数。采用多项式曲线与谱反射论证。"
+    },
+    {
+      "id": "4.1",
+      "page": 13,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Weighted.atoms_tests_iff",
+        "SynchronousBinary.Tsirelson.Weighted.transfer_iff_infima",
+        "SynchronousBinary.Tsirelson.Weighted.same_infima_iff",
+        "SynchronousBinary.Tsirelson.Weighted.cycle_infimum_iff"
+      ],
+      "scope": "用全部幂矩表示有界自伴元的律。对可实现的律，逐元比较等价于下确界相等，也等价于不存在有限支撑律的严格差。"
+    },
+    {
+      "id": "5.1",
+      "page": 13,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.pentagon_splitting",
+        "SynchronousBinary.Tsirelson.theorem_5_1_v2",
+        "SynchronousBinary.Tsirelson.LocalCycle.pair_transfers"
+      ],
+      "scope": "由五环比较推出每个正参数下式 (5.1) 的转移，含分裂、系数消元和固定代数各次放大的版本。"
+    },
+    {
+      "id": "5.2",
+      "page": 13,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.lemma_5_2",
+        "SynchronousBinary.Tsirelson.Split.Frame.correction",
+        "SynchronousBinary.Tsirelson.Split.Frame.transfer"
+      ],
+      "scope": "对一般框架证明 D 的核与正性、R 消去 s、H 与 S 正半定及转移蕴含，含矩阵极限中的共同坐标修正。"
+    },
+    {
+      "id": "6.1",
+      "page": 15,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.proposition_6_1",
+        "SynchronousBinary.Tsirelson.exact_povm_of_pair_comparison",
+        "SynchronousBinary.Tsirelson.LocalCycle.povm"
+      ],
+      "scope": "从五环比较出发，在矩阵极限中精确实现有限 POVM 的全部两两乘积复迹。另证固定代数各次放大下的矩阵逼近。"
+    },
+    {
+      "id": "6.2",
+      "page": 17,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_6_2",
+        "SynchronousBinary.Tsirelson.all_E_of_C",
+        "SynchronousBinary.Tsirelson.LocalCycle.test"
+      ],
+      "scope": "由式 (1.1) 的下确界相等推出每个正整数 n 的 Eₙ。固定代数的各次放大也有相应结论。"
+    },
+    {
+      "id": "7.1",
+      "page": 18,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Rigid.Weights.block_traces",
+        "SynchronousBinary.Tsirelson.Rigid.canonical_irred",
+        "SynchronousBinary.Tsirelson.Rigid.irreducible_unique",
+        "SynchronousBinary.Tsirelson.Rigid.hilbert_amplification",
+        "SynchronousBinary.Tsirelson.Rigid.exact_of_admissible",
+        "SynchronousBinary.Tsirelson.Rigid.exact_equal",
+        "SynchronousBinary.Tsirelson.Rigid.moving_stability"
+      ],
+      "scope": "两类实块的迹、不可约表示唯一性及任意表示的放大分解。算子范数稳定性允许权重趋于固定的容许参数。"
+    },
+    {
+      "id": "7.2",
+      "page": 19,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Physical.Generators.lemma_7_2",
+        "SynchronousBinary.Tsirelson.Response.Flow.Varying.uniform_exp_chart",
+        "SynchronousBinary.Tsirelson.Physical.Generators.varying_orbit",
+        "SynchronousBinary.Tsirelson.Physical.moving_bound"
+      ],
+      "scope": "在放大家族上构造实解析截面。每个近邻对称元组可由截面经 exp(iG) 共同共轭得到，G 与截面坐标都自伴且部分迹为零。半径及前三阶导数界对辅助代数统一，对物理参数局部统一。"
+    },
+    {
+      "id": "7.3",
+      "page": 20,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Rigid.LinearRepair.diffuse_stability",
+        "SynchronousBinary.Tsirelson.Rigid.LinearRepair.matrix_stability"
+      ],
+      "scope": "在弥散有限因子和尺寸为 d 的倍数的矩阵代数中，以和的缺陷线性控制到共同酉轨道的归一化二范数距离。"
+    },
+    {
+      "id": "8.1",
+      "page": 22,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.ScalarTrace.finite_projection_bound",
+        "SynchronousBinary.Tsirelson.ScalarTrace.extract_finite_projection",
+        "SynchronousBinary.Tsirelson.ScalarTrace.minimizing_face",
+        "SynchronousBinary.Tsirelson.ScalarTrace.tracial_face",
+        "SynchronousBinary.Tsirelson.ScalarTrace.matrix_limit_face"
+      ],
+      "scope": "证明下界和等号时的交换关系，从极小元提取顶层投影并给出反向构造。分别验证迹模型和矩阵极限模型中的可实现性等价。"
+    },
+    {
+      "id": "8.2",
+      "page": 23,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.ScalarTrace.Pure.frame_score",
+        "SynchronousBinary.Tsirelson.ScalarTrace.Pure.ell_increment",
+        "SynchronousBinary.Tsirelson.ScalarTrace.Pure.unused_label",
+        "SynchronousBinary.Tsirelson.ScalarTrace.Pure.transfer_power"
+      ],
+      "scope": "在极小面上计算纯幂路径的二次目标、公共因子 r³、线性系数增量及未使用标签的影响，给出对应的转移。"
+    },
+    {
+      "id": "9.1",
+      "page": 25,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.Physical.proposition_9_1_score",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.gapJacobian_iff",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.proposition_9_1_of_E_five",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.physical_frame",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.proposition_9_1_physical",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.physical_motion",
+        "SynchronousBinary.Tsirelson.Word.Shift.deformation_of_motion",
+        "SynchronousBinary.Tsirelson.Word.Shift.face_transfer",
+        "SynchronousBinary.Tsirelson.ScalarTrace.Pure.transport"
+      ],
+      "scope": "在 E₅ 下，从容许权重处的任意单谱正交本征基构造局部解析分支。由互异非零有序差、八个谱隙的满秩 Jacobian 和纯幂条件推出式 (9.7) 在所有迹模型中的转移，允许任意 0 < η < 8 及线性项。"
+    },
+    {
+      "id": "9.2",
+      "page": 27,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.Physical.proposition_9_2",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.charts_near_center",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.chart_arithmetic",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.SelectedPoint.transfer"
+      ],
+      "scope": "在充分大奇数维的等权对角场邻域内证明选择稠密。沿同一整数直线取无界参数，同时保证谱隙满秩、单谱及差互异、互素长度、纯幂唯一性、系数符号和两对比值的算术界。"
+    },
+    {
+      "id": "10.1",
+      "page": 28,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Word.top_positions",
+        "SynchronousBinary.Tsirelson.Word.Level.frame_position_score",
+        "SynchronousBinary.Tsirelson.Word.Level.phi_eq",
+        "SynchronousBinary.Tsirelson.Word.phi_difference"
+      ],
+      "scope": "识别顶层词，按前缀和后缀计数，得到式 (10.4) 的目标、两类二次系数和位置线性项。"
+    },
+    {
+      "id": "10.2",
+      "page": 29,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Word.PairApprox.simultaneous",
+        "SynchronousBinary.Tsirelson.Word.second_lengths"
+      ],
+      "scope": "给定误差后，对整数直线上充分大的第一参数，可同时选取任意长的互素长度和 N，使 D₀₀ 为负，式 (10.7) 的总误差受控且 D₀₀N − Dₕₕ 任意大。"
+    },
+    {
+      "id": "11.1",
+      "page": 31,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.tracial_filler",
+        "SynchronousBinary.Tsirelson.Threshold.lemma_11_1"
+      ],
+      "scope": "仅依赖范数上界选取投影数，在保迹扩张中将零迹自伴元精确写成迹为二分之一的投影减去半单位之和。"
+    },
+    {
+      "id": "11.2",
+      "page": 32,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.proposition_11_2_of_E_five",
+        "SynchronousBinary.Tsirelson.Threshold.proposition_11_2_five",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.physical_input_five",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.goodFive_of_lines"
+      ],
+      "scope": "在 E₅ 下，对式 (11.1) 的六个正参数和实对称二阶矩阵，若 tₚ = −a < 0，则对任意正整数 n、线性项及规定形式的非降阈值网格，式 (11.2) 在四个任意投影上转移。"
+    },
+    {
+      "id": "11.3",
+      "page": 33,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.lemma_11_3_of_E_five",
+        "SynchronousBinary.Tsirelson.Threshold.coeff_epsilon_expansion",
+        "SynchronousBinary.Tsirelson.Threshold.coeff_fixed"
+      ],
+      "scope": "在 E₅ 下，先统一选取 ε 的邻域，再对曲线网格证明转移。系数关于 δ 在零点解析，零点值与后选参数无关，给出首阶展开及 O(ε³ᐟ²) 余项。"
+    },
+    {
+      "id": "11.4",
+      "page": 34,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.phase_rectangle",
+        "SynchronousBinary.Tsirelson.Threshold.phase_diagonal"
+      ],
+      "scope": "证明相位几乎处处有理独立，且可微扰动下可沿递减序列逼近任意给定环面向量。另给出满足后续误差条件的共同序列。"
+    },
+    {
+      "id": "12.1",
+      "page": 35,
+      "kind": "定理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Response.Phys.theorem_12_1",
+        "SynchronousBinary.Tsirelson.Response.Phys.Section.response_dagger",
+        "SynchronousBinary.Tsirelson.Response.Phys.Section.response_independent",
+        "SynchronousBinary.Tsirelson.Response.Full.fullResponse_orbit",
+        "SynchronousBinary.Tsirelson.Response.Phys.response_row_zero",
+        "SynchronousBinary.Tsirelson.Response.Phys.response_col_zero",
+        "SynchronousBinary.Tsirelson.Response.response_unique",
+        "SynchronousBinary.Tsirelson.Response.Phys.anchor_transfers"
+      ],
+      "scope": "在 E₅ 下，设 ε 充分小且近邻驻点处的投影和具有单谱。在物理切空间上证明响应等于 L H† Lᵀ，且与截面选择无关。证明行和、列和为零，以及任意线性项下式 (12.2) 在无秩或和约束的 d 个投影上的转移。"
+    },
+    {
+      "id": "12.2",
+      "page": 35,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.GlobalCritical.lemma_12_2_arbitrary",
+        "SynchronousBinary.Tsirelson.GlobalCritical.lemma_12_2",
+        "SynchronousBinary.Tsirelson.GlobalCritical.cauchy_operator",
+        "SynchronousBinary.Tsirelson.GlobalCritical.General.coefficient_solution",
+        "SynchronousBinary.Tsirelson.GlobalCritical.local_unique",
+        "SynchronousBinary.Tsirelson.GlobalCritical.Stable.matrix",
+        "SynchronousBinary.Tsirelson.GlobalCritical.Stable.diffuse"
+      ],
+      "scope": "对固定复邻域上有界解析且在 [0,4] 上实值的 f 和小的线性、二次扰动，构造解析临界点分支，给出 O(σ) 位移、共同酉共轭下的局部唯一性及矩阵放大与弥散因子上的统一二次下界。"
+    },
+    {
+      "id": "13.1",
+      "page": 38,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Response.Phys.lemma_13_1",
+        "SynchronousBinary.Tsirelson.Response.Phys.Section.dagger_limit",
+        "SynchronousBinary.Tsirelson.Response.Phys.Section.variation_independent",
+        "SynchronousBinary.Tsirelson.Band.Contrast.hess_chain",
+        "SynchronousBinary.Tsirelson.Response.FaceTransfers.congr",
+        "SynchronousBinary.Tsirelson.Band.universalRules",
+        "SynchronousBinary.Tsirelson.Response.Phys.chain_response"
+      ],
+      "scope": "在 E₅ 下，对单谱乘子计算有限链 Hessian 在两谱投影之差上的值，得到标量和约束下的转移。同一组差分值的对称二次型可相互替换，允许任意线性项。"
+    },
+    {
+      "id": "14.1",
+      "page": 41,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Band.physical_parameters",
+        "SynchronousBinary.Tsirelson.Band.central_simple",
+        "SynchronousBinary.Tsirelson.Band.distant_simple",
+        "SynchronousBinary.Tsirelson.Band.Localized.strong"
+      ],
+      "scope": "对 d = 4m + 1 的链，在避开 −1/4 + ℤ 的中心模态及远处固定奇偶性的格点附近选择单特征值，证明相应的能量渐近式。平移补零并选定符号后特征向量在 ℓ² 中收敛，远处极限仅支撑在偶位移上。"
+    },
+    {
+      "id": "15.1",
+      "page": 42,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Band.lemma_15_1_of_E_five",
+        "SynchronousBinary.Tsirelson.Band.mixed_limits_of_E_five",
+        "SynchronousBinary.Tsirelson.Band.block_transfers_of_limits",
+        "SynchronousBinary.Tsirelson.Band.CommWindow.polar_central",
+        "SynchronousBinary.Tsirelson.Band.CommWindow.polar_cut",
+        "SynchronousBinary.Tsirelson.Band.CommWindow.polar_end"
+      ],
+      "scope": "在 E₅ 下，对选定的四个中心单特征值，利用中心、截断及末端三类系数的极限证明式 (15.3) 的分块转移。允许任意正整数 n、m，0 < γ < 1，L > 20，固定标量总和及任意线性项。"
+    },
+    {
+      "id": "15.2",
+      "page": 44,
+      "kind": "命题",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Band.proposition_15_2_of_E_five",
+        "SynchronousBinary.Tsirelson.Band.four_of_block_transfers",
+        "SynchronousBinary.Tsirelson.AppendixB.certified_modes"
+      ],
+      "scope": "在 E₅ 下，对任意迹模型的四个投影及任意线性项，构造矩阵极限中的四个投影，保持投影和的全部幂矩及其律，同时使中心二次目标值不增。"
+    },
+    {
+      "id": "16.1",
+      "page": 45,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.lemma_16_1",
+        "SynchronousBinary.Tsirelson.AppendixB.appendix_b_certificate"
+      ],
+      "scope": "从无限算子的四个中心模态得到实际乘子及其五个互异特征值。五个指定的极化值均小于 −0.067，并验证印刷数值的误差。"
+    },
+    {
+      "id": "16.2",
+      "page": 45,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.lemma_16_2",
+        "SynchronousBinary.Tsirelson.Dual.inverse_cycle_gap",
+        "SynchronousBinary.Tsirelson.not_C"
+      ],
+      "scope": "在非受限迹模型中，从五个严格负号和五环比较失效构造零和见证，对保持各自分布及零和约束的矩阵极限给出一致正间距。"
+    },
+    {
+      "id": "17.1",
+      "page": 46,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.lemma_17_1_vonNeumann",
+        "SynchronousBinary.Tsirelson.lemma_17_1_gns",
+        "SynchronousBinary.Tsirelson.connes_iff_triple",
+        "SynchronousBinary.Tsirelson.connes_iff_all_tests"
+      ],
+      "scope": "可分预对偶情形下，三阶放大中所有有限投影族的逼近推出保迹嵌入，并得到与三阶测试、所有放大测试的等价。也有迹 GNS 空间可分的版本。"
+    },
+    {
+      "id": "18.1",
+      "page": 48,
+      "kind": "推论",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.corollary_18_1",
+        "SynchronousBinary.Tsirelson.Weighted.Horn.horn_pair",
+        "SynchronousBinary.Tsirelson.Weighted.Horn.exchange",
+        "SynchronousBinary.Tsirelson.Weighted.Horn.grid_approx",
+        "SynchronousBinary.Tsirelson.Weighted.Horn.transpose_twice",
+        "SynchronousBinary.Tsirelson.odd_weighted_gap"
+      ],
+      "scope": "对各顶点任意给定的紧支撑概率律，正权环的两种下确界总是相等当且仅当环长为三或偶数。其余环均有有限支撑的严格差。三角形所需的两变量及其和的矩阵逼近已通过两次谱网格转置直接证明。"
+    },
+    {
+      "id": "A.1",
+      "page": 49,
+      "kind": "引理",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.AppendixA.eventual_gap_rank",
+        "SynchronousBinary.Tsirelson.AppendixA.FullRank.determinant",
+        "SynchronousBinary.Tsirelson.AppendixA.eventual_diagonal_charts"
+      ],
+      "scope": "在充分大的奇数维及一般参数下，任一根与其余八个不同根所成的八个谱隙的导数矩阵行列式非零。"
+    }
+  ],
+  "supplement": [
+    {
+      "id": "4.2",
+      "page": 11,
+      "kind": "节",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Restricted.test_iff_amplificationTest",
+        "SynchronousBinary.Tsirelson.Restricted.InClass.amp",
+        "SynchronousBinary.Tsirelson.Restricted.InClass.ultraproduct",
+        "SynchronousBinary.Tsirelson.Restricted.InClass.corner",
+        "SynchronousBinary.Tsirelson.Restricted.InClass.diffuse_extension",
+        "SynchronousBinary.Tsirelson.Restricted.matrixLimit_mem"
+      ],
+      "scope": "固定因子的放大超积类包含矩阵极限，允许有限放大、再次取超积、取非零角落及弥散因子扩张。类中的投影测试等价于每个放大中的测试。"
+    },
+    {
+      "id": "5.1-score",
+      "page": 13,
+      "kind": "式",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.pair_infimum_gap"
+      ],
+      "scope": "对某个正参数，式 (5.1) 在有限支撑律上有严格下确界差。式 (1.1) 的五环结论另见推论 1.5。"
+    },
+    {
+      "id": "9.12",
+      "page": 26,
+      "kind": "式",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Word.Rotation.formula_9_12",
+        "SynchronousBinary.Tsirelson.Word.Rotation.N_base",
+        "SynchronousBinary.Tsirelson.Word.rotation_affine_local",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.N_deriv",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.directions_of_rotations"
+      ],
+      "scope": "计算基点处的极化系数及三个方向的一阶变化。证明移动正交基的导数项相消，并从实际旋转得到用于阈值构造的系数方向。"
+    },
+    {
+      "id": "10.4",
+      "page": 30,
+      "kind": "节",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.ScalarTrace.Reduction.second_transfer",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.ChartRule.lines",
+        "SynchronousBinary.Tsirelson.Word.Force.position_transfer_tested",
+        "SynchronousBinary.Tsirelson.Word.Force.position_transfer_general",
+        "SynchronousBinary.Tsirelson.Word.Force.position_transfer"
+      ],
+      "scope": "由第二次纯幂选择和位置计数得到式 (10.9) 的投影转移，保留标量和、指定的零投影和式 (10.10) 的线性项增量。给出 E₅ 下的一般版本及放大测试版本。"
+    },
+    {
+      "id": "11.6",
+      "page": 34,
+      "kind": "式",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.euler_identity",
+        "SynchronousBinary.Tsirelson.Threshold.euler_uniform",
+        "SynchronousBinary.Tsirelson.SmoothTrace.integral_decomposition",
+        "SynchronousBinary.Tsirelson.SmoothTrace.primitive_derivative",
+        "SynchronousBinary.Tsirelson.Response.wave_lipschitz",
+        "SynchronousBinary.Tsirelson.Response.wave_corner"
+      ],
+      "scope": "对整个区间 [0,4] 证明曲线网格的 Euler 求和公式，余项绝对值至多 βδ³/6。给出光滑原函数、周期项的 Lipschitz 界及整数相位处的局部估计。"
+    },
+    {
+      "id": "12.6",
+      "page": 37,
+      "kind": "式",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.GlobalCritical.smooth_comparison",
+        "SynchronousBinary.Tsirelson.Response.Lift.trial_square",
+        "SynchronousBinary.Tsirelson.Response.Lift.trial_mixed",
+        "SynchronousBinary.Tsirelson.Response.Lift.TrialEstimate.ofPhysical",
+        "SynchronousBinary.Tsirelson.Response.Lift.LowerEstimate.bound",
+        "SynchronousBinary.Tsirelson.Response.Lift.UpperEstimate.bound"
+      ],
+      "scope": "由有界切向量构造试探投影，证明二阶比较。竞争投影的缩放位移只需二范数界。给出放大后 Hessian 的二次项、混合项及相应误差。"
+    },
+    {
+      "id": "16.3",
+      "page": 45,
+      "kind": "节",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.cycle_of_E_five",
+        "SynchronousBinary.Tsirelson.Band.proposition_15_2_of_E_five",
+        "SynchronousBinary.Tsirelson.Dual.Clusters.physical_cluster_variation",
+        "SynchronousBinary.Tsirelson.Response.extract_competitor",
+        "SynchronousBinary.Tsirelson.cycle_of_variation",
+        "SynchronousBinary.Tsirelson.factor_cycle_of_mixed_limits"
+      ],
+      "scope": "由 E₅ 得到命题 15.2 的保律比较。利用已认证的中心系数、谱簇排序与二阶变分，证明五环逐元比较。另给出固定因子的放大版本。"
+    },
+    {
+      "id": "18.2",
+      "page": 48,
+      "kind": "节",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.spectral_test",
+        "SynchronousBinary.Tsirelson.quadratic_spectral_infima",
+        "SynchronousBinary.Tsirelson.spectral_gap_degree"
+      ],
+      "scope": "四投影谱测试存在严格分离两下确界的有理多项式和十个有理系数。次数至多二时下确界相同，因此分离多项式至少三次。"
+    },
+    {
+      "id": "A.2",
+      "page": 50,
+      "kind": "附录",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.Physical.generic_input",
+        "SynchronousBinary.Tsirelson.AppendixA.InverseChart.relative_normalized",
+        "SynchronousBinary.Tsirelson.AppendixA.InverseChart.unused_equal",
+        "SynchronousBinary.Tsirelson.AppendixA.InverseChart.unused_degree",
+        "SynchronousBinary.Tsirelson.AppendixA.InverseChart.ratio_degree"
+      ],
+      "scope": "在谱隙逆映射的一般点，证明归一化系数与剩余谱隙的代数性、剩余谱隙的有理线性关系只能有相等系数，以及两类有理恒等式的分母次数下界。"
+    },
+    {
+      "id": "A.3",
+      "page": 51,
+      "kind": "附录",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.Threshold.Physical.analytic_chart",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.scale_chart",
+        "SynchronousBinary.Tsirelson.Word.GapChart.of_generic",
+        "SynchronousBinary.Tsirelson.Word.GapChart.AlgebraicData.specializes",
+        "SynchronousBinary.Tsirelson.Word.GapChart.AlgebraicData.dense_selection",
+        "SynchronousBinary.Tsirelson.Threshold.Physical.chart_arithmetic"
+      ],
+      "scope": "由物理系数的解析性、齐次性和一般点上的代数条件构造整数直线特化，同时控制未选谱隙与两对系数比值，得到命题 9.2 所需的互素长度选择。"
+    },
+    {
+      "id": "B.1",
+      "page": 53,
+      "kind": "附录",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.AppendixB.residual_certificates",
+        "SynchronousBinary.Tsirelson.AppendixB.seed_index",
+        "SynchronousBinary.Tsirelson.AppendixB.certified_modes"
+      ],
+      "scope": "验证四组有理残差与惯性数据，得到四个无限维单特征值及半径 1/20 区间内的唯一性。选定符号后单位特征向量与试探向量的 ℓ² 距离小于 10⁻²⁵。"
+    },
+    {
+      "id": "B.2",
+      "page": 54,
+      "kind": "附录",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.AppendixB.rawForm_expansion",
+        "SynchronousBinary.Tsirelson.AppendixB.centralForm_lipschitz",
+        "SynchronousBinary.Tsirelson.AppendixB.finite_central_box",
+        "SynchronousBinary.Tsirelson.AppendixB.central_box",
+        "SynchronousBinary.Tsirelson.AppendixB.central_enclosure"
+      ],
+      "scope": "展开式 (15.2) 的配对、两条斜带和迹项。对补零试探向量精确计算六个非对角系数，再用向量误差界得到实际中心系数的区间。"
+    },
+    {
+      "id": "B.3",
+      "page": 54,
+      "kind": "附录",
+      "status": "已证",
+      "theorems": [
+        "SynchronousBinary.Tsirelson.AppendixB.roots_exist",
+        "SynchronousBinary.Tsirelson.AppendixB.finite_sign_test",
+        "SynchronousBinary.Tsirelson.AppendixB.appendix_b_certificate",
+        "SynchronousBinary.Tsirelson.lemma_16_1"
+      ],
+      "scope": "由同一组中心模态和系数区间认证五个互异实根及五个小于 −0.067 的极化值，验证其相反数与印刷值之差小于 10⁻⁶。"
+    }
+  ]
+}

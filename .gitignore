@@ -19,3 +19,5 @@ verification/controls/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+# Distribution archives created by verification/tsirelson/package.py
+/output/

@@ -11,7 +11,7 @@ open scoped Topology
 variable {I : Type} [Fintype I] [DecidableEq I] {N M : FiniteModel} {γ r d v u κ a b : ℝ}
 variable {φ : Matrix (Site I) (Site I) (Coeff N) →⋆ₐ[ℂ] Coeff M} {π : Option I ≃ Option I} {x : I → Coeff N} {bit : Option I → Coeff N}
 
-theorem SourceClock.test_sequence (A : SourceClock φ π x bit γ r d) (eq : qa (Fin 6)=qc (Fin 6))
+theorem SourceClock.test_sequence (A : SourceClock φ π x bit γ r d) (eq : StructuredApproximation)
     (ht : ∀ z,(M.trace (φ z)).re=ampTrace N.trace z) (hp : ∀ i,0≤x i) (hs : ∀ i,(spectrum ℝ (x i)).Finite) (bp : ∀ i,IsStarProjection (bit i))
     (cm : ∀ o,Commute (level x o) (bit o)) (hg : 1<γ) (hr : 0<r) (r1 : r<1) (d0 : 0<d) (d1 : d<1) (rng : ∀ i s,s∈spectrum ℝ (x i) → d≤s ∧ s≤1)
     (rec : ∀ o,level x (π.symm o)=γ • level x o-r • bit o) (v0 : 0<v) (v1 : v<1) (choice : u*d= -(v*(1-v))*γ⁻¹) :

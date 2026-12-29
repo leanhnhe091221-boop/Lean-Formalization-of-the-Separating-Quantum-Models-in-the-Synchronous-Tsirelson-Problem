@@ -1,0 +1,17 @@
+{
+  "challenge_module": "TsirelsonCoreChallenge",
+  "solution_module": "TsirelsonCoreSolution",
+  "theorem_names": [
+    "TsirelsonCore.theorem_5_1",
+    "TsirelsonCore.corollary_7_2",
+    "TsirelsonCore.proposition_7_5",
+    "TsirelsonCore.corollary_7_6",
+    "TsirelsonCore.corollary_7_7"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

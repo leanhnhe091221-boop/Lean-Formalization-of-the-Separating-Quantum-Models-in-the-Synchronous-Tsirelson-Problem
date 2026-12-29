@@ -13,8 +13,14 @@ checkout was clean when inspected. The toolchain pins were changed to Lean
 vendored `../lean4export` directory. No comparison, axiom traversal, export,
 or kernel replay logic was changed.
 
-`check.sh` uses upstream's macOS development runner. This runner executes the
-reviewed local source without Landrun isolation. `comparator_controls.py`
-checks acceptance of a correct proof and rejection of a statement mismatch
-and an unproved solution. These controls do not establish mathematical
-coverage of the paper; see `verification/coverage.json`.
+The Linux standalone checks use the external [Landrun binary](https://github.com/Zouuup/landrun/releases/tag/v0.2.0).
+The v3 verification machine reported Landlock ABI 3. The vendored Comparator
+requests best-effort restrictions. The newer network and IPC restrictions
+are unavailable at ABI 3. The upstream development runner selected on macOS
+does not provide Landrun isolation.
+
+[Standalone controls](../verification/tsirelson/controls.py) exercise a valid
+proof, a changed statement, a missing proof and a new axiom. The controls
+are separate from [the statement map](../verification/tsirelson/INDEX.md).
+The [manuscript PDF](../docs/paper_tsirelson.pdf) is included. The v3 TeX
+source archive and the standalone Linux Landrun binary are not bundled.

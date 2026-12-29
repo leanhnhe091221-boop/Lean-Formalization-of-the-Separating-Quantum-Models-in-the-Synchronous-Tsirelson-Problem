@@ -13,7 +13,7 @@ open scoped Real Topology CStarAlgebra ComplexOrder MatrixOrder Matrix.Norms.L2O
 
 /-- The six-row hypothesis transfers *all* clock scores, including data with
 coincident limiting lengths. The perturbations are uniform in the competitor. -/
-theorem clock_transfer (eq : qa (Fin 6)=qc (Fin 6)) : ClockComparison := by
+theorem structured_clock_transfer (eq : StructuredApproximation) : ClockComparison := by
   intro I J _ _ _ _ a α u b β v ap bp B F E k win
   obtain ⟨f,fi,fa,fl⟩ := distinct_approximants a
   obtain ⟨g,gi,gb,gl⟩ := distinct_approximants b
@@ -33,6 +33,19 @@ theorem clock_transfer (eq : qa (Fin 6)=qc (Fin 6)) : ClockComparison := by
   change clockScore (realPartTrace (matrixState (d n)).toLinearMap) (L n) (R n) (f (z n)) α u (g (z n)) β v-clockScore (realPartTrace (matrixState (d n)).toLinearMap) (L n) (R n) a α u b β v<t-k at hn
   rw [matrixState_real] at hn
   exact ⟨d n,pos n,L n,R n,by linarith only [hn,gt n]⟩
+
+theorem no_structured_approximation : ¬ StructuredApproximation :=
+  fun h => not_clockComparison (structured_clock_transfer h)
+
+theorem clock_transfer (eq : qa (Fin 6) = qc (Fin 6)) : ClockComparison := by
+  apply structured_clock_transfer
+  intro N P hp γ r d t _ _ _ _ _ _ _ _ R hR
+  apply (equality_iff_all_moments _).mp eq
+  have hX (i : Fin 6) : IsStarProjection (Fin.snoc (α:=fun _ => Coeff N) P R i) := by
+    refine Fin.lastCases ?_ (fun j => ?_) i
+    · simpa only [Fin.snoc_last] using hR
+    · simpa only [Fin.snoc_castSucc] using hp j
+  exact ⟨(cstar_normal_tracial_realization N.trace N.normalized N.cyclic _ hX).choose⟩
 
 /-- Strict containment with no transfer premise. -/
 theorem six_strict : qa (Fin 6) ⊂ qc (Fin 6) := six_strict_of_clock_transfer clock_transfer

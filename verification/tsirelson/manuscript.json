@@ -1,0 +1,63 @@
+{
+  "source": "Synchronous_Tsirelson_v3_source.zip",
+  "sha256": "44698d84956074e24e01aad9d2c9f6de5eefa59eed885e553352fa61ccf817ab",
+  "manuscript_date": "2026-12-29",
+  "scope": "The five requested v3 results",
+  "labels": {
+    "5.1": {
+      "label": "pr:threshold",
+      "file": "05_five_projections.tex",
+      "lines": [
+        36,
+        61
+      ],
+      "environment": "thm",
+      "page": 21,
+      "statement_sha256": "709f04937cd22368383459fdaf8c37d0bb2b39641236af08aeefd3e6b5a6522b"
+    },
+    "7.2": {
+      "label": "cor:game",
+      "file": "07_connes_embeddability.tex",
+      "lines": [
+        110,
+        117
+      ],
+      "environment": "cor",
+      "page": 56,
+      "statement_sha256": "9cbcbcf88206c11afae3792c1be5da0e6f29a83eec6ee74fbb6b41d9f33af2c7"
+    },
+    "7.5": {
+      "label": "prop:recover",
+      "file": "07_connes_embeddability.tex",
+      "lines": [
+        278,
+        299
+      ],
+      "environment": "prop",
+      "page": 57,
+      "statement_sha256": "29b13e71ee698493a0d055049d2efba8e4729cef26c84608339af2a2d1910c1e"
+    },
+    "7.6": {
+      "label": "cor:four-binary",
+      "file": "07_connes_embeddability.tex",
+      "lines": [
+        347,
+        361
+      ],
+      "environment": "cor",
+      "page": 58,
+      "statement_sha256": "bb98b97d7b79fa10fa25e6d06844694a1a599b5e3bb424a1bc17e23172c60393"
+    },
+    "7.7": {
+      "label": "cor:four-game",
+      "file": "07_connes_embeddability.tex",
+      "lines": [
+        406,
+        412
+      ],
+      "environment": "cor",
+      "page": 58,
+      "statement_sha256": "290880fe6b139cda784e02a9cefdd44d2ffef4100d8ee28efeedeb0a204a063e"
+    }
+  }
+}

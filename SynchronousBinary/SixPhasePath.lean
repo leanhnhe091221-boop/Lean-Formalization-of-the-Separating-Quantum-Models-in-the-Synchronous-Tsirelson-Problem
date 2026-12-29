@@ -40,7 +40,7 @@ variable {φ : Matrix (Site I) (Site I) (Coeff N) →⋆ₐ[ℂ] Coeff A} {π : 
 /-- Direct source-to-matrix comparison. In addition to exact measurements and
 digit commutation, the very same tuple compares the doubly compressed positive
 parts whenever its phases (and those of the source) have been identified. -/
-theorem SourceClock.phase_path_comparison (S : SourceClock φ π x bit γ r d) (eq : qa (Fin 6)=qc (Fin 6))
+theorem SourceClock.phase_path_comparison (S : SourceClock φ π x bit γ r d) (eq : StructuredApproximation)
     (ht : ∀ z,(A.trace (φ z)).re=ampTrace N.trace z) (hp : ∀ i,0≤x i) (hs : ∀ i,(spectrum ℝ (x i)).Finite) (bp : ∀ i,IsStarProjection (bit i))
     (cm : ∀ o,Commute (level x o) (bit o)) (hg : 1<γ) (hr : 0<r) (r1 : r<1) (d0 : 0<d) (d1 : d<1) (rng : ∀ i s,s∈spectrum ℝ (x i) → d≤s ∧ s≤1)
     (rec : ∀ o,level x (π.symm o)=γ • level x o-r • bit o) (v0 : 0<v) (v1 : v<1) (half : v≠1/2) (choice : u*d= -(v*(1-v))*γ⁻¹) (a b c : ℝ) :

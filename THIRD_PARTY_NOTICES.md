@@ -1,5 +1,11 @@
 # Sources and third-party notices
 
+## Scope of the MIT license
+
+The [MIT license](LICENSE) covers this project's original software and
+accompanying documentation. It does not grant rights in the manuscript PDF,
+the upstream material identified below or the bundled verification tools.
+
 ## Referenced formalization
 
 This project includes proof code adapted from
@@ -28,13 +34,18 @@ are retained.
 The toolchain and local dependency adjustments are documented in
 [tools/PROVENANCE.md](tools/PROVENANCE.md). Upstream files and notices are preserved.
 
-## Papers and dependencies
+## Paper and dependencies
 
-The [four/eight paper](docs/paper_four_eight.pdf) and the [six-question paper](docs/paper_six.pdf)
-are included as PDFs. No new license is assigned to either paper.
-[verification/source-sha256.json](verification/source-sha256.json) records the
-historical source hashes for the first paper. Its [source inventory](docs/coverage.md)
-links to the corresponding revision.
+The [manuscript PDF](docs/paper_tsirelson.pdf) accompanies the
+[English](docs/correspondence-tsirelson.md) and [Chinese](docs/correspondence-tsirelson.zh.md)
+correspondence tables. The [coverage report](verification/tsirelson/INDEX.md)
+identifies the separate v3 TeX source archive by its SHA-256. That archive is
+not bundled.
+
+The first strict inclusion in Corollary 7.6 uses the two-test construction
+of Salman Beigi, [Separation of quantum, spatial quantum, and approximate quantum correlations](https://doi.org/10.22331/q-2021-01-28-389),
+Quantum 5 (2021), 389, §3. The Lean proof develops its own state-vector
+identities and finite-dimensional obstruction.
 
 Lean, mathlib and its transitive dependencies are obtained separately at the
 pinned revisions. They retain their respective upstream licenses and are not

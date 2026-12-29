@@ -14,7 +14,7 @@ open scoped ComplexOrder CStarAlgebra Classical
 /-- The finite scalar clock code and the actual source-to-matrix six-row test.
 This does not identify the operator-valued transition labels in the recovered
 root corner, nor does it assume a path-to-integral comparison. -/
-theorem two_pvm_clock_test (eq : qa (Fin 6)=qc (Fin 6)) (S T : Finset ℕ) (J P m N : ℕ) (i₀ : S) (j₀ : T)
+theorem two_pvm_clock_test (eq : StructuredApproximation) (S T : Finset ℕ) (J P m N : ℕ) (i₀ : S) (j₀ : T)
     (js : ∀ i∈S,i≤J) (jt : ∀ j∈T,j≤P) (hm : 2≤m) (room : max J P<m^120) (size : 2*max S.card T.card+2≤m) :
     ∃ W : AlgebraicWord m (max N ((32*m^120)^2)),∀ (gap : ℕ) (omitted : Finset ℕ), (∃ b : ℕ,∀ v∈omitted,b ≤ v ∧ v ≤ b+W.n) →
     let D := 2*W.n; let h := m^120; let c := D+P+1; let axis := D+J+c+gap; let u := axis+D+5; let H := W.n/2+1

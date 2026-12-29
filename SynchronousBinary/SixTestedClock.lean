@@ -36,7 +36,7 @@ theorem SourceClock.digit_commutes (A : SourceClock φ π x bit γ r d) (cm : �
 /-- Start with six-question equality, not an assumed comparison of cubic
 scores. The source clock does not depend on t. The *same* matrix tuple matches
 its inverse measurements, has O(t) penalty and achieves its cubic score up to O(t). -/
-theorem SourceClock.test_at_scale (A : SourceClock φ π x bit γ r d) (eq : qa (Fin 6)=qc (Fin 6))
+theorem SourceClock.test_at_scale (A : SourceClock φ π x bit γ r d) (eq : StructuredApproximation)
     (ht : ∀ z,(M.trace (φ z)).re=ampTrace N.trace z) (hp : ∀ i,0≤x i) (hs : ∀ i,(spectrum ℝ (x i)).Finite) (bp : ∀ i,IsStarProjection (bit i))
     (cm : ∀ o,Commute (level x o) (bit o)) (hg : 1<γ) (hr : 0<r) (r1 : r<1) (d1 : d<1) (rng : ∀ i s,s∈spectrum ℝ (x i) → d≤s ∧ s≤1)
     (rec : ∀ o,level x (π.symm o)=γ • level x o-r • bit o) {t : ℝ} (t0 : 0<t) (td : t<d)
@@ -49,7 +49,7 @@ theorem SourceClock.test_at_scale (A : SourceClock φ π x bit γ r d) (eq : qa 
   obtain ⟨R,e,g⟩ := A.G.realizeRows M.cyclic P pP t0 td d1 (A.digit.trans digit.symm) (A.base.trans e₀.symm) (A.next.trans e₁.symm) (A.vert.trans n₀.symm) (A.vert.trans n₁.symm)
     (by rw [A.vert,aff]) (by rw [c₀]; exact A.polar₀ _ _ _ (pos d)) (by rw [c₁]; exact A.polar₁ _ _ _ (pos t))
   let α := (Fintype.card (Site I):ℝ)⁻¹
-  obtain ⟨T⟩ := frame_test eq M P pP γ r d t α v u κ a b hg hr t0 td d1 (by dsimp [α]; positivity) s₀ s₁ m₀ m₁ (n₀.trans n₁.symm) (n₀ ▸ aff)
+  obtain ⟨T⟩ := frame_test eq M P pP γ r d t α v u κ a b hg hr r1 t0 td d1 (by dsimp [α]; positivity) s₀ s₁ m₀ m₁ (n₀.trans n₁.symm) (n₀ ▸ aff)
   let S : Rows T.M T.τ γ r d t α := ⟨T.Q,T.projection,T.frame,T.affine⟩
   let C : MatrixClock γ r d α := ⟨T.dims,T.hd,T.M,T.τ,T.quotient,T.preserves,T.unit,T.tr,T.faithful,S.geometry⟩
   have matchQ (i j) : M.trace (R.Q i*R.Q j)=T.τ (S.Q i*S.Q j) := by rw [e]; exact (T.matched i j).symm

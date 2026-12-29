@@ -22,7 +22,7 @@ structure Frame (C : Codes l r) (U : AuxLayout l r) (i₀ : C.S) (j₀ : C.T) (B
   bands : A.Bands (2*m)
   R : Realized C U A i₀ j₀ B F E (1/(m:ℝ))
 
-lemma exists_frames (eq : qa (Fin 6)=qc (Fin 6)) (C : Codes l r) (U : AuxLayout l r) (i₀ : C.S) (j₀ : C.T)
+lemma exists_frames (eq : StructuredApproximation) (C : Codes l r) (U : AuxLayout l r) (i₀ : C.S) (j₀ : C.T)
     (B : FiniteModel) (F : Resolution C.S (Coeff B)) (E : Resolution C.T (Coeff B)) :
     ∃ f : ℕ→Frame C U i₀ j₀ B F E,Tendsto (fun n=>(f n).m) atTop atTop := by
   let v (w : SpatialWindow) := w.left.natAbs+w.right.natAbs

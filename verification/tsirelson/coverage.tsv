@@ -1,0 +1,5 @@
+5.1	21	定理	已证	theorem_5_1 threshold_comparison Five.transfer Five.Ready.compare Word.Shift.DiagonalAt.local_data_affine Five.from_factor Five.infima_of_comparison	只要求满足正权仿射关系的五投影族可逼近。对手稿规定的两类源代数和任意非降阈值，证明式 (5.2) 的逐元比较与下确界相等。
+7.2	56	推论	已证	corollary_7_2 Binary.synchronous_game_of_separation Binary.symmetric_off Binary.penalize Binary.sync_rule Binary.finite_value Binary.win_strict	五问二答，独立均匀抽题。有理接受概率满足交换对称，同问时恰好接受相同答案。对全部策略证明 ωq = ωqa < ωqc < 1。
+7.5	57	命题	已证	proposition_7_5 Binary.extend_strategy Binary.Samples.gram Binary.affine_residual Binary.round_against Binary.recover_qa	有限张量积、空间张量积和近似三种模型均有双向恢复。对任意 ε ≥ 0 保持原空间、状态和所有已知测量，得到式 (7.3) 的误差界。
+7.6	58	推论	已证	corollary_7_6 Binary.spatial_witness Binary.Tilt.impossible Binary.FiveFrame.limit_moments Binary.Slices.no_irrational Binary.middle_witness Five.obstruction Binary.closing_witness Binary.three_of_split	四问二答的 Q、Qs、Qa、Qc 依次严格包含。后两重各有前三问同步且第四问不同步的见证。
+7.7	58	推论	已证	corollary_7_7 Binary.game_of_separation Binary.rational_bell Binary.q_convex Binary.qa_compact	用有理 Bell 泛函严格分离一个对易见证与整个 Qa。该泛函等于独立均匀抽题的胜率，十六个问题对上每个答案对的接受概率都在 (0,1)，且 ωq = ωqa < ωqc < 1。

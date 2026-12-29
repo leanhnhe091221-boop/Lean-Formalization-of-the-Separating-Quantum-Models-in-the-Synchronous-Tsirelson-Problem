@@ -1,0 +1,101 @@
+{
+  "source": "Synchronous_Tsirelson_v3_source.zip",
+  "source_archive_sha256": "44698d84956074e24e01aad9d2c9f6de5eefa59eed885e553352fa61ccf817ab",
+  "manuscript_date": "2026-12-29",
+  "scope": "The five requested v3 results",
+  "complete": true,
+  "paper_counts": {
+    "已证": 5
+  },
+  "previous_edition": {
+    "results": 39,
+    "supplement": 13,
+    "map": "coverage-previous.json",
+    "compatibility": "compatibility.json"
+  },
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "manuscript_modules": 1027,
+  "manuscript_source_lines": 110432,
+  "source_manifest": "source-sha256.json",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "manuscript": {
+    "log": "manuscript.log",
+    "status": "pass",
+    "statements": 5
+  },
+  "lake_build": {
+    "log": "build.log",
+    "status": "pass",
+    "uses_cache": true,
+    "paper_modules_rebuilt": 1027,
+    "fresh_paper_layer": true
+  },
+  "inventory": {
+    "log": "inventory.log",
+    "status": "pass",
+    "previous_types_checked": 6226
+  },
+  "audit": {
+    "log": "audit.log",
+    "status": "pass",
+    "declarations": 18708,
+    "core": 30,
+    "extended": 6660,
+    "public_library_theorems": 6547,
+    "interfaces": 113
+  },
+  "v3_audit": {
+    "log": "v3-audit.log",
+    "status": "pass",
+    "targets": [
+      "TsirelsonCore.theorem_5_1",
+      "TsirelsonCore.corollary_7_2",
+      "TsirelsonCore.proposition_7_5",
+      "TsirelsonCore.corollary_7_6",
+      "TsirelsonCore.corollary_7_7"
+    ]
+  },
+  "core_replay": {
+    "log": "core-replay.log",
+    "status": "pass",
+    "core": 30,
+    "v3": 5,
+    "modules": 974,
+    "declarations": 18143,
+    "method": "Comparator on separate compiled modules, Lean kernel replay over prior project and mathlib"
+  },
+  "compiled_module_comparison": {
+    "log": "replay.log",
+    "status": "pass",
+    "core": 30,
+    "v3": 5,
+    "modules": 1031,
+    "declarations": 18915,
+    "method": "Comparator on separate compiled modules, Lean kernel replay over prior project and mathlib",
+    "extended": 6660
+  },
+  "controls": {
+    "log": "controls.log",
+    "status": "pass",
+    "cases": 4
+  },
+  "v3_standalone": {
+    "log": "v3.log",
+    "config": "v3.json",
+    "status": "pass",
+    "targets": 5,
+    "method": "standalone Comparator and lean4export, empty initial kernel environment",
+    "runner": "Landrun",
+    "nanoda": false
+  },
+  "historical_record": {
+    "log": "base.log",
+    "config": "base.json",
+    "applies_to_v3": false
+  }
+}

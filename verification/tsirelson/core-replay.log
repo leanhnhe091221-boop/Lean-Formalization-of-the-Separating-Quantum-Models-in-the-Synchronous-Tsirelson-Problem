@@ -1,0 +1,6 @@
+Build completed successfully (8 jobs).
+Read 974 local solution modules
+PASS core Comparator.compareAt and Comparator.checkAxioms for 30 targets
+PASS v3 Comparator.compareAt and Comparator.checkAxioms for 5 targets
+Replaying 18143 declarations over the existing project and mathlib
+PASS Lean kernel replay of 974 local modules

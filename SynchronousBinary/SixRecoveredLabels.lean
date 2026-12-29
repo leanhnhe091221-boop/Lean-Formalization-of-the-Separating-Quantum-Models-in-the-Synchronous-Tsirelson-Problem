@@ -62,7 +62,7 @@ open scoped Classical CStarAlgebra
 /-- Under equality at six, *any* source PVM pair on these two label sets is
 compared to the actual pair encoded by the matrix competitor. Both sets of
 four marked sites and the ordinary/reversed layout are retained. -/
-theorem two_pvm_corner_comparison (eq : qa (Fin 6)=qc (Fin 6)) (S T : Finset ℕ) (J P m N : ℕ) (i₀ : S) (j₀ : T)
+theorem two_pvm_corner_comparison (eq : StructuredApproximation) (S T : Finset ℕ) (J P m N : ℕ) (i₀ : S) (j₀ : T)
     (js : ∀ i∈S,i≤J) (jt : ∀ j∈T,j≤P) (hm : 2≤m) (room : max J P<m^120) (size : 2*max S.card T.card+2≤m) :
     ∃ W : AlgebraicWord m (max N ((32*m^120)^2)),∀ (gap : ℕ) (holes : Finset ℕ), (∃ z : ℕ,∀ v∈holes,z ≤ v ∧ v ≤ z+W.n) →
     let D := 2*W.n; let c := D+P+1; let axis := D+J+c+gap; let u := axis+D+5; let H := W.n/2+1
